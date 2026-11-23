@@ -4,7 +4,8 @@
    proffsmaskiner.se och de andra kundsajterna: ingen mätkod, inga kakor och ingen begäran till
    Google innan besökaren sagt ja. Valet sparas i localStorage under k0413-consent.
    Monteras bara på kunddomänen (./kund/page.js), inte på bahkobyra.se/kakel0413/.
-   Bara sidvisningar (gtag config), inga egna händelser i den här omgången.
+   Händelser (SEO 2026-11-23): tel_klick, mejl_klick och generate_lead (bara när Web3Forms bekräftat
+   inskicket, bb:skickat i DemoFormular). Samma namn som på proffsmaskiner.se. Inga personuppgifter skickas.
    Länken "Cookieinställningar" i footern (#cookieval) öppnar rutan igen. */
 import { useEffect, useState } from 'react';
 
@@ -25,6 +26,12 @@ function laddaGA() {
   window.gtag = function () { window.dataLayer.push(arguments); };
   window.gtag('js', new Date());
   window.gtag('config', GA4);
+}
+
+function track(namn, params = {}) {
+  if (typeof window !== 'undefined' && window.gtag && window.__k0413GaLaddad) {
+    window.gtag('event', namn, params);
+  }
 }
 
 // Färgerna följer sidans tema (mörk skiffer, loggans orange som knapp).
@@ -54,9 +61,16 @@ export default function Matning() {
         setVisa(true);
         return;
       }
+      if (href.startsWith('tel:')) track('tel_klick', { sida: location.pathname });
+      else if (href.startsWith('mailto:')) track('mejl_klick', { sida: location.pathname });
     };
+    const skickat = () => track('generate_lead', { sida: location.pathname });
     addEventListener('click', klick);
-    return () => removeEventListener('click', klick);
+    addEventListener('bb:skickat', skickat);
+    return () => {
+      removeEventListener('click', klick);
+      removeEventListener('bb:skickat', skickat);
+    };
   }, []);
 
   const svara = (ok) => {

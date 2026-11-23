@@ -300,6 +300,7 @@ const data = {
       { q: 'Vem är vår kontaktperson?', a: 'Samma person hela vägen: den som gör offertbesöket och offerten är er kontakt under hela jobbet, så styrelsen har ett nummer att ringa: 073-729 88 89, vardagar 08–17.' },
       { q: 'Vilken färg använder ni, och hjälper ni till med kulörer?', a: 'Vi målar med färg från Flügger. Vi hjälper gärna till med färgval och design, till exempel för ett trapphus.' },
       { q: 'Hur lång tid tar det?', a: 'Det beror på hur stora ytorna är och i vilket skick de är, så det går inte att säga utan att veta vad som ska göras. Ring och berätta om ert hus, så kan vi svara på just det.' },
+      { q: 'Var arbetar ni?', a: <>I hela Stockholm och Södertälje. På Lidingö tar vi fasader åt både villaägare och föreningar, läs mer om <a href="/gdmaleri/fasadmalning-lidingo/">fasadmålning på Lidingö</a>.</> },
     ],
   },
 

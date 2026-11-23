@@ -4,6 +4,12 @@ En rad per ändring. Läs igen efter tre månader.
 
 | Datum | Sida | Vad | Varför | PR |
 |---|---|---|---|---|
-| 2026-11-23 | 10 sidor | Tankstrecket i titeln bytt mot kolon | Regeln om inga tankstreck | audit-rättningar 1 |
-| 2026-11-23 | 17 sidor (alla utom BRF) | En mening under huvudrubriken om vad och var (hero.ingress) | SOP Steg 3.5, första 100 orden | audit-rättningar 1 |
-| 2026-11-23 | 18 sidor | Svaren på vanliga frågor visas öppna | SOP Steg 3.6 | audit-rättningar 1 |
+| 2026-11-23 | 10 sidor | Tankstrecket i titeln bytt mot kolon | Regeln om inga tankstreck | #372 |
+| 2026-11-23 | 17 sidor (alla utom BRF) | En mening under huvudrubriken om vad och var (hero.ingress) | SOP Steg 3.5, första 100 orden | #372 |
+| 2026-11-23 | 18 sidor | Svaren på vanliga frågor visas öppna | SOP Steg 3.6 | #372 |
+| 2026-11-23 | Fasadmålning i Huddinge | Ny titel och beskrivning. Före: "Fasadmålning i Huddinge: målare för fasad och hus" | Plats 2,6 med 179 visningar och 0 klick (25 okt till 21 nov). Följ i fyra veckor | rättningar 2 |
+| 2026-11-23 | Invändig målning, golv | Länk: målare i Södertälje | 464 visningar, plats 13,0 | rättningar 2 |
+| 2026-11-23 | BRF | Ny fråga "Var arbetar ni?" med länk: fasadmålning på Lidingö | 170 visningar, plats 8,6 | rättningar 2 |
+| 2026-11-23 | Fasadtvätt | Länk: fasadmålning i Täby | 207 visningar, plats 6,4 | rättningar 2 |
+| 2026-11-23 | Fönster och snickerier | Länk: fasadmålning i Sollentuna | 105 visningar, plats 7,5 | rättningar 2 |
+| 2026-11-23 | Taktvätt | Länk: fasadmålning i Bromma | 117 visningar, plats 7,9 | rättningar 2 |

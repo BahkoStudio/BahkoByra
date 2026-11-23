@@ -30,9 +30,9 @@ import { M, tema, logo, kontakt, cta, formular, bokning, kundtyp, formNot, epost
 
 export const metadata = {
   ...sidaMeta({
-    title: 'Fasadmålning i Huddinge: målare för fasad och hus | GD Måleri',
+    title: 'Fasadmålning i Huddinge: kostnadsfri offert | GD Måleri',
     description:
-      'Fasadmålning i Huddinge: fasad och tak på villan, offererat vid ett hembesök utan kostnad. Inget extra utan ditt ja, och ROT direkt på fakturan.',
+      'Ska fasaden målas i Huddinge? Vi kommer hem till dig och ger en kostnadsfri offert. 4,9 av 5 på Reco, ROT på fakturan och inget extra utan ditt ja.',
     sokvag: '/fasadmalning-huddinge/',
   }),
   robots: { index: false, follow: false },
