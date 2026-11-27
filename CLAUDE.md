@@ -169,6 +169,7 @@ Beast of Ages äldre manus från 2025 och kortformat-djurvideorna (`Short Djur`)
 | Göra en video till scroll-sajt | `/video-to-website` |
 | SEO för en sajt: audit, pengasidor, interna länkar, quick win, trafiktapp | `/optimering-general` |
 | Lokal SEO: Google Företagsprofil, heatmap, kartan, Cowork-uppdrag | `/optimering-local` |
+| Synas i AI-svar: ChatGPT, AI Mode, Perplexity | `/optimering-ai` |
 | Konkurrensanalys, klientrapport, lead-profil | `/rapport` |
 | Instagram-content | `/instagram-engine` — handtag **@bahkobyra1** |
 | Animera loggan, reels-intro | `/motion-design` |

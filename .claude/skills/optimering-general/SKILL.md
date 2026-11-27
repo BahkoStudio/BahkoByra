@@ -12,7 +12,7 @@ SEO-arbetet är delat i tre skills:
 |---|---|---|
 | **optimering-general** (den här) | Sajten: mätning, indexering, pengasidor, innehåll, länkar, quick win, trafiktapp, rapporten | Måndagar |
 | **optimering-local** | Google Företagsprofil, heatmap, kartan, citeringar, Cowork-uppdrag, ortssidor | Fredagar |
-| **optimering-ai** | Synas i AI-svar. Inte byggd än, noteringarna ligger tills vidare i Del B här | |
+| **optimering-ai** | Synas i AI-svar: AI-crawlers, baslinje i ChatGPT och AI Mode, källorna AI citerar | Onsdagar |
 
 Den här skillen har två delar:
 
@@ -334,7 +334,7 @@ En rad per ändring i `2-kunder/kunder/<kund>/seo-logg.md`: datum, sida, vad som
 
 ## Vad Google själva säger om AI-sökning
 
-Flyttar till optimering-ai när den byggs.
+Finns också i optimering-ai, som äger AI-arbetet sedan 2026-11-27.
 
 **AI Overviews och AI Mode är Google Search, inte en separat motor.** Samma index, crawling, ranking och kvalitetssystem, med AI ovanpå (Dokumenterat, Googles optimeringsguide). AEO och GEO är branschetiketter, inga Google-system.
 

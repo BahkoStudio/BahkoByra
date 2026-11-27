@@ -71,6 +71,7 @@ Bild/video/3D/ljud-generering via Higgsfield AI.
 | `skill` *(intern namn `skill-builder`)* | Skapar/granskar Claude Code-skills enligt best practice. |
 | `rensa` | Destillerar aktiv uppgift + låsta beslut till `.tmp/session-context.md` före `/clear`. |
 | `optimering-general` *(projektlokal)* | Allmän SEO för en sajt enligt General SEO SOP: audit med visuell rapport, pengasidor, interna länkar, quick win, trafiktapp. |
+| `optimering-ai` *(projektlokal)* | AI-SEO enligt AI SEO SOP: crawlers, baslinje i AI-svar, källor, sidor och omnämnanden. |
 | `optimering-local` *(projektlokal)* | Lokal SEO enligt lokala SOP:en: Google Företagsprofil, heatmap, kartan, citeringar, Cowork-uppdrag. |
 
 Källa: `C:\Users\mathi\.claude\skills\` (33 skills, användarnivå) +

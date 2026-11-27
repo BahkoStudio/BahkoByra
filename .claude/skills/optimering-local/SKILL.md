@@ -6,7 +6,7 @@ argument-hint: [kund, t.ex. "proffsmaskiner"]
 
 # Optimering local: Google Företagsprofil och kartan
 
-En av tre SEO-skills. **optimering-general** äger sajten (audit, pengasidor, interna länkar, quick win, trafiktapp) och den gemensamma svartlistan. **optimering-ai** är inte byggd än. Den här äger Google-profilen och allt lokalt.
+En av tre SEO-skills. **optimering-general** äger sajten (audit, pengasidor, interna länkar, quick win, trafiktapp) och den gemensamma svartlistan. **optimering-ai** äger AI-svaren (onsdagar). Den här äger Google-profilen och allt lokalt.
 
 Två delar:
 
