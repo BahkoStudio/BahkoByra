@@ -58,7 +58,7 @@ const data = {
   bokning,
   nav: { ...navUndersida, extra: menyExtra() },
 
-  hero: { ...hero, rubrik: { fraga: 'Fasadmålning i Bromma', svar: 'Fasad & fönsterkarmar.' }, ingress: 'Vi tvättar, skrapar och målar fasader i Bromma. Senast 234 kvm väggar, vindskivor, takfot och fönsterkarmar.' },
+  hero: { ...hero, rubrik: { fraga: 'Fasadmålning i Bromma', svar: 'Fasad & fönsterkarmar.' }, ingress: 'GD Måleri tvättar, skrapar och målar fasader i Bromma. Senast 234 kvm väggar, vindskivor, takfot och fönsterkarmar.' },
   tejp: ['Fasadmålning i Bromma', '234 kvm klart 2026', 'Väggar och vindskivor', 'Takfot och fönsterkarmar', 'Trä, puts, tegel och plåt', 'Färg från Flügger', 'ROT på småhus', 'Kostnadsfritt hembesök'],
 
   tjanster: {

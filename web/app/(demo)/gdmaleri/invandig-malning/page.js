@@ -87,7 +87,7 @@ const data = {
   bokning,
   nav: { ...navUndersida, extra: menyExtra('/gdmaleri/invandig-malning/') },
 
-  hero: { ...hero, rubrik: { fraga: 'Målare inomhus i Stockholm', svar: 'Invändig målning & Tapet.' }, ingress: 'Vi spacklar, tapetserar och målar väggar, tak och snickerier inomhus i hela Stockholm.' },
+  hero: { ...hero, rubrik: { fraga: 'Målare inomhus i Stockholm', svar: 'Invändig målning & Tapet.' }, ingress: 'GD Måleri spacklar, tapetserar och målar väggar, tak och snickerier inomhus i hela Stockholm.' },
   tejp: ['Väggar', 'Innertak', 'Tapetsering', 'Bredspackling', 'Tapetborttagning', 'Dörrar och lister', '4,9 av 5 på Reco', 'ROT direkt på fakturan'],
 
   tjanster: {

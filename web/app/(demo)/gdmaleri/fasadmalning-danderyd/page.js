@@ -57,7 +57,7 @@ const data = {
   bokning,
   nav: { ...navUndersida, extra: menyExtra() },
 
-  hero: { ...hero, rubrik: { fraga: 'Fasadmålning i Danderyd', svar: 'Fasad & ytterdörrar.' }, ingress: 'Vi målar fasader, ytterdörrar och fönster på villor i Danderyd, med kostnadsfri offert efter hembesök.' },
+  hero: { ...hero, rubrik: { fraga: 'Fasadmålning i Danderyd', svar: 'Fasad & ytterdörrar.' }, ingress: 'GD Måleri målar fasader, ytterdörrar och fönster på villor i Danderyd, med kostnadsfri offert efter hembesök.' },
   tejp: ['Fasadmålning i Danderyd', 'Djursholm, Stocksund och Enebyberg', 'Takfot och vindskivor', 'Ytterdörrar och fönster', 'Ingen förskottsbetalning', 'Ett års garanti', 'Rekommenderat företag på Reco', 'ROT på småhus'],
 
   tjanster: {

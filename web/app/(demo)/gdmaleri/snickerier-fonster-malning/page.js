@@ -70,7 +70,7 @@ const data = {
   bokning,
   nav: { ...navUndersida, extra: menyExtra('/gdmaleri/snickerier-fonster-malning/') },
 
-  hero: { ...hero, rubrik: { fraga: 'Fönstermålning i Stockholm', svar: 'Fönster & Snickerier.' }, ingress: 'Vi skrapar, slipar, grundar och målar fönster, dörrar och lister i Stockholm, inne och ute.' },
+  hero: { ...hero, rubrik: { fraga: 'Fönstermålning i Stockholm', svar: 'Fönster & Snickerier.' }, ingress: 'GD Måleri skrapar, slipar, grundar och målar fönster, dörrar och lister i Stockholm, inne och ute.' },
   tejp: ['Fönstermålning', 'Dörrar', 'Karmar och foder', 'Lister och vindskivor', 'Träfönster och metallfönster', 'Inne och ute', '4,9 av 5 på Reco', 'ROT direkt på fakturan'],
 
   tjanster: {

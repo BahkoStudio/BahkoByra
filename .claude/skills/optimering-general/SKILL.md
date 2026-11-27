@@ -303,6 +303,13 @@ Våra regler vinner. Säg till Mathias om en ny SOP-version ändrar något av de
 | Visa listan en gång, gör sedan allt | **Fråga före push, merge och deploy. Allt i EN pull request.** | Varje push och merge kostar ungefär tio deploys, och taket delas med kundsajterna |
 | Synlig FAQ (Steg 3.6) | Samma. FAQ-texten ska synas. **FAQPage-schemat** ger däremot inga rich results för vanliga sajter | Se "Bortkastad tid" |
 
+## Måndagsrutinen (Mathias 2026-11-27)
+
+1. Varje måndag 08:00 kommer en påminnelse (molnschemat "Måndagspåminnelse: ny General SEO SOP", https://claude.ai/code/routines/trig_01FKYpujYDRjH7oUDka4GGfd). Mathias hämtar veckans SOP i kursen och klistrar in den.
+2. Är versionen ny: uppdatera Del A, behåll Del B, visa vad som ändrats. Är den samma som Del A: säg det och gå direkt till punkt 3.
+3. Kör det nya för Proffsmaskiner, GD Måleri, Bromma, Kakel 0413 och bahkobyra.se: gör det som går på sajterna (en pull request, merge först på Mathias "merga").
+4. Det vi inte når härifrån (Search Console, Analytics, Google-profilen, kataloger) blir **ett Grokbot-uppdrag längst ner i svaret**, färdigt att klistra in. Grokbot är webbläsaragenten inloggad som bahkostudio@gmail.com. Samma regler som Cowork-uppdragen: gör bara det som står, hitta inte på, ändra inget utan att det står, stanna vid verifiering eller betalning.
+
 ## Åtkomst: vad vi kan göra själva
 
 - **Sajterna ändrar vi själva.** De ligger i repot `BahkoStudio/BahkoByra`: `web/app/(demo)/<kund>/` för kundsajterna och `web/app/(sajt)/` för bahkobyra.se. Jobba i en egen worktree från färsk `origin/main`.

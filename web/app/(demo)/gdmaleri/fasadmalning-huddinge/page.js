@@ -55,7 +55,7 @@ const data = {
   bokning,
   nav: { ...navUndersida, extra: menyExtra() },
 
-  hero: { ...hero, rubrik: { fraga: 'Fasadmålning i Huddinge', svar: 'Fasad & tak.' }, ingress: 'Vi målar fasader och tvättar tak i Huddinge, med kostnadsfri offert efter hembesök.' },
+  hero: { ...hero, rubrik: { fraga: 'Fasadmålning i Huddinge', svar: 'Fasad & tak.' }, ingress: 'GD Måleri målar fasader och tvättar tak i Huddinge, med kostnadsfri offert efter hembesök.' },
   tejp: ['Fasadmålning i Huddinge', 'Fasad och tak', 'Taktvätt', 'Inget extra utan ditt ja', 'Slutbesiktning före fakturan', 'Färg från Flügger', '46 omdömen på Reco', 'ROT på småhus'],
 
   tjanster: {

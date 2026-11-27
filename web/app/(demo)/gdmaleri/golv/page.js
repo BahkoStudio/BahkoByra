@@ -87,7 +87,7 @@ const data = {
   bokning,
   nav: { ...navUndersida, extra: menyExtra('/gdmaleri/golv/') },
 
-  hero: { ...hero, rubrik: { fraga: 'Golv i Stockholm', svar: 'Läggning & Slipning.' }, ingress: 'Vi lägger, slipar och målar golv i Stockholm, gärna i samma offert som väggarna.' },
+  hero: { ...hero, rubrik: { fraga: 'Golv i Stockholm', svar: 'Läggning & Slipning.' }, ingress: 'GD Måleri lägger, slipar och målar golv i Stockholm, gärna i samma offert som väggarna.' },
   tejp: ['Golvläggning', 'Golvslipning', 'Golvmålning', 'Golv och väggar i samma jobb', '4,9 av 5 på Reco', 'Rekommenderat tre år i rad', 'ROT direkt på fakturan', 'Kostnadsfri offert'],
 
   tjanster: {

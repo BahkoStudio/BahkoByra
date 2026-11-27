@@ -52,7 +52,7 @@ const data = {
   bokning,
   nav: { ...navUndersida, extra: menyExtra() },
 
-  hero: { ...hero, rubrik: { fraga: 'Fasadmålning i Täby', svar: 'Träfasad & vindskivor.' }, ingress: 'Vi målar fasader i Täby. I september 2026 blev 350 kvm träfasad klar i Täby kyrkby.' },
+  hero: { ...hero, rubrik: { fraga: 'Fasadmålning i Täby', svar: 'Träfasad & vindskivor.' }, ingress: 'GD Måleri målar fasader i Täby. I september 2026 blev 350 kvm träfasad klar i Täby kyrkby.' },
   tejp: ['Fasadmålning i Täby', '350 kvm i Täby kyrkby', 'Träfasad i grått', 'Tvätt, skrapning och lagning', 'Fönster och vindskivor', 'Ingen förskottsbetalning', '4,9 av 5 på Reco', 'ROT på småhus'],
 
   tjanster: {

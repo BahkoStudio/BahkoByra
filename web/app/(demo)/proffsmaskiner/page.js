@@ -309,7 +309,7 @@ export function ProffsmaskinerSida({ kund = false }) {
             <p className={styles.heroLogo}><Image src="/proffsmaskiner/media/logo-proffsmaskiner-vit.svg" alt="Proffsmaskiner Sverige AB" width={255} height={142} priority unoptimized /></p>
             <p className={styles.heroTjanster}>Bygg · Rivning · Sanering · Håltagning</p>
             <h1 className={styles.heroRubrik}>Maskinuthyrning i Sollentuna och Stockholm</h1>
-            <p className={styles.heroIngress}>Vi hyr ut och säljer maskiner för bygg, rivning, sanering och håltagning från Bäckvägen 20 i Sollentuna, med leverans i Stockholm med omnejd.</p>
+            <p className={styles.heroIngress}>Proffsmaskiner Sverige AB hyr ut och säljer maskiner för bygg, rivning, sanering och håltagning från Bäckvägen 20 i Sollentuna, med leverans i Stockholm med omnejd.</p>
             <div className={styles.heroCta}>
               <a className={styles.btn} href="#kontakt">Få offert på maskin</a>
               <a className={`${styles.btn} ${styles.btnGhost}`} href={TEL_HREF}>Ring {TEL}</a>

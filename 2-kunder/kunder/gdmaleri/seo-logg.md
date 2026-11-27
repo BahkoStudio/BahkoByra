@@ -13,3 +13,4 @@ En rad per ändring. Läs igen efter tre månader.
 | 2026-11-23 | Fasadtvätt | Länk: fasadmålning i Täby | 207 visningar, plats 6,4 | rättningar 2 |
 | 2026-11-23 | Fönster och snickerier | Länk: fasadmålning i Sollentuna | 105 visningar, plats 7,5 | rättningar 2 |
 | 2026-11-23 | Taktvätt | Länk: fasadmålning i Bromma | 117 visningar, plats 7,9 | rättningar 2 |
+| 2026-11-27 | 17 sidor | Meningen under rubriken börjar med "GD Måleri" i stället för "Vi" | Lokal SOP 2026-11-27 Steg 4.4: en mening en AI kan lyfta ut | rättningar 2 |
