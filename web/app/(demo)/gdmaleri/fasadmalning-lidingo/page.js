@@ -55,7 +55,7 @@ const data = {
   bokning,
   nav: { ...navUndersida, extra: menyExtra() },
 
-  hero: { ...hero, rubrik: { fraga: 'Fasadmålning på Lidingö', svar: 'Villor & föreningar.' }, ingress: 'Vi målar fasader åt villaägare och föreningar på Lidingö, med hembesök utan kostnad.' },
+  hero: { ...hero, rubrik: { fraga: 'Fasadmålning på Lidingö', svar: 'Villor & föreningar.' }, ingress: 'GD Måleri målar fasader åt villaägare och föreningar på Lidingö, med hembesök utan kostnad.' },
   tejp: ['Fasadmålning på Lidingö', 'Hembesök utan kostnad', 'Trä, puts, tegel och plåt', 'Tvätt för sig eller före målning', 'Ingen förskottsbetalning', 'Ett års garanti', 'Rekommenderat företag 2024–2026', 'ROT på fakturan'],
 
   tjanster: {

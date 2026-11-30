@@ -56,7 +56,7 @@ const data = {
   bokning,
   nav: { ...navUndersida, extra: menyExtra() },
 
-  hero: { ...hero, rubrik: { fraga: 'Fasadmålning i Sollentuna', svar: 'Tvätt & ny färg.' }, ingress: 'Vi tvättar och målar fasader, fönster och snickerier i Sollentuna. Offerten är kostnadsfri.' },
+  hero: { ...hero, rubrik: { fraga: 'Fasadmålning i Sollentuna', svar: 'Tvätt & ny färg.' }, ingress: 'GD Måleri tvättar och målar fasader, fönster och snickerier i Sollentuna. Offerten är kostnadsfri.' },
   tejp: ['Fasadmålning i Sollentuna', 'Genomgång före målning', 'Fönster och snickerier', 'Fasadtvätt', 'Kostnadsfri offert', 'Faktura när jobbet är klart', 'F-skatt och Trygg-Hansa', '4,8 av 5 på Google'],
 
   tjanster: {

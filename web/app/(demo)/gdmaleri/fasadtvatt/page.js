@@ -71,7 +71,7 @@ const data = {
   bokning,
   nav: { ...navUndersida, extra: menyExtra('/gdmaleri/fasadtvatt/') },
 
-  hero: { ...hero, rubrik: { fraga: 'Fasadtvätt i Stockholm', svar: 'Tvätt & Förarbete.' }, ingress: 'Vi tvättar fasader av trä, puts, tegel och plåt i Stockholm, för sig eller inför målning.' },
+  hero: { ...hero, rubrik: { fraga: 'Fasadtvätt i Stockholm', svar: 'Tvätt & Förarbete.' }, ingress: 'GD Måleri tvättar fasader av trä, puts, tegel och plåt i Stockholm, för sig eller inför målning.' },
   tejp: ['Fasadtvätt', 'Trä, puts, tegel och plåt', 'Tvätt för sig', 'Eller inför målning', 'Skrapning av lös färg', 'ROT på småhus', '4,9 av 5 på Reco', 'Kostnadsfri offert'],
 
   tjanster: {
@@ -148,7 +148,7 @@ const data = {
       { q: 'Kan jag beställa bara fasadtvätt, utan målning?', a: 'Ja. Fasadtvätt går att beställa för sig hos GD Måleri Sthlm AB. Vill du måla fasaden senare är tvätten redan gjord.' },
       { q: 'Måste fasaden tvättas innan den målas?', a: <>Ja. Innan vi målar går vi igenom fasadens skick: tvätt, skrapning av lös färg och de lagningar som behövs. Det är det förarbetet som gör att färgen fäster, och det ingår i offerten för <a href="/gdmaleri/fasad/">fasadmålning i Stockholm</a>.</> },
       { q: 'Vilka fasader tvättar ni?', a: 'Trä, puts, tegel och plåt, samma fasader som GD Måleri Sthlm AB målar.' },
-      { q: 'Var arbetar ni?', a: 'I hela Stockholm. I år har GD Måleri Sthlm AB bland annat gjort fasader i Bromma, Täby kyrkby och på Värmdö, och förra året i Handen.' },
+      { q: 'Var arbetar ni?', a: <>I hela Stockholm. I år har GD Måleri Sthlm AB bland annat gjort fasader i Bromma, Täby kyrkby och på Värmdö, och förra året i Handen. Se jobbet på 350 kvm under <a href="/gdmaleri/fasadmalning-taby/">fasadmålning i Täby</a>.</> },
     ],
   },
 

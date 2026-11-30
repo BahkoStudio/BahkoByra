@@ -6,11 +6,11 @@ argument-hint: [kund, t.ex. "proffsmaskiner"]
 
 # Optimering local: Google Företagsprofil och kartan
 
-En av tre SEO-skills. **optimering-general** äger sajten (audit, pengasidor, interna länkar, quick win, trafiktapp) och den gemensamma svartlistan. **optimering-ai** är inte byggd än. Den här äger Google-profilen och allt lokalt.
+En av tre SEO-skills. **optimering-general** äger sajten (audit, pengasidor, interna länkar, quick win, trafiktapp) och den gemensamma svartlistan. **optimering-ai** äger AI-svaren (onsdagar). Den här äger Google-profilen och allt lokalt.
 
 Två delar:
 
-- **Del A, Lokal SEO-SOP** (version 2026-11-13). Arbetsordningen. Den uppdateras varje fredag i kursen.
+- **Del A, Lokal SEO-SOP** (version 2026-11-27). Arbetsordningen. Den uppdateras varje fredag i kursen. En påminnelse går ut varje fredag 08:00 (molnschemat "Fredagspåminnelse: ny Local SEO SOP").
 - **Del B, Våra noteringar.** Bahkos egna regler, evidens och lärdomar. Det är vår "My Notes" och den överlever alla SOP-uppdateringar.
 
 **När en ny SOP-version kommer:** de nya stegen ersätter Del A helt. Del B behålls. Visa Mathias vad som ändrades. Står något i nya SOP:en som krockar med Del B (lag, Googles riktlinjer, våra fasta regler), behåll Del B-regeln och säg till.
@@ -32,6 +32,27 @@ Två nivåer: **Grund** och **Avancerat**. Gör varje Grund-steg först. Når ku
 
 **Resultat:** en kund med baslinje, fixad Google Företagsprofil, fixad sajt, citeringar på plats och en veckorutin som rullar.
 
+## Vad det ger
+
+Det Mathias ber om:
+
+- **En koll:** baslinjen och easy-win-listan, utan att något ändras.
+- **Jobbet gjort:** Google-profilen fixad, sajten fixad, citeringarna på plats.
+- **Veckorutinen körd:** inlägget skrivet och publicerat, fotona upplagda.
+- **Avancerade sidor** skrivna och länkade.
+
+## Till dig som kör det här
+
+Stegen nedan är skrivna till dig. Mathias är den du jobbar åt.
+
+1. **Ombedd om en koll eller audit:** kör Steg 1 och 2, ändra ingenting, och lämna baslinjen och easy-win-listan.
+2. **Ombedd att göra något:** gör det. Fixa profilen, bygg tjänstelistan, ändra titeln, skriv sidorna. Lämna aldrig tillbaka en lista med instruktioner för jobb du kan göra själv.
+3. **Ombedd att "göra den lokala SEO:n" för en kund utan mer:** Steg 1 och 2 först, visa easy-win-listan, gör sedan Steg 3 till 6 i ordning.
+4. **Kommer du inte in i profilen eller på sajten?** Förbered varje ändring så att den tar en inklistring: fältet och det nya värdet, sidtexten, tjänstelistan. Säg exakt vilken åtkomst som skulle låta dig göra det själv. **Bahko:** det vi inte når härifrån blir ett uppdrag till Grokbot, längst ner i svaret (se Del B).
+5. **Innan du publicerar** i profilen eller på sajten: visa listan med ändringar en gång och vänta på ett ja. Gör sedan alla.
+6. **Efter varje ändring:** säg vad du ändrade, var och när, så att det går att ångra.
+7. **Promptarna i kodblocken** är dina instruktioner för just det jobbet.
+
 ## Det här behövs först
 
 - Åtkomst till kundens sajt och Google Företagsprofil. Kolla att åtkomsten faktiskt fungerar innan du börjar. Kunden lägger till oss som **Ansvarig** (Manager) från vårt eget Google-konto. **Logga aldrig in med kundens konto och bli aldrig Ägare.** Delade inloggningar bryter mot Googles regler och utlöser enligt rapporter QR-kods- och ansiktskontroller. En kund som lämnar behåller profilen och omdömena. **Bahko:** vårt konto är bahkostudio@gmail.com.
@@ -39,11 +60,11 @@ Två nivåer: **Grund** och **Avancerat**. Gör varje Grund-steg först. Når ku
 - GMB Everywhere (webbläsartillägg som visar konkurrenternas kategorier, tjänster och profilfunktioner). **Bahko:** installerat i Mathias Chrome, syns som "AI Tools" i Google-panelen.
 - En AI-chatt för listor och texter.
 
-Indata: företagsnamn, sajt, ort, huvudsökord.
+Indata från Mathias: företagsnamn, sajt, ort, huvudsökord.
 
 ## Steg 1: Baslinje
 
-1. **Huvudsökord.** Oftast självklart: maskinuthyrning i Sollentuna vill ha "maskinuthyrning Sollentuna". Annars: fråga AI, stäm av med kunden. Heatmap-verktyget visar volym och konkurrens.
+1. **Huvudsökord.** Oftast självklart: maskinuthyrning i Sollentuna vill ha "maskinuthyrning Sollentuna". Annars: föreslå ett och låt Mathias stämma av det med kunden. Heatmap-verktyget visar volym och konkurrens.
 2. **Heatmap** på huvudsökordet. Spara med datum, det är före-bilden. Räkna **antal rutnätspunkter i topp 3**, det är siffran vi rapporterar, inte snittplaceringen. En förflyttning räknas först när den håller i 2–3 mätningar.
 3. **Topp 10.** Anteckna antal omdömen och foton för topp 10. Ligger kunden långt efter: säg direkt att vi behöver omdömen och foton från dem.
 4. **Falska profiler** i topp 10 (se "Falska profiler i vägen").
@@ -73,20 +94,20 @@ Kör först huvudsökordet i GMB Everywheres lokala skanning. Den visar vad topp
 1. **Namn:** det riktiga företagsnamnet, inget tillagt. Rör det inte.
 2. **Kategorier:** sikta på 5–6 totalt, 1 primär plus extra, men bara kategorier som stämmer med vad företaget verkligen gör. Titta på vad topp 20 använder. En kategori för något kunden inte gör drar fel sökare som klickar och lämnar. Ta bort den. (Ersätter vår gamla regel "max tre underkategorier", som saknade källa.)
 3. **Fyll i profilen** tills fullständighetscirkeln bredvid namnet är helt grön. Minst: full adress, webbplats, telefon, kontaktsidan under Bookings. Lägg in **särskilda öppettider för varje helgdag i förväg**. **Bahko:** jul, nyår, trettondagen, påsk, 1 maj, Kristi himmelfärd, nationaldagen, midsommar. Tiderna kommer från kunden, gissa aldrig.
-4. **Attribut:** fyll i de som stämmer, men räkna inte med mycket (de flesta i topp 10 har inga). Matställen: kostattribut på menyrätter, och tredjepartslänkar för beställning går att slå av/på och prioritera i profilen.
-5. **Bookings:** länka kontaktsidan (eller kontaktsektionen, t.ex. `/#kontakt`). Det ger nu enligt rapporter en knapp "Boka online" på profilen (Rapporterat). Klicka på knappen en gång och kolla att den öppnar en sida som fungerar.
+4. **Attribut:** fyll i de som stämmer, men räkna inte med mycket (de flesta i topp 10 har inga). Matställen: kostattribut på menyrätter, och tredjepartslänkar för beställning går att slå av/på och prioritera i profilen. En leverantör måste ta bort en länk inom fem arbetsdagar efter en begäran.
+5. **Bookings:** länka kontaktsidan (eller kontaktsektionen, t.ex. `/#kontakt`). Det ger nu enligt rapporter en knapp "Boka online" på profilen (Rapporterat). Klicka på knappen en gång och kolla att den öppnar en sida som fungerar. **Nytt 2026-11-27:** knapparna för boknings- och bordspartner går nu att slå av och på direkt i profilen, utan supportärende. Slå av varje partner kunden inte använder.
 6. **Webbplatslänk:** till sidan som är optimerad för sökordet. Den ska matcha på kategori, ort och namn/adress/telefon.
 7. **Samtalsspårning:** har kunden ett spårningsnummer blir det primär telefon i profilen och det riktiga numret extra telefon. Sajt, schema och kataloger behåller det riktiga numret.
 8. **Tjänster:** sikta på 30–40 (taket är 99). Topp 20 har ofta nära 30 var. Fler tjänster ger Google mer att jobba med och fångar långa sökningar (Rapporterat). Bygg listan:
    - A: GMB Everywheres kategoriverktyg. Ange kategorin, be om relaterade tjänster, kopiera.
    - B: sök huvudsökordet, öppna topp 10, kopiera deras tjänster till ett dokument.
-   - Rensa listan med prompten nedan. Gallra resten för hand.
+   - Rensa listan med prompten nedan. Gallra resten för hand. Sortera efter sökvolym där den finns.
    - Osäker på att kunden gör allt? Skicka listan (mejlet nedan) och fråga vilka de INTE gör. **Bahko:** lägg aldrig in en tjänst kunden inte bekräftat.
-   - Lägg in alla, upp till 99. Flera kategorier: låt AI sortera tjänsterna under rätt kategori.
+   - Lägg in alla, upp till 99. En kategori: alla under den. Flera: sortera dem under rätt kategori.
    - Låt AI skriva en beskrivning på högst 300 tecken för de 20 viktigaste.
    Det är tråkig kopiera-klistra. Nästan ingen gör det, därför vinner det.
 9. **AI på profilen:** Google rullar ut AI-meddelanden på profiler (bara inbjudan) och visar enligt rapporter en AI-sammanfattning byggd på profil, omdömen och sajt. Innan AI-meddelanden slås på: kolla att tjänster, priser, öppettider, helgtider och tjänsteområde stämmer med sajten, skicka ett testmeddelande och läs svaret.
-10. **Meddelanden:** Google Maps visar nu en knapp "Meddelande" bredvid "Ring", på iPhone och Android. Chatten går till den kanal som är kopplad i profilen, WhatsApp eller sms. Koppla en, och kom överens med kunden om vem som svarar. **Bahko:** Cowork-regeln "hoppa över Add chat" gäller tills kunden sagt vilken kanal och vem som svarar.
+10. **Meddelanden:** Google Maps visar nu en knapp "Meddelande" bredvid "Ring", på iPhone och Android. Chatten går till den kanal som är kopplad under Chatt i profilen: WhatsApp, sms eller nu Facebook Messenger. Google har lagt till chattlänkar på vissa profiler utan att någon bett om det. Öppna Chatt i profilen, behåll bara en kanal som kunden faktiskt svarar i, och kom överens med kunden om vem som svarar. **Bahko:** Cowork-regeln "hoppa över Add chat" gäller tills kunden sagt vilken kanal och vem som svarar.
 
 Prompt för att rensa tjänstelistan:
 
@@ -124,21 +145,30 @@ Mathias
 
 ## Steg 4: Fixa sajten (Grund, ungefär en timme)
 
-1. **Title:** huvudkategori + ort + företagsnamn + viktigaste tjänster (+ "nära mig" om det får plats). SOP:en säger ca 200 tecken och strunta i 60-teckensregeln, med "BEST" först (Rapporterat). **Bahko:** inget "Bäst"/"BEST" på svenska sajter. Ett superlativ måste kunna bevisas enligt marknadsföringslagen, och Google skriver om titlar som ser fyllda med sökord ut (Dokumenterat). Lång title med kategori, ort och tjänster är ok.
-   Exempel: `Maskinuthyrning Sollentuna | Hyr sågar, kärnborrar och bilningshammare nära dig | Proffsmaskiner Sverige AB i Stockholm`
+Nästan alla gör fel här, och för de flesta företag gör de här stegen ensamma stor skillnad. Ingen åtkomst till sajten? Ge exakta steg för den plattformen, med texten färdig att klistra in.
+
+1. **Title:** SOP:en säger BEST + huvudkategori + ort + företagsnamn + huvudtjänster + "near me", ca 200 tecken, strunta i 60-teckensregeln (Rapporterat). **Bahko gör inte så: korta titlar, högst cirka 60 tecken, huvudsökordet först och firmanamnet sist (Mathias beslut 2026-11-17).** Inget "Bäst"/"BEST": ett superlativ måste kunna bevisas enligt marknadsföringslagen, och Google skriver om titlar som ser fyllda med sökord ut (Dokumenterat).
+   Exempel: `Maskinuthyrning i Sollentuna | Proffsmaskiner Sverige AB`
 2. **H1:** huvudkategori + ort. Exakt en H1. (En logga som H1 räknas inte.)
 3. **H2:or:** sekundära kategorier och viktigaste tjänsterna (från GMB Everywhere).
-4. **Första 100 orden:** vad företaget gör och var.
+4. **Första 100 orden:** vad företaget gör och var, i meningar som fortfarande går att förstå när en AI lyfter ut en av dem ensam. Skriv "[Företaget] gör [tjänst] i [ort och områden], [det som gör dem trovärdiga]", inte "vi erbjuder fullt försäkrade flyttar". **Bahko:** mallfältet `hero.ingress` är den meningen.
 5. **Namn, adress, telefon** på startsidan (eller sidan profilen länkar till) och i sidfoten på varje sida, exakt som i profilen. Telefonnumret klickbart.
 6. **Karta:** bädda in profilens karta på startsidan.
 7. **Omdömen:** några som riktig text på landningssidan som nämner tjänst och ort, inte bara i en widget (Rapporterat: Google läser inte alltid widgetar). **Bahko:** inget review-schema på egna omdömen, se svartlistan.
-8. **FAQ på sajten:** Google ersätter enligt rapporter Frågor och svar i profilen med AI-svar byggda på profil, sajt och offentliga källor. Lägg kundens 10 vanligaste frågor med svar på sajten och håll profilen komplett. **Bahko:** lägg inte längre in Q&A i profilen via Cowork.
+8. **FAQ på sajten:** Google ersätter enligt rapporter Frågor och svar i profilen med AI-svar byggda på profil, sajt och offentliga källor. Lägg kundens 10 vanligaste frågor med svar på sajten, publicera dem en i taget som inlägg i profilen, och håll profilen komplett så att Googles AI får rätt fakta. **Bahko:** frågorna går som inlägg, aldrig som Q&A (den sektionen finns enligt rapporter inte längre).
 
 ## Steg 5: Citeringar (Grund)
 
 Namn, adress och telefon ska vara identiska överallt.
 
-80/20, sätts upp för hand (kunden får ofta klicka i ett verifieringsmejl):
+80/20. Gör de här så är mycket av jobbet gjort. Låt AI göra skrivandet:
+
+- Ett blad med kundens exakta företagsnamn, adress, telefon, webbplats, öppettider, kategorier och en enradsbeskrivning. Samma blad används på varje sajt. **Bahko:** bladet ligger i `OneDrive/1 Bahko Byrå/Kunder/<kund>/SEO/Citeringsblad.md`.
+- Kan AI:n använda en webbläsare fyller den i varje formulär från bladet. Annars förbereder den fälten per sajt och Mathias klistrar in. **Bahko:** Grokbot fyller i.
+- Mathias läser varje fält innan formuläret skickas. Ett tomt fält fylls aldrig med en gissning, och ett företag eller en adress som inte är verklig listas aldrig.
+- Mathias eller kunden gör verifieringen: mejlklicket, samtalet eller vykortet. AI:n stannar där och säger vad den väntar på.
+
+Sajterna:
 1. Bing Places, och sajten i Bing Webmaster Tools. ChatGPT lutar mot Bing (Dokumenterat för ChatGPT Search).
 2. Apple Business Connect
 3. Foursquare (betalt)
@@ -152,12 +182,14 @@ De mest relevanta extra:
 2. Varje katalog eller lista där är en sajt Google säger är relevant för sökningen. Registrera kunden.
 3. Upprepa för några varianter av sökordet.
 
+De flesta företag gör aldrig de här två stegen, så man vinner ofta utan motstånd.
+
 ## Steg 6: Veckorutin
 
-1. **Inlägg** i profilen varje vecka, skrivet som en jobbrapport: vad jobbet var, orten, materialet, vad som var svårt. Ett erbjudande ibland är ok. AI skriver utkastet, vi putsar lätt. (Rapporterat: sådana inlägg citeras i Googles AI-svar och ChatGPT.)
+1. **Inlägg** i profilen varje vecka, skrivet som en jobbrapport: vad jobbet var, orten, materialet, vad som var svårt. Ett erbjudande ibland är ok. Skriv utkastet från veckans jobb, visa Mathias, publicera. (Rapporterat: sådana inlägg citeras i Googles AI-svar och ChatGPT.)
 2. **Foton** varje vecka. **Bara riktiga foton**, aldrig AI-genererade (inte heller våra AI-filmer och AI-bilder från kundsajten). Kunden tar dem med mobilen: före och efter, teamet, bilen, platsen.
 3. **Säg tre saker till kunden:**
-   - Be varje kund om ett omdöme när jobbet är klart, så att omdömena kommer in jämnt. Mejla aldrig hela kundlistan på en gång: en plötslig skur av omdömen raderas enligt rapporter (Rapporterat).
+   - Be varje kund om ett omdöme när jobbet är klart, så att omdömena kommer in jämnt, och be dem skriva vad jobbet var, vad problemet var och var. Rapporterat: Googles AI och ChatGPT väljer företag för ett visst jobb utifrån omdömen som beskriver just det jobbet. Mejla aldrig hela kundlistan på en gång: en plötslig skur av omdömen raderas enligt rapporter (Rapporterat).
    - Svara på varje omdöme inom 48 timmar, och skriv svaret för nästa kund som läser det.
    - Fota varje jobb och skicka till oss varje vecka. Postar de på Instagram eller Facebook varje vecka kan vi ta därifrån.
 
@@ -173,12 +205,16 @@ LocalBusiness-schema (technicalseo.com:s generator fungerar, eller mallarna i op
 
 Målet är ämnesauktoritet (företaget kan ämnet) och lokal auktoritet (företaget jobbar i området).
 
+**Ägarens detaljer först.** Innan en sida skrivs: hämta det bara ägaren vet. Mathias spelar in ett samtal på 20 minuter med ägaren, eller ägaren svarar på några frågor i röstmemon, och sidan skrivs från utskriften. Fråga: vad kollar du alltid före ett jobb, vad brukar den förra firman ha gjort fel, vad driver upp priset, vem passar ni inte för, vad har kunderna fått om bakfoten innan de ringer. Spara svaren i en fil och använd dem på sidorna, i profilen och i FAQ:n. Hitta aldrig på en detalj ägaren inte gett. Priser kommer från ägaren. **Bahko:** filen ligger i `2-kunder/kunder/<kund>/agarens-detaljer.md`.
+
+**Publicera en sida först när den är klar.** Lämna aldrig halvskrivna sidor live. Google säger att många sidor som crawlas men inte indexeras tyder på ett kvalitetsproblem för hela sajten. Ligger ofärdiga sidor ute: sätt noindex eller avpublicera, gör klart, begär sedan indexering.
+
 Struktur:
 - Nivå 1: landningssidan.
 - Nivå 2: tjänstesidan, underkategori om det finns, och kärntjänsterna (1–3).
 - Nivå 3: en sida per övrig tjänst, länkad från nivå 2. De länkar till varandra.
 
-**Tjänstesidor.** Varje huvudtjänst får en egen sida. Fem huvudtjänster = sex sidor: en tjänstesida plus en per tjänst. Hitta ämnena genom att googla sökordet och läsa vad konkurrenterna tar upp. AI som reserv, inte första steg. Varje sida 1 000–2 000 ord unik text.
+**Tjänstesidor.** Varje huvudtjänst får en egen sida. Fem huvudtjänster = sex sidor: en tjänstesida plus en per tjänst. Hitta ämnena genom att googla sökordet och läsa vad konkurrenterna tar upp. Lägg till egna idéer efter det, inte före. Varje sida 1 000–2 000 ord unik text.
 
 Prompt för tjänstesida:
 
@@ -199,7 +235,7 @@ Instruktioner:
 3. Visa verklig expertis: praktiska insikter, riktiga lokala platser, unika tips eller en kort checklista.
 4. Struktur: krok och löfte i introt; korta stycken, punktlistor, numrerade listor och 1–2 små tabeller; 4–7 föreslagna interna länkar med länktext; 6–10 vanliga frågor; ett vänligt avslut med uppmaning.
 5. Ton: varm, kunnig, lättillgänglig. Mänsklig, inget fluff, inga upprepningar, inga tankstreck.
-6. Lägg till på slutet: förslag på SEO-title (ca 200 tecken, inget "bäst"), metabeskrivning (150–160 tecken), H1, 3–4 alt-texter med lokal vinkel och en kort skiss på LocalBusiness- eller FAQ-schema.
+6. Lägg till på slutet: förslag på SEO-title (högst cirka 60 tecken, inget "bäst"), metabeskrivning (150–160 tecken), H1, 3–4 alt-texter med lokal vinkel och en kort skiss på LocalBusiness- eller FAQ-schema.
 
 Svara i fyra delar med rubrikerna: Strategi i korthet, Disposition, Hela texten, SEO-element.
 ```
@@ -232,13 +268,13 @@ Instruktioner:
 2. Disposition (H1–H3): områdesintro, varför vi passar folk här, tjänster i området, vägbeskrivning och bevis, vanliga frågor, uppmaning.
 3. Lokal auktoritet: riktiga gator, landmärken och händelser; närhet; typer av lokala kunder; förslag på inbäddad karta.
 4. Delar: H1 och intro med lokal krok; tjänster i området; "Därför väljer folk här oss" (bara riktiga omdömen, aldrig påhittade); vägbeskrivning från kända platser; 8–10 lokala frågor; tydlig uppmaning.
-5. På slutet: SEO-title (ca 200 tecken, inget "bäst") och metabeskrivning, LocalBusiness-schema med areaServed för området, 4–6 alt-texter, 5–7 förslag på interna länkar till tjänster och andra områden.
+5. På slutet: SEO-title (högst cirka 60 tecken, inget "bäst") och metabeskrivning, LocalBusiness-schema med areaServed för området, 4–6 alt-texter, 5–7 förslag på interna länkar till tjänster och andra områden.
 6. Ton: varm, lokal, kunnig men grannlik. Ingen företagssvenska, inga tankstreck.
 
 Svara i fyra delar med rubrikerna: Lokal sökavsikt, Disposition, Hela sidan, On-page-SEO och schema.
 ```
 
-Faktagranska allt. **Går det att byta ortnamnet och sidan fortfarande fungerar är den lat.** Lägg till riktiga jobb, riktiga foton och riktiga lokala detaljer.
+Faktagranska allt. **Går det att byta ortnamnet eller sätta in en konkurrents namn och sidan fortfarande fungerar är den lat.** Kör samma koll på varje tjänstesida. Lägg till riktiga jobb, riktiga foton och riktiga lokala detaljer.
 
 ## Avancerat: interna länkar och fler citeringar
 
@@ -309,6 +345,15 @@ Ingen av dem har en heatmap-baslinje än (2026-11-17). Den tas i GTrack, se "Det
 Cowork-uppdragen för varv två (2026-11-17) ligger i `OneDrive/1 Bahko Byrå/SEO/Cowork-uppdrag 2026-11-17/`, ett per kund, och i kundmapparna som `cowork-sop-2026-11-17.md`.
 
 **Kartan på sajten (Steg 4.6):** bädda in profilens egen karta med `https://maps.google.com/maps?cid=<cid>&hl=sv&output=embed`. cid står i profilens Maps-länk, eller räknas ur omdömeslänken (`g.page/r/<kod>`: base64-avkoda koden, byte 2 till 9 som little-endian-tal). Demomallen har fältet `kontaktSektion.karta { cid, titel }`. Fungerar även för företag med dold adress: då visas tjänsteområdet.
+
+## Fredagsrutinen (Mathias 2026-11-27)
+
+1. Varje fredag 08:00 kommer en påminnelse (molnschemat "Fredagspåminnelse: ny Local SEO SOP", https://claude.ai/code/routines/trig_01WzD3MCrhSFwLKHr57zZ4gm). Mathias hämtar veckans SOP i kursen och klistrar in den.
+2. Uppdatera Del A, behåll Del B, visa vad som ändrats.
+3. Kör det nya för alla kunder i tabellen ovan och för bahkobyra.se: gör det som går på sajterna (en pull request, merge först på Mathias "merga").
+4. Det vi inte når härifrån (Google-profilen, Search Console, Analytics, kataloger) blir **ett Grokbot-uppdrag längst ner i svaret**, färdigt att klistra in. Grokbot är webbläsaragenten som är inloggad som bahkostudio@gmail.com och har ersatt Cowork för det här. Samma fyra regler som för Cowork.
+
+**Profilerna i bahkostudio-kontot** (Mathias 2026-11-27, vilken som är vilken stäms av av Grokbot): business.google.com/n/3329278114269150711, /n/10671559997613932501, /n/7921442061836594003 och /n/1992300074908217717, med `/searchprofile?authuser=1&hl=sv`. Fyra länkar för fem företag: en profil saknas i kontot eller delas inte.
 
 ## Cowork-uppdrag för Google-profilen
 
@@ -395,4 +440,5 @@ Rangordnad lista där varje punkt har: vad, evidensgrad, uppskattad effekt och v
 - 2026-11-12: Lokal SEO-SOP version 2026-11-06 inlagd som Del A (baslinje med heatmap och topp 3-punkter, easy-win-check, 5–6 kategorier, 30–40 tjänster med promptar och kundmejl, sajtens grunder, citeringar, veckorutin, tjänste- och ortssidor, interna länkar, falska profiler). Gamla innehållet blev Del B. Ändrat mot förr: "max tre underkategorier" borta, Q&A i profilen ersatt av FAQ på sajten, ny evidensgrad "Rapporterat". Svensk anpassning: inget "Bäst" i title, svenska kataloger i stället för Data Axle, helgdagar i Sverige, Cowork-uppdragen.
 - 2026-11-17: Del A uppdaterad till SOP-version 2026-11-13. Nytt: åtkomst som Ansvarig från eget Google-konto, aldrig kundens inloggning och aldrig Ägare; knappen Meddelande på Maps (Steg 3.10); kontroll att bokningslänken ger en fungerande Boka online-knapp; omdömen jämnt och aldrig i en skur från ett utskick, svar inom 48 timmar (veckorutinen har nu tre saker till kunden). Del B: ny tabell över de fyra kunder vi kör SOP:en på. Våra egna regler är oförändrade: fortfarande inget "Bäst" i title.
 - 2026-11-17 (kväll): Kakel 0413 tillagd som femte kund. Heatmap: GTrack gratisplan. Karta via cid inlagd på Proffsmaskiner, GD, Bromma och bahkobyra.se/webbyra-jonkoping/, och som valfritt fält i demomallen.
+- 2026-11-27: Del A uppdaterad till SOP-version 2026-11-27 (via 2026-11-20). Nytt: avsnitten Vad det ger och Till dig som kör (agentstil); partnerknappar för bokning går att slå av i profilen (3.5); Messenger som chattkanal och chattlänkar som Google lagt till utan att fråga (3.10); första 100 orden som meningar en AI kan lyfta ut (4.4); FAQ även som profilinlägg (4.8); citeringar från ett blad som AI fyller i (Steg 5); omdömen som nämner jobb, problem och plats (6.3); ägarens detaljer först, publicera bara färdiga sidor, konkurrentnamnstestet på varje sida (Avancerat). Rättat: titelregeln i Steg 4.1 och promptarna sa fortfarande ca 200 tecken, nu korta titlar enligt Mathias beslut. Del B: Fredagsrutinen, Grokbot och profillänkarna.
 - 2026-11-23: skillen `optimering` delad i tre. Den här heter nu **optimering-local** och har lokala SOP:en (version 2026-11-13) oförändrad. Allmän sajt-SEO flyttad till optimering-general. Del B står kvar här tills nästa lokala SOP-version läggs in.

@@ -87,7 +87,7 @@ const data = {
   bokning,
   nav: { ...navUndersida, extra: menyExtra('/gdmaleri/invandig-malning/') },
 
-  hero: { ...hero, rubrik: { fraga: 'Målare inomhus i Stockholm', svar: 'Invändig målning & Tapet.' }, ingress: 'Vi spacklar, tapetserar och målar väggar, tak och snickerier inomhus i hela Stockholm.' },
+  hero: { ...hero, rubrik: { fraga: 'Målare inomhus i Stockholm', svar: 'Invändig målning & Tapet.' }, ingress: 'GD Måleri spacklar, tapetserar och målar väggar, tak och snickerier inomhus i hela Stockholm.' },
   tejp: ['Väggar', 'Innertak', 'Tapetsering', 'Bredspackling', 'Tapetborttagning', 'Dörrar och lister', '4,9 av 5 på Reco', 'ROT direkt på fakturan'],
 
   tjanster: {
@@ -184,7 +184,7 @@ const data = {
       { q: 'När betalar jag?', a: 'Du får fakturan när arbetet är klart, ingen förskottsbetalning.' },
       { q: 'Har ni garanti?', a: 'Ja, ett år på måleriarbetet. Behöver något åtgärdas under den tiden gör vi det utan extra kostnad.' },
       { q: 'Målar ni kontor också?', a: 'Ja. Vi målar hemma hos privatpersoner och åt företag, från lägenheter och villor till kontorslokaler.' },
-      { q: 'Var arbetar ni?', a: 'I hela Stockholm. I år har vi bland annat målat tak och väggar på 180 kvm i Södertälje.' },
+      { q: 'Var arbetar ni?', a: <>I hela Stockholm. I år har vi bland annat målat tak och väggar på 180 kvm i Södertälje, läs mer om <a href="/gdmaleri/malare-sodertalje/">målare i Södertälje</a>.</> },
     ],
   },
 

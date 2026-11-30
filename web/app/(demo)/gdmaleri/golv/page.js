@@ -87,7 +87,7 @@ const data = {
   bokning,
   nav: { ...navUndersida, extra: menyExtra('/gdmaleri/golv/') },
 
-  hero: { ...hero, rubrik: { fraga: 'Golv i Stockholm', svar: 'Läggning & Slipning.' }, ingress: 'Vi lägger, slipar och målar golv i Stockholm, gärna i samma offert som väggarna.' },
+  hero: { ...hero, rubrik: { fraga: 'Golv i Stockholm', svar: 'Läggning & Slipning.' }, ingress: 'GD Måleri lägger, slipar och målar golv i Stockholm, gärna i samma offert som väggarna.' },
   tejp: ['Golvläggning', 'Golvslipning', 'Golvmålning', 'Golv och väggar i samma jobb', '4,9 av 5 på Reco', 'Rekommenderat tre år i rad', 'ROT direkt på fakturan', 'Kostnadsfri offert'],
 
   tjanster: {
@@ -174,7 +174,7 @@ const data = {
       { q: 'När betalar jag?', a: 'Du får fakturan när arbetet är klart, ingen förskottsbetalning.' },
       { q: 'Vad händer om något oväntat dyker upp?', a: 'Då hör vi av oss direkt och föreslår en lösning. Vi gör inga extraarbeten utan ditt godkännande.' },
       { q: 'Är ni försäkrade?', a: 'Ja. Vi har F-skatt och är fullt försäkrade via Trygg-Hansa.' },
-      { q: 'Var arbetar ni?', a: 'I hela Stockholm.' },
+      { q: 'Var arbetar ni?', a: <>I hela Stockholm och Södertälje, där vi har vårt säte. Läs mer om <a href="/gdmaleri/malare-sodertalje/">målare i Södertälje</a>.</> },
     ],
   },
 

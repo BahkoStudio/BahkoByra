@@ -282,7 +282,7 @@ const data = {
   hero: {
     // h1 är texten (mallfältet hero.rubrik), inte logotypen (SEO-auditen 2026-10-27, punkt 4).
     rubrik: { fraga: 'Målare i Stockholm', svar: 'Måleri & Fasad.' },
-    ingress: 'Vi målar fasader, tak och rum och lägger golv i hela Stockholm och Södertälje.',
+    ingress: 'GD Måleri målar fasader, tak och rum och lägger golv i hela Stockholm och Södertälje.',
     video: `${M}/video-hero.mp4`,
     videoMobil: `${M}/video-hero-mobil.mp4`,
     poster: `${M}/poster-hero.jpg`,

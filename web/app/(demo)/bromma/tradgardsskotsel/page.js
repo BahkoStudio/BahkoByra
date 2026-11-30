@@ -20,7 +20,7 @@ const fragor = [
 
 export default function Sida() {
   return <Landning schema={{ slug: 'tradgardsskotsel', namn: 'Trädgårdsskötsel', typ: 'Trädgårdsskötsel', beskrivning: metadata.description }} sida={{
-    hero: { ...bas.hero, rubrik: { fraga: 'Trädgårdsskötsel i Bromma', svar: 'Gräs & Häck.' }, ingress: 'Vi klipper gräs och häckar, rensar ogräs och tar löven på tomter i Bromma och Storstockholm.' },
+    hero: { ...bas.hero, rubrik: { fraga: 'Trädgårdsskötsel i Bromma', svar: 'Gräs & Häck.' }, ingress: 'Bromma Trädgårdsservice klipper gräs och häckar, rensar ogräs och tar löven på tomter i Bromma och Storstockholm.' },
     tejp: ['Gräsklippning', 'Häckklippning', 'Ogräsrensning', 'Beskärning', 'Löv och krattning', 'Snöröjning', 'Rutavdrag på arbetet'],
     tjanster: { ...bas.tjanster, eyebrow: 'Skötsel', rubrik: ['Tomten i skick', 'år efter år'], lead: 'Skötsel är det som håller tomten jämn. Du väljer fast intervall eller att vi kommer när det behövs.', kolumner: 3,
       kort: [
@@ -38,7 +38,7 @@ export default function Sida() {
       ] },
     om: { ...bas.om, rubrik: ['Trädgårdar är', 'där vi började'], stycken: [
       'Bromma Trädgårdsservice började med gräsklippning och häckar åt villaägare i Bromma, och det är fortfarande kärnan i verksamheten.',
-      'I dag sköter vi trädgårdar åt villor och föreningar i hela Storstockholm, och tar snön på samma tomter när vintern kommer.',
+      <>I dag sköter vi trädgårdar åt villor och föreningar i hela Storstockholm, och tar snön på samma tomter när vintern kommer. Läs om <a href="/bromma/snorojning/">snöröjning i Bromma</a>.</>,
     ] },
     steg: null,
     instagram: null,

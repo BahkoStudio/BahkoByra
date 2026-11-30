@@ -20,7 +20,7 @@ const fragor = [
 
 export default function Sida() {
   return <Landning schema={{ slug: 'hackklippning', namn: 'Häckklippning och häckplantering', typ: 'Häckklippning', beskrivning: metadata.description }} sida={{
-    hero: { ...bas.hero, rubrik: { fraga: 'Häckklippning i Bromma och Stockholm', svar: 'Klipp, plantering & borttagning.' }, ingress: 'Vi klipper, planterar och tar bort häckar i Bromma och Stockholm, och kör bort riset.' },
+    hero: { ...bas.hero, rubrik: { fraga: 'Häckklippning i Bromma och Stockholm', svar: 'Klipp, plantering & borttagning.' }, ingress: 'Bromma Trädgårdsservice klipper, planterar och tar bort häckar i Bromma och Stockholm, och kör bort riset.' },
     tejp: ['Häckklippning', 'Häckplantering', 'Tuja och liguster', 'Borttagning med rothals', 'Plantor och jord ingår', 'Bortforsling samma dag'],
     tjanster: { ...bas.tjanster, eyebrow: 'Häck', rubrik: ['Tre olika jobb', 'på samma häck'], lead: 'Klippa, plantera och ta bort skiljer sig i tid, pris och rutavdrag. Vi går igenom skillnaden innan du bestämmer dig.', kolumner: 3,
       kort: [
@@ -39,7 +39,7 @@ export default function Sida() {
       ] },
     om: { ...bas.om, rubrik: ['Häckar är det', 'vi får mest beröm för'], stycken: [
       'Tujahäcken i Rönninge och häckbytet med rothals är två av de jobb kunderna skrivit mest om på Google.',
-      'Bromma Trädgårdsservice klipper, planterar och tar bort häckar åt villor och föreningar i hela Storstockholm.',
+      <>Bromma Trädgårdsservice klipper, planterar och tar bort häckar åt villor och föreningar i hela Storstockholm. Ska hela tomten hållas i skick, läs om <a href="/bromma/tradgardsskotsel/">trädgårdsskötsel i Bromma</a>.</>,
     ] },
     steg: null,
     instagram: null,

@@ -74,7 +74,7 @@ const data = {
   bokning,
   nav: { ...navUndersida, extra: menyExtra('/gdmaleri/tapetsering/') },
 
-  hero: { ...hero, rubrik: { fraga: 'Tapetsering i Stockholm', svar: 'Tapet & Spackling.' }, ingress: 'Vi tar bort gammal tapet, bredspacklar och sätter upp ny i Stockholm, med mönsterpassning.' },
+  hero: { ...hero, rubrik: { fraga: 'Tapetsering i Stockholm', svar: 'Tapet & Spackling.' }, ingress: 'GD Måleri tar bort gammal tapet, bredspacklar och sätter upp ny i Stockholm, med mönsterpassning.' },
   tejp: ['Tapetsering', 'Bredspackling', 'Tapetborttagning', 'Papperstapet, non-woven och vinyl', 'Mönsterpassning', '4,9 av 5 på Reco', 'ROT direkt på fakturan', 'Kostnadsfri offert'],
 
   tjanster: {

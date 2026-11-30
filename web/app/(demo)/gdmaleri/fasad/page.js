@@ -74,7 +74,7 @@ const data = {
   bokning,
   nav: { ...navUndersida, extra: menyExtra('/gdmaleri/fasad/') },
 
-  hero: { ...hero, rubrik: { fraga: 'Fasadmålning i Stockholm', svar: 'Tvätt & Målning.' }, ingress: 'Vi tvättar, skrapar och målar fasader av trä, puts, tegel och plåt i hela Stockholm och Södertälje.' },
+  hero: { ...hero, rubrik: { fraga: 'Fasadmålning i Stockholm', svar: 'Tvätt & Målning.' }, ingress: 'GD Måleri tvättar, skrapar och målar fasader av trä, puts, tegel och plåt i hela Stockholm och Södertälje.' },
   tejp: ['Fasadtvätt', 'Fasadmålning', 'Trä, puts, tegel och plåt', 'Vindskivor och takfot', 'Fönsterkarmar', 'Färg från Flügger', '4,9 av 5 på Reco', 'ROT på småhus'],
 
   tjanster: {

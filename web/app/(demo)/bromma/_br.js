@@ -88,7 +88,7 @@ export const bas = {
 
   hero: {
     rubrik: { fraga: 'Snöröjning och trädgård i Bromma', svar: 'Året om.' },
-    ingress: 'Vi röjer snö och sköter trädgårdar i Bromma och hela Storstockholm, åt villor, föreningar och företag.',
+    ingress: 'Bromma Trädgårdsservice röjer snö och sköter trädgårdar i Bromma och hela Storstockholm, åt villor, föreningar och företag.',
     video: `${M}/video-hero.mp4`,
     videoMobil: `${M}/video-hero-mobil.mp4`,
     poster: `${M}/poster-hero.jpg`,
