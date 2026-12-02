@@ -26,3 +26,28 @@ Vad det säger:
 6. Jämfört med andra videor av samma längd ligger den över snittet från 0:15 till 4:00 och långt under (cirka 30 enheter) från 7:00.
 
 Det här är EN video. Slutsatserna prövas mot flopparnas kurvor när de är hämtade.
+
+## 2. Why You'd Never Want To Own A Dodo (läst 2026-12-02)
+
+Publicerad 2026-11-27, 10:35 (635 sekunder, en procent = 6,4 sekunder), 1 336 visningar. Period 2026-11-27 till 2026-12-02. Snitt på kurvan: 38,4 %. **Litet underlag** (kurvan rör sig i steg om 0,3, alltså några hundra tittare), så talen är grova.
+
+Öppnar i en scen (brevet från Mauritius 1628, "if it live", lådan på gårdsplanen) i stället för som lista.
+
+| Klocktid | Valparna (lista) | Dodon (scen) | Vad dodon säger |
+|---|---|---|---|
+| 0:20 | 67 % | 72 % | Brevet från Emmanuel Altham |
+| 0:43 | 49 % | 61 % | "Picture this, a crate stands in your yard." |
+| 1:00 | 47 % | 54 % | "What stepped out is a pigeon. In 2002, Beth Shapiro…" |
+| 1:35 | 45 % | 46 % | "In 2017, Anika van Heteren's team… 12 kg, about 26 lb." |
+| mitten | 34 % | 34 % | |
+| slutet | 18 % | 23 % | Slutar i scenen, ingen sammanfattning av listtyp |
+
+Vad paret säger:
+
+1. **Scenöppningen tar bort det stora tappet vid första fakta.** Efter 43 sekunder har dodon 12 enheter fler kvar.
+2. **Dodon ger tillbaka försprånget mellan 0:44 och 1:35** (61 → 46 %). Det är exakt där scenen tar slut och tre namngivna studier med årtal och vikter kommer i rad. Stapla inte studier direkt efter scenen: stanna i scenen och väv in en källa i taget.
+3. **Båda tappar cirka 25 enheter på de första 20 sekunderna**, oavsett öppning. Det verkar vara ett golv (folk som bläddrar förbi), inte något manuset rår på.
+4. **Mitten är lika.** Skillnaden mellan formerna ligger i den första och den sista minuten.
+5. **Slutet håller bättre i scenen** (23 mot 18 %).
+
+Följd för `manus/dire-wolf-yellowstone-winter.md`: blocket "Before the gate opens, you should know what's walking out" (Perri 2021, 20 ändringar på 14 gener, IUCN, Gill) ligger direkt efter öppningen och är samma mönster som dodons läcka.
