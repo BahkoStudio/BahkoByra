@@ -94,3 +94,34 @@ Vad alla sex säger tillsammans:
 4. **Scenöppningar håller bäst vid 0:45–1:30** (Own a Dodo 61 % vid 0:45, mastodonten 54 % vid 1:30), nyhetsöppning med fackord sämst (dodo 15 facts).
 5. **Den längsta videon har längst visningslängd** (mastodonten 14:50 → 5:01). En video är för lite för en regel, men det är värt ett test.
 6. Own a Dodo håller bäst men klickas minst (2,6 %): där är paketet felet, inte videon.
+
+## 4. Var tittarna kom ifrån (Cowork ur Studio 2026-12-02, sedan publicering)
+
+Rådata: `OneDrive/2 Beast of Ages/Tittarkurvor/rapport-del4.txt`.
+
+| Video | Visningar | Bläddring | Sök | Förslag | TV | Tittartid från prenumeranter | Nya prenumeranter |
+|---|---|---|---|---|---|---|---|
+| Valparna | 87 126 | 68 % (59 128) | 18 % (15 939) | 11 % (9 699) | 63,7 % | 1,2 % | +223 |
+| Moa 15 facts | 7 894 | 89 % | 4,2 % | 3,4 % | 67,4 % | 2,3 % | +9 |
+| Dodo 15 facts | 6 141 | 92 % | 0,9 % | 2,6 % | 20,6 % | 2,5 % | +3 |
+| Own a Dodo | 1 343 | 90 % | 0,1 % | 6,6 % | 17,1 % | 10,9 % | 0 |
+| Mastodonten | 541 | 95 % | 0,6 % | 2,0 % | 8,0 % | 18,4 % | +1 |
+| Pungvargen | 284 | 76 % | 9,2 % | 8,1 % | 34,5 % | 38,6 % | 0 |
+
+Klick i bläddringen (visad miniatyr, klick): valparna 350 666 och 6,1 %, moa 28 015 och 5,9 %, mastodonten 1 779 och 5,6 %, dodo 15 facts 22 407 och 4,8 %, pungvargen 1 171 och 3,5 %, Own a Dodo 5 957 och 3,1 %.
+Valparna i sök: 86 449 visade miniatyrer och 11,8 % klick. I förslag: 125 690 och 5,7 %.
+Slutskärmen: 0–2,4 % klick i alla sex (valparna 199 klick av 25 535 visade, 0,8 %).
+
+Vad det säger:
+
+1. **Startsidan (bläddring) är nästan allt.** 76–95 % av visningarna i alla sex.
+2. **Valparna hade två saker de andra saknar: sök och förslag.** Folk sökte efter ämnet (15 939 visningar från sök, 11,8 % klick), och YouTube lade videon bredvid andra videor om samma sak (125 690 visade miniatyrer i förslag). Mastodonten fick 63 visade miniatyrer i sök. Det stöder steg 1 i reglerna: gör videor om det folk letar efter just nu, och ha sökorden i titeln.
+3. **YouTube provar en ny video i ungefär tre dagar och slutar sedan.** Mastodonten stannade helt efter tre dagar och 1 779 visade miniatyrer, trots 5,6 % klick i bläddringen. Klicket ensamt förklarar alltså inte vem som får fortsätta. Varför vet vi inte.
+4. **De två videor som nådde längst sågs mest på TV** (64 och 67 %), flopparna mest på mobil och dator. Det är ett samband, inget bevis, men TV-regeln för miniatyrer (texten upptill) gäller just de visningar vi vill åt.
+5. **Små videor ses av prenumeranterna** (18–39 % av tittartiden), stora av främlingar (1–2 %).
+6. **Slutskärmen gör nästan ingenting.**
+7. **Visningstalet är större än antalet som faktiskt tittar.** Visningar är 4–5,5 gånger fler än klicken (visad miniatyr × klick) på de fem videorna från hösten, och 2,3 gånger på valparna. Tittartid delat med genomsnittlig visningslängd ger en uppskattning av de som faktiskt tittade: mastodonten cirka 150 av 541, Own a Dodo cirka 370 av 1 343, pungvargen cirka 110 av 284, dodo 15 facts cirka 2 100 av 6 141, moa cirka 4 400 av 7 894, valparna cirka 72 500 av 87 126. Det stämmer med att YouTube räknar visningar på ett nytt sätt sedan 2026-08-27 (noten i Studio). Uppskattningen är min uträkning, inte en siffra ur Studio.
+
+Hypotesen i `../youtube.md` ("flaskhalsen är troligen efterfrågan och klick") står kvar men kan skärpas: flaskhalsen är om YouTube fortsätter visa videon på startsidan efter de första tre dagarna, och den enda video som fick fortsätta hade också sök och förslag med sig. Reglerna ändras inte nu (regelstopp till tre videor har dag 28-siffror).
+
+**Gjort i Studio 2026-12-02 (Cowork del 4):** kanalbeskrivningen lovar ingen takt längre och "Start here" pekar på valpvideon (adressen är inte klickbar i beskrivningen; en klickbar länk läggs under Anpassning → Länkar). "New episode every week." borta ur 15 Facts-listan. Ny spellista *Could They Survive Today?*: https://www.youtube.com/playlist?list=PLeAzIwAv6uC8 (kanalens spellistor har korta id:n; den äldre länken PLEvHJu7k0NX0 var alltså inte avklippt, det var mitt fel i del 2).
