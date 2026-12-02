@@ -527,6 +527,53 @@ kbd{
   details summary{font-weight:700}
   details summary::before{display:none}
 }
+
+/* ── Ringlistan (mini-CRM dag 1, 3, 5, 7) ── */
+.rl-kort{
+  background:var(--white);border:1px solid var(--line);border-left:4px solid var(--em);
+  border-radius:var(--r-lg);padding:1rem 1.1rem;margin:0 0 .8rem;
+  box-shadow:0 1px 3px rgba(10,22,40,.05);
+}
+.rl-kort.sen{border-left-color:var(--warn)}
+.rl-topp{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:1.05rem;color:var(--ink)}
+.rl-dag{background:var(--navy);color:var(--white);border-radius:100px;padding:.15rem .7rem;font-size:.8rem;font-weight:700;letter-spacing:.03em}
+.rl-sen{color:var(--warn);font-size:.8rem;font-weight:700}
+.rl-info{font-size:.9rem;color:var(--ink-3);margin:.35rem 0 .2rem}
+.rl-info a{display:inline-flex;align-items:center;min-height:44px;color:var(--em-deep);font-weight:600}
+.rl-smarta{margin:.2rem 0 .7rem;color:var(--ink-2)}
+.rl-tag{display:inline-block;background:rgba(16,185,129,.16);color:var(--em-deep);border-radius:4px;padding:0 .4em;margin-right:.45em;font-size:.8rem;font-weight:700}
+.rl-knappar{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.7rem}
+button.rl-k{
+  font-family:var(--sans);font-size:.84rem;font-weight:600;min-height:44px;padding:.5rem .9rem;
+  border-radius:100px;border:1px solid var(--line-2);background:var(--white);color:var(--ink-2);cursor:pointer;transition:.15s;
+}
+button.rl-k:hover{border-color:var(--em-deep);background:var(--lt-2);color:var(--ink)}
+button.rl-k.bra{background:var(--em);border-color:var(--em);color:var(--navy)}
+button.rl-k.bra:hover{background:var(--em-lt);border-color:var(--em-lt)}
+button.rl-k.nej{color:var(--fel)}
+button.rl-k.liten{font-size:.8rem;padding:.4rem .75rem}
+.rl-val{display:flex;flex-wrap:wrap;align-items:flex-end;gap:.6rem;margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line-2)}
+.rl-val[hidden],.rl-val-namn[hidden]{display:none}
+.rl-val label,.rl-grid label{display:flex;flex-direction:column;gap:.25rem;font-size:.82rem;font-weight:600;color:var(--ink-3)}
+.rl-val input,.rl-grid input,.rl-grid select{
+  font-family:var(--sans);font-size:.95rem;color:var(--ink);background:var(--white);
+  border:1px solid var(--line-2);border-radius:var(--r);padding:.5rem .65rem;min-height:44px;
+}
+.rl-val input:focus,.rl-grid input:focus,.rl-grid select:focus{outline:2px solid var(--focus);outline-offset:1px}
+.rl-tom{color:var(--ink-4);font-style:italic}
+.rl-ny{background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);padding:.2rem 1.1rem;margin:1.2rem 0}
+.rl-ny[open]{padding-bottom:.6rem}
+.rl-ny summary{cursor:pointer;font-weight:700;color:var(--em-deep);min-height:44px;display:flex;align-items:center}
+.rl-grid{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-top:.4rem}
+.rl-bred{grid-column:1/-1}
+.rl-cell{white-space:nowrap;text-align:right}
+.rl-matt{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;margin:1rem 0 .3rem}
+.rl-matt>div{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:.75rem 1rem}
+.rl-matt .v{font-size:1.4rem;font-weight:700;color:var(--em-deep);line-height:1.1}
+.rl-matt .k{font-size:.84rem;color:var(--ink-4);margin-top:.15rem}
+@media(max-width:640px){ .rl-matt{grid-template-columns:1fr 1fr} }
+@media(max-width:640px){ .rl-grid{grid-template-columns:1fr} }
+@media print{ .rl-knappar,.rl-val,.rl-ny{display:none} }
 </style>
 </head>
 <body>
@@ -644,8 +691,9 @@ kbd{
 
     <div class="gor">
       <div class="h">Nästa steg</div>
-      <p>Firman och smärtan klara. Då ringer du.</p>
-      <p><button class="btn liten" data-till="manuset">Manuset →</button></p>
+      <p>Firman och smärtan klara. Lägg in dem i ringlistan, sen ringer du.</p>
+      <p><button class="btn liten" data-till="ringlista">Ringlistan →</button>
+      <button class="btn liten ghost" data-till="manuset">Manuset →</button></p>
     </div>
   </section>
 
@@ -956,10 +1004,79 @@ kbd{
     </div>
   </section>
 
+  <!-- ═══════════ RINGLISTAN (mini-CRM för dag 1, 3, 5, 7) ═══════════ -->
+  <section class="blad" id="b-ringlista" data-print="Ringlistan">
+    <p class="intro">Lägg in firman när du har hittat den och smärtan. Ringlistan räknar fram
+    <b>dag 3, 5 och 7</b> åt dig och visar varje morgon vilka du ska ringa och vad du ska säga.</p>
+
+    <div class="rl-matt" id="rl-idag">
+      <div><div class="v" id="rl-n-ring">0</div><div class="k">att ringa idag</div></div>
+      <div><div class="v" id="rl-n-ringda">0</div><div class="k">ringda idag</div></div>
+      <div><div class="v" id="rl-n-nadda">0</div><div class="k">nådda idag</div></div>
+      <div><div class="v" id="rl-n-mejl">0</div><div class="k">mejl tagna idag</div></div>
+    </div>
+    <p class="hint">Siffrorna räknas ur knapparna du trycker på. För över dem till dagsloggen i slutet av dagen.</p>
+
+    <h3 id="rl-ring">Ring idag</h3>
+    <div id="rl-lista"></div>
+
+    <details class="rl-ny" id="rl-ny">
+      <summary>+ Lägg till firma</summary>
+      <form id="rl-form" autocomplete="off">
+        <div class="rl-grid">
+          <label>Företag *<input name="foretag" required></label>
+          <label>Telefon *<input name="tel" type="tel" required></label>
+          <label>Ägarens förnamn<input name="namn"></label>
+          <label>Hemsida<input name="hemsida" placeholder="saknas om de inte har någon"></label>
+          <label>Bransch<input name="bransch" placeholder="kakel"></label>
+          <label>Stad<input name="stad" placeholder="linköping"></label>
+          <label class="rl-bred">Smärtan i en mening *<input name="smarta" required
+            placeholder="man måste öppna menyn för att hitta numret i mobilen"></label>
+          <label>Kostar dem<select name="kostar">
+            <option>Tid</option><option>Pengar</option><option>Risk</option><option>Rykte</option>
+          </select></label>
+          <label>Dag 1 är<input name="start" type="date"></label>
+        </div>
+        <div class="logtools">
+          <button class="btn" type="submit">Lägg till</button>
+          <button class="btn ghost" type="button" id="rl-google">Öppna sökningen på Google</button>
+        </div>
+      </form>
+    </details>
+
+    <h3>Kommande</h3>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Datum</th><th>Samtal</th><th>Företag</th><th>Smärta</th><th></th></tr></thead>
+      <tbody id="rl-kommande"></tbody>
+    </table></div>
+
+    <h3>Klara</h3>
+    <p class="hint">Svarat ok: flytta firman till <b>Svarat</b> i stora CRM:et och säg till Mathias samma dag.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Företag</th><th>Läge</th><th>Senast</th><th></th></tr></thead>
+      <tbody id="rl-klara"></tbody>
+    </table></div>
+
+    <div class="logtools">
+      <button class="btn ghost" type="button" id="rl-backup">Ladda ner backup</button>
+      <button class="btn ghost" type="button" id="rl-las">Läs in backup</button>
+      <button class="btn ghost" type="button" id="rl-csv">Exportera CSV</button>
+      <input type="file" id="rl-fil" accept=".json,application/json" hidden>
+    </div>
+    <p class="hint">Allt sparas i webbläsaren på den här datorn. Jobba från samma dator och ta en
+    backup varje fredag.</p>
+  </section>
+
   <!-- ═══════════ 3. LOGGA I CRM ═══════════ -->
   <section class="blad" id="b-logga" data-print="3. Logga i CRM">
     <p class="intro">Tio sekunder <b>direkt efter varje samtal</b>, innan du slår nästa nummer.
     Minnet ljuger redan efter tre samtal.</p>
+    <div class="gor">
+      <div class="h">Ringlistan eller CRM:et?</div>
+      <p>Under dag 1 till 7 trycker du på knapparna i <b>ringlistan</b>, den håller reda på
+      schemat. Hit till CRM:et flyttar du firman när de har svarat ok på mejlet eller sagt nej.</p>
+      <p><button class="btn liten ghost" data-till="ringlista">Ringlistan →</button></p>
+    </div>
 
     <h3>Hitta ditt utfall och gör det som står till höger</h3>
     <div class="tablewrap"><table>
@@ -1440,6 +1557,8 @@ kbd{
     {id:'forbered',    n:'1', namn:'Hitta leadet', tid:'3 min', fas:'Före samtalet',
      t:'Hitta leadet', s:'Två ord på Google, sista firman på kartan och en smärta på deras sida.'},
     {g:'Kalla samtalet'},
+    {id:'ringlista',   n:'☎', namn:'Ringlistan', tid:'idag', fas:'Kalla samtalet',
+     t:'Ringlistan', s:'Vem du ringer idag och vad du säger. Dag 3, 5 och 7 räknas fram åt dig.'},
     {id:'manuset',     n:'2', namn:'Manuset', tid:'2 min', fas:'Kalla samtalet',
      t:'Manuset: kalla samtalet', s:'Ägaren dag 1, 3, 5 och 7. Klart när de har svarat ok på mejlet. Invändningarna längst ner.'},
     {id:'logga',       n:'3', namn:'Logga i CRM', tid:'10 sek', fas:'Kalla samtalet',
@@ -1736,6 +1855,225 @@ kbd{
   }, { passive: true });
   window.addEventListener('hashchange', markera);
   markera();
+})();
+</script>
+<script>
+/* ── Ringlistan: mini-CRM för schemat dag 1, 3, 5, 7.
+   Egen nyckel. Rör aldrig dagsloggens nyckel bahko_sop_dagslogg_v1. ── */
+(function(){
+  "use strict";
+  var KEY='bahko_sop_ringlista_v1';
+  var STEG=[1,3,5,7];
+  var LAGE={mejl:'Mejl tagen, väntar på ok',sms:'Sms skickat, väntar på ok',ok:'Svarat ok',nej:'Nej tack'};
+  var NADD={ja:1,ok:1,dag:1,nej:1};
+  var lista=document.getElementById('rl-lista');
+  if(!lista) return;
+
+  function las(){ try{ var d=JSON.parse(localStorage.getItem(KEY)); return Array.isArray(d)?d:[]; }catch(e){ return []; } }
+  var leads=las();
+  function spara(){ localStorage.setItem(KEY,JSON.stringify(leads)); rita(); }
+
+  function datum(d){ var z=function(n){return (n<10?'0':'')+n;}; return d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate()); }
+  function idag(){ return datum(new Date()); }
+  /* Plus n dagar, och landar det på en helg flyttas det till måndag. */
+  function framat(fran,n){
+    var p=fran.split('-'), d=new Date(+p[0],+p[1]-1,+p[2]);
+    d.setDate(d.getDate()+n);
+    while(d.getDay()===0||d.getDay()===6) d.setDate(d.getDate()+1);
+    return datum(d);
+  }
+  function kort(d){ if(!d) return ''; var p=d.split('-'); return (+p[2])+'/'+(+p[1]); }
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+  function nastaSteg(s){ var i=STEG.indexOf(s); return STEG[Math.min(i+1,STEG.length-1)]; }
+  function hemsideLank(h){
+    if(!h||/^saknas/i.test(h)) return '<span>ingen hemsida</span>';
+    var url=/^https?:\/\//i.test(h)?h:'https://'+h;
+    return '<a href="'+esc(url)+'" target="_blank" rel="noopener">hemsidan</a>';
+  }
+  function hitta(id){ for(var i=0;i<leads.length;i++) if(leads[i].id===id) return leads[i]; return null; }
+
+  /* Varje knapptryck sparar läget före, så Ångra alltid går tillbaka ett steg. */
+  function handling(l,typ,falt){
+    var fore={steg:l.steg,nasta:l.nasta,status:l.status,mejl:l.mejl,namn:l.namn,not:l.not};
+    l.forra=fore;
+    for(var k in falt) l[k]=falt[k];
+    (l.historik=l.historik||[]).push({d:idag(),h:typ});
+    spara();
+  }
+
+  function gor(l,typ,varde){
+    var t=idag();
+    if(typ==='ingen'){
+      if(l.steg>=7) handling(l,typ,{status:'nej',not:'ingen kontakt efter dag 7'});
+      else handling(l,typ,{steg:nastaSteg(l.steg),nasta:framat(t,2)});
+    }
+    else if(typ==='annan'){ handling(l,typ,{nasta:varde.datum,namn:varde.namn||l.namn}); }
+    else if(typ==='dag'){ handling(l,typ,{steg:nastaSteg(l.steg),nasta:varde.datum}); }
+    else if(typ==='ja'){ handling(l,typ,{status:'mejl',mejl:varde||l.mejl||'',nasta:framat(t,2)}); }
+    else if(typ==='ok'){ handling(l,l.status==='aktiv'?'ok':'ok-sen',{status:'ok',nasta:''}); }
+    else if(typ==='nej'){ handling(l,typ,{status:'nej',nasta:''}); }
+    else if(typ==='sms'){ handling(l,typ,{status:'sms',nasta:''}); }
+  }
+
+  function knapp(g,txt,extra){ return '<button type="button" class="rl-k'+(extra?' '+extra:'')+'" data-g="'+g+'">'+txt+'</button>'; }
+
+  function kortHtml(l){
+    var t=idag(), sen=l.nasta<t;
+    var h='<div class="rl-kort'+(sen?' sen':'')+'" data-id="'+esc(l.id)+'">';
+    if(l.status==='mejl'){
+      h+='<div class="rl-topp"><span class="rl-dag">Sms</span><b>'+esc(l.foretag)+'</b>'+(sen?'<span class="rl-sen">försenad</span>':'')+'</div>'+
+        '<div class="rl-info">Inget ok på mejlet än'+(l.mejl?' · '+esc(l.mejl):'')+' · <a href="sms:'+esc(l.tel)+'">'+esc(l.tel)+'</a></div>'+
+        '<p class="rl-smarta">Skicka sms-påminnelsen, en gång.</p>'+
+        '<button type="button" class="btn liten ghost" data-till="manuset" data-hoppa="ms-ja">Sms-texten →</button>'+
+        '<div class="rl-knappar">'+knapp('ok','Svarade ok','bra')+knapp('sms','Sms skickat')+'</div>';
+    } else {
+      h+='<div class="rl-topp"><span class="rl-dag">Dag '+l.steg+'</span><b>'+esc(l.foretag)+'</b>'+(sen?'<span class="rl-sen">försenad</span>':'')+'</div>'+
+        '<div class="rl-info"><a href="tel:'+esc(l.tel)+'">'+esc(l.tel)+'</a>'+(l.namn?' · '+esc(l.namn):'')+' · '+hemsideLank(l.hemsida)+'</div>'+
+        '<p class="rl-smarta"><span class="rl-tag">'+esc(l.kostar)+'</span>'+esc(l.smarta)+'</p>'+
+        (l.not?'<p class="hint">'+esc(l.not)+'</p>':'')+
+        '<button type="button" class="btn liten ghost" data-till="manuset" data-hoppa="ms-d'+l.steg+'">Manus dag '+l.steg+' →</button>'+
+        '<div class="rl-knappar">'+
+          knapp('ingen','Ingen svarade')+knapp('annan','Någon annan svarade')+
+          knapp('ja','Ja, mejl taget','bra')+knapp('ok','Svarade ok','bra')+
+          knapp('dag','Ring en annan dag')+knapp('nej','Nej tack','nej')+
+        '</div>'+
+        '<div class="rl-val" hidden>'+
+          '<label class="rl-val-namn">Ägarens namn<input type="text" data-f="namn"></label>'+
+          '<label><span class="rl-val-txt">Vilken dag?</span><input type="date" data-f="datum"></label>'+
+          '<button type="button" class="btn liten" data-g="spara">Spara</button>'+
+          '<button type="button" class="btn liten ghost" data-g="avbryt">Avbryt</button>'+
+        '</div>';
+    }
+    return h+'</div>';
+  }
+
+  function rita(){
+    var t=idag();
+    var dags=leads.filter(function(l){ return (l.status==='aktiv'||l.status==='mejl') && l.nasta && l.nasta<=t; })
+      .sort(function(a,b){ return a.nasta<b.nasta?-1:a.nasta>b.nasta?1:(a.skapad<b.skapad?-1:1); });
+    lista.innerHTML = dags.length ? dags.map(kortHtml).join('') :
+      '<p class="rl-tom">Ingen att ringa just nu. Hitta nästa firma på kartan och lägg till den nedan.</p>';
+
+    var kom=leads.filter(function(l){ return (l.status==='aktiv'||l.status==='mejl') && l.nasta>t; })
+      .sort(function(a,b){ return a.nasta<b.nasta?-1:1; });
+    document.getElementById('rl-kommande').innerHTML = kom.length ? kom.map(function(l){
+      return '<tr data-id="'+esc(l.id)+'"><td>'+kort(l.nasta)+'</td><td>'+(l.status==='mejl'?'Sms':'Dag '+l.steg)+'</td><td><b>'+esc(l.foretag)+'</b></td><td>'+esc(l.smarta)+'</td>'+
+        '<td class="rl-cell">'+(l.status==='mejl'?knapp('ok','Svarade ok','bra liten'):'')+(l.forra?knapp('angra','Ångra','liten'):'')+'<button class="del" type="button" data-g="bort" title="Ta bort">✕</button></td></tr>';
+    }).join('') : '<tr><td colspan="5">Inget inbokat.</td></tr>';
+
+    var klara=leads.filter(function(l){ return l.status!=='aktiv' && !(l.status==='mejl' && l.nasta); });
+    klara.sort(function(a,b){ var x=(a.historik||[]).slice(-1)[0], y=(b.historik||[]).slice(-1)[0]; return (y?y.d:'')<(x?x.d:'')?-1:1; });
+    document.getElementById('rl-klara').innerHTML = klara.length ? klara.map(function(l){
+      var sist=(l.historik||[]).slice(-1)[0];
+      return '<tr data-id="'+esc(l.id)+'"><td><b>'+esc(l.foretag)+'</b>'+(l.mejl?'<br><span class="hint">'+esc(l.mejl)+'</span>':'')+'</td><td>'+(LAGE[l.status]||l.status)+(l.not?'<br><span class="hint">'+esc(l.not)+'</span>':'')+'</td><td>'+(sist?kort(sist.d):'')+'</td>'+
+        '<td class="rl-cell">'+((l.status==='mejl'||l.status==='sms')?knapp('ok','Svarade ok','bra liten'):'')+(l.forra?knapp('angra','Ångra','liten'):'')+'<button class="del" type="button" data-g="bort" title="Ta bort">✕</button></td></tr>';
+    }).join('') : '<tr><td colspan="4">Inga än.</td></tr>';
+
+    var ringda=0,nadda=0,mejl=0;
+    leads.forEach(function(l){ (l.historik||[]).forEach(function(h){
+      if(h.d!==t) return;
+      if(h.h==='ingen'||h.h==='annan'||NADD[h.h]) ringda++;
+      if(NADD[h.h]) nadda++;
+      if(h.h==='ja'||h.h==='ok') mejl++;
+    }); });
+    document.getElementById('rl-n-ring').textContent=dags.length;
+    document.getElementById('rl-n-ringda').textContent=ringda;
+    document.getElementById('rl-n-nadda').textContent=nadda;
+    document.getElementById('rl-n-mejl').textContent=mejl;
+  }
+
+  document.getElementById('b-ringlista').addEventListener('click',function(e){
+    var b=e.target.closest('[data-g]'); if(!b) return;
+    var rad=b.closest('[data-id]'); if(!rad) return;
+    var l=hitta(rad.getAttribute('data-id')); if(!l) return;
+    var g=b.getAttribute('data-g'), val=rad.querySelector('.rl-val');
+
+    if(g==='annan'||g==='dag'){
+      val.hidden=false; val.setAttribute('data-for',g);
+      val.querySelector('.rl-val-namn').hidden = g!=='annan';
+      val.querySelector('.rl-val-txt').textContent = g==='annan' ? 'När kan du nå ägaren?' : 'Vilken dag sa de?';
+      var d=val.querySelector('[data-f="datum"]'); d.value=framat(idag(),1); d.min=idag(); d.focus();
+      return;
+    }
+    if(g==='avbryt'){ val.hidden=true; return; }
+    if(g==='spara'){
+      var dat=val.querySelector('[data-f="datum"]').value;
+      if(!dat){ alert('Välj en dag.'); return; }
+      gor(l,val.getAttribute('data-for'),{datum:dat,namn:val.querySelector('[data-f="namn"]').value.trim()});
+      return;
+    }
+    if(g==='ja'){ var m=prompt('Mejladressen? (går att lämna tom)'); if(m===null) return; gor(l,'ja',m.trim()); return; }
+    if(g==='nej'){ if(confirm('Logga '+l.foretag+' som Nej tack?')) gor(l,'nej'); return; }
+    if(g==='angra'){
+      if(!l.forra) return;
+      for(var k in l.forra) l[k]=l.forra[k];
+      delete l.forra; (l.historik||[]).pop(); spara(); return;
+    }
+    if(g==='bort'){
+      if(confirm('Ta bort '+l.foretag+' ur ringlistan helt?')){ leads=leads.filter(function(x){return x!==l;}); spara(); }
+      return;
+    }
+    gor(l,g);
+  });
+
+  var form=document.getElementById('rl-form');
+  form.start.value=idag();
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var f=form, start=f.start.value||idag();
+    var dubbel=leads.filter(function(l){ return l.tel.replace(/\D/g,'')===f.tel.value.replace(/\D/g,''); })[0];
+    if(dubbel && !confirm(dubbel.foretag+' har samma nummer och ligger redan i listan. Lägga till ändå?')) return;
+    leads.push({
+      id:'l'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),
+      foretag:f.foretag.value.trim(), tel:f.tel.value.trim(), namn:f.namn.value.trim(),
+      hemsida:f.hemsida.value.trim(), bransch:f.bransch.value.trim(), stad:f.stad.value.trim(),
+      smarta:f.smarta.value.trim(), kostar:f.kostar.value,
+      steg:1, nasta:start, status:'aktiv', mejl:'', not:'', historik:[], skapad:Date.now()
+    });
+    var b=f.bransch.value, s=f.stad.value;
+    f.reset(); f.bransch.value=b; f.stad.value=s; f.start.value=idag();
+    spara();
+    f.foretag.focus();
+  });
+
+  document.getElementById('rl-google').addEventListener('click',function(){
+    var q=(form.bransch.value.trim()+' i '+form.stad.value.trim()).trim();
+    if(!form.bransch.value.trim()||!form.stad.value.trim()){ alert('Fyll i bransch och stad först.'); return; }
+    window.open('https://www.google.com/search?q='+encodeURIComponent(q),'_blank','noopener');
+  });
+
+  function ladda(namn,text,typ){
+    var a=document.createElement('a');
+    a.href=URL.createObjectURL(new Blob([text],{type:typ}));
+    a.download=namn; a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); },1000);
+  }
+  document.getElementById('rl-backup').addEventListener('click',function(){
+    ladda('ringlista-backup-'+idag()+'.json',JSON.stringify(leads,null,1),'application/json');
+  });
+  document.getElementById('rl-las').addEventListener('click',function(){ document.getElementById('rl-fil').click(); });
+  document.getElementById('rl-fil').addEventListener('change',function(){
+    var fil=this.files[0]; if(!fil) return;
+    var r=new FileReader();
+    r.onload=function(){
+      try{
+        var d=JSON.parse(r.result);
+        if(!Array.isArray(d)||d.some(function(x){ return !x||!x.id||!x.foretag; })) throw 0;
+        if(confirm('Ersätta ringlistan med backupen ('+d.length+' firmor)?')){ leads=d; spara(); }
+      }catch(e){ alert('Filen är ingen backup av ringlistan.'); }
+    };
+    r.readAsText(fil); this.value='';
+  });
+  document.getElementById('rl-csv').addEventListener('click',function(){
+    var q=function(v){ return '"'+String(v==null?'':v).replace(/"/g,'""')+'"'; };
+    var rader=[['Företag','Telefon','Namn','Hemsida','Bransch','Stad','Smärta','Kostar','Läge','Nästa samtal','Dag','Mejl','Anteckning'].join(';')]
+      .concat(leads.map(function(l){ return [l.foretag,l.tel,l.namn,l.hemsida,l.bransch,l.stad,l.smarta,l.kostar,
+        l.status==='aktiv'?'Ringer':LAGE[l.status],l.nasta,l.status==='aktiv'?l.steg:'',l.mejl,l.not].map(q).join(';'); }));
+    ladda('ringlista-'+idag()+'.csv','﻿'+rader.join('\r\n'),'text/csv;charset=utf-8');
+  });
+
+  rita();
+  /* Står sidan öppen över midnatt ska morgonens lista ändå stämma. */
+  document.addEventListener('visibilitychange',function(){ if(!document.hidden) rita(); });
 })();
 </script>
 </body>

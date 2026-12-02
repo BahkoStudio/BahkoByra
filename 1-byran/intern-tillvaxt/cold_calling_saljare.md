@@ -205,6 +205,10 @@ Lägg på vänligt och logga Nej tack. Argumentera aldrig.
 
 ## 3. Logga i CRM
 
+**Ringlistan** (i webbversionen, bladet Ringlistan) är ett mini-CRM för dag 1 till 7. Du lägger in firman, telefonen, smärtan och vad den kostar dem. Varje morgon visar den vilka du ska ringa och vilket manus som gäller. Efter varje samtal trycker du på utfallet: ingen svarade, någon annan svarade, ja (mejl taget), svarade ok, ring en annan dag eller nej tack. Ingen svarade flyttar firman två vardagar fram till nästa dag i schemat, och efter dag 7 blir den Nej tack. Den sparas i webbläsaren, så ta en backup varje fredag.
+
+Hit till stora CRM:et flyttar du firman när de har svarat ok på mejlet eller sagt nej.
+
 Direkt efter varje samtal: https://www.bahkobyra.se/crm-f2822a6f3a/
 
 | Utfall | I CRM |
