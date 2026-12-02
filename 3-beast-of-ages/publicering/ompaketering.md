@@ -101,3 +101,5 @@ Alla sju titlar är bytta. Visningar under 48 timmar före bytet:
 Också gjort: en rad om Baer och Ghost överst i valpvideons beskrivning; pungvargen och mastodonten tillagda i 15 Facts-listan (nu sex); valpvideon först i dire wolf-listan (nu tolv, manuell ordning); tre mammutvideor tillagda i Mammoth Files (nu nio); klickbar länk "Start here: the dire wolf pups" på kanalsidan.
 
 Kvar (Cowork-instruktion del 6): mammutmusvideon har en beskrivning som inte hör till videon (allmän naturfilmstext med "New videos every week."); mammutmusvideon ligger i dire wolf-listan och *You'd Never Survive a Dire Wolf* i Mammoth Files. Flera äldre videor har beskrivningsraden "More from Beast of Ages: De-Extinction Facts:" med en länk till den gamla listan; inte rörd.
+
+**Del 6 gjord 2026-12-02 cirka kl 19:20:** mammutmusvideon har rätt beskrivning, den är borta ur dire wolf-listan (nu elva videor, valparna först) och *You'd Never Survive a Dire Wolf* är borta ur Mammoth Files (nu åtta). Inga videor raderade.
