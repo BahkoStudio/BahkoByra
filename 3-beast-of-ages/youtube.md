@@ -4,6 +4,10 @@ YouTube-kanal. **Inte** en Bahko Byrå-kund: eget projekt, egen publik, egna reg
 Kanal-ID `UCWxSYqJuIrRX92qZTEm2XwA`. Engelskspråkig publik, svenskt konto.
 **Manus, titlar och miniatyrtext skrivs på engelska.** Samtal om arbetet förs på svenska.
 
+**Regelstopp (Mathias ja 2026-12-02, efter YouTube-rådets dom):** inga fler ändringar i den
+här filen förrän tre videor har en rad för dag 28 i `publicering/uppfoljning.md`, tidigast
+omkring 2027-01-08. Fram till dess publiceras och mäts det.
+
 *Omskriven 2026-12-02 på Mathias ord ("gör om alla regler och struktur … minst 100 000
 visningar per video"). Förra versionen ligger i `reference/arkiv/youtube-2026-11-27.md`.
 **Den här filen vinner över allt annat:** kvistarnas README:er, skills, minnen och förslag.*
@@ -12,12 +16,14 @@ visningar per video"). Förra versionen ligger i `reference/arkiv/youtube-2026-1
 
 ## 1. Målet och vad det kräver
 
-**Målet är 100 000 visningar per video.** Det är en riktning, inget löfte: ingen regel kan
-garantera det, och i dag är kanalen långt därifrån (en ny video har 168 visningar i median
-vid dag 28, vidIQ 2026-11-07).
+**Målet är 100 000 visningar per video** (Mathias 2026-12-02). Det är ribban varje video
+mäts mot. Ingen regel kan garantera den, och i dag är kanalen långt därifrån: en ny video
+har 168 visningar i median vid dag 28 (vidIQ 2026-11-07).
 
-**Räkningen.** Visningar = hur många gånger YouTube visar miniatyren × hur många som klickar.
-100 000 visningar kräver ungefär 1,5 till 2 miljoner visade miniatyrer vid 5–6 % klick.
+**Vad vi vet om vägen dit.** Den enda nya video som kommit nära, valparna, visades 566 132
+gånger som miniatyr och fick 87 123 visningar. Visade miniatyrer gånger klick förklarar
+bara en del: 566 132 × 6,8 % är ungefär 38 500. Över hälften av visningarna kom alltså från
+ytor där miniatyren inte räknas, och vilka de är vet vi inte förrän trafikkällorna är lästa.
 
 | Video | Visad miniatyr | Klick | Tittad andel | Visningar |
 |---|---|---|---|---|
@@ -33,16 +39,22 @@ vid dag 28, vidIQ 2026-11-07).
 **Det tabellen säger.** Tittad andel är nästan lika i alla sex (26–38 %). Det som skiljer
 87 000 från 284 är hur många gånger YouTube visade videon: 566 000 mot 2 000. Valparna kom
 mitt i en nyhetsvåg, med riktiga foton av levande djur på miniatyren, och höll 6,8 % klick
-över en halv miljon visningar. **Flaskhalsen är alltså efterfrågan och klick, inte hantverket
-i mitten av videon.** Varje regel nedan är ordnad efter det.
+över en halv miljon visningar. **Flaskhalsen är troligen efterfrågan och klick, inte
+hantverket i mitten av videon.** Det är en hypotes tills trafikkällorna för de sex videorna
+är lästa. Reglerna nedan är ordnade efter den.
 
-**Trappan** (ett steg i taget, nästa steg gäller först när det förra är nått):
+**Trappan börjar på 100 000** (Mathias 2026-12-02: ingen trappa dit, en trappa därifrån).
 
 | Steg | Ribba | Betyder |
 |---|---|---|
-| 1 | Tre videor i rad över 5 000 vid dag 28 | Formeln fungerar utan nyhetsvåg |
-| 2 | Tre videor i rad över 20 000 | YouTube visar oss för främlingar |
-| 3 | En video över 100 000 | Målet nått en gång; upprepa formeln |
+| 1 | En video över 100 000 | Målet nått en gång |
+| 2 | Tre videor i rad över 100 000 | Det är en formel, inte en lyckträff |
+| 3 | En video över 250 000 | |
+| 4 | En video över 500 000 | |
+| 5 | En video över 1 000 000 | |
+
+Allt under 100 000 är under målet. Talet 5 000 i avsnitt 4 är inget delmål: det är bara
+gränsen för när en form är värd att göra en gång till.
 
 ---
 
@@ -148,8 +160,9 @@ Varje fakta ska föra den framåt, annars stryks det.
 | 0:20–1:30 | **Stanna i scenen.** Högst en källa åt gången, aldrig tre studier i rad | Own a Dodo tappade 15 enheter på en minut när scenen byttes mot tre studier |
 | Aldrig | Säg inte att videon är en lista, och hänvisa inte till tidigare videor | Se hård regel 5 |
 
-**Mål:** minst 60 % kvar vid 0:45 och minst 50 % vid 1:30. (Bäst hittills: Own a Dodo 61 %
-vid 0:45, mastodonten 54 % vid 1:30.)
+**Riktmärken:** minst 60 % kvar vid 0:45 och minst 50 % vid 1:30. (Bäst hittills: Own a Dodo
+61 % vid 0:45, mastodonten 54 % vid 1:30. Båda kurvorna bygger på under 1 400 visningar, så
+talen är riktmärken och inga gränser.)
 
 **Resten**
 - **Stege:** en gåta tittaren äger, ett utlovat antal steg, "anta att det gick, då kommer
@@ -181,16 +194,17 @@ alla manus: `manus/README.md`.
 
 | När | Vad som läses | Vad som görs |
 |---|---|---|
-| Dag 2 | Visad miniatyr och klick | Under 4 % klick efter 1 000 visningar: byt miniatyr direkt |
+| Dag 2 | Visad miniatyr och klick | Bara läsa. Miniatyren byts aldrig medan Test & Compare pågår. Först när testet är avslutat, och klicket är under 4 % efter 1 000 visade miniatyrer, byts den |
 | Dag 5–9 | Klick och första 30 sekunderna mot våra fem senaste | Lågt klick, normal tittartid: ny titel ELLER ny miniatyr, en sak i taget, tre dagar emellan (`publicering/ompaketering.md`) |
-| Dag 7 | Tittarkurvan ur Studio, läst med `yt-retention` bredvid en annan video | Skriv var folk gick och vad som sades, i `strategi/tittarkurvor.md` |
-| Dag 28 | Visningar (median, aldrig snitt), klick, tittad andel | Dom mot trappan i avsnitt 1. Loggas i `publicering/uppfoljning.md` |
+| Dag 7 | Tittarkurvan ur Studio, läst med `yt-retention` bredvid en annan video. Dessutom trafikkällor, nya mot återkommande tittare och klick på slutskärmen | Skriv var folk gick och vad som sades, och var tittarna kom ifrån, i `strategi/tittarkurvor.md` |
+| Dag 28 | Visningar (median, aldrig snitt), klick, tittad andel | Dom mot målet 100 000 i avsnitt 1. Loggas i `publicering/uppfoljning.md` |
 
 ---
 
 ## 4. Testa eller dubbla ner
 
-- En video över **5 000 vid dag 28** är en vinnare. Gör **en** till i samma form och mät.
+- En video över **5 000 vid dag 28** är inget mål (målet är 100 000), men formen är värd
+  ett försök till. Gör **en** till i samma form och mät.
 - Slår uppföljaren originalet: fortsätt tills det planar ut. Slår den inte: ett försök
   till, sedan tillbaka till att testa.
 - **Högst tre videor i en form som inte nått 5 000.** Två i rad under formens baslinje
@@ -244,12 +258,16 @@ De fyra `yt-`skillsen är en låst, granskad kopia (2026-12-02). Den här filen 
 
 ## 7. Vad som ändrades 2026-12-02
 
-- Målet 100 000 och trappan dit är nya, med räkningen bakom.
+- **Målet är 100 000 per video, och trappan börjar där** (100 000, tre i rad, 250 000,
+  500 000, 1 000 000). Ingen trappa upp till målet.
 - Reglerna är ordnade som en kedja i sju steg i stället för som historik.
 - Nytt steg 1: ingen video utan en levande våg.
 - Titelregeln (60 tecken, viktigaste ordet bland de första 40) är ny.
 - "Riktiga foton när de finns" är ny, liksom mätpunkterna dag 2 och dag 7.
-- Första minutens regler och målen 60 % vid 0:45 och 50 % vid 1:30 bygger på sex tittarkurvor.
-- Vinnarribban är 5 000 vid dag 28 (förut 3 000–5 000).
+- Första minutens regler och riktmärkena 60 % vid 0:45 och 50 % vid 1:30 bygger på sex tittarkurvor.
+- Efter YouTube-rådets dom samma dag (`OneDrive/2 Beast of Ages/YouTube-rådet/2026-12-02-regler/`):
+  räkningen rättad (visade miniatyrer gånger klick förklarar bara en del av visningarna),
+  flaskhalsen kallas hypotes, miniatyren byts aldrig under ett pågående test, dag 7 läser
+  också trafikkällor, och filen har regelstopp.
 - Borttaget ur filen: historiken om 464 000-videon, konkurrentresonemangen, de gamla manusen
   från 2025 och rättelserna av äldre regler. Allt står kvar i arkivkopian.
