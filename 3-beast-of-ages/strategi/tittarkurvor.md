@@ -51,3 +51,44 @@ Vad paret säger:
 5. **Slutet håller bättre i scenen** (23 mot 18 %).
 
 Följd för `manus/dire-wolf-yellowstone-winter.md`: blocket "Before the gate opens, you should know what's walking out" (Perri 2021, 20 ändringar på 14 gener, IUCN, Gill) ligger direkt efter öppningen och är samma mönster som dodons läcka.
+
+## 3. Alla sex bredvid varandra (läst 2026-12-02)
+
+Andel kvar vid samma klocktid, ur Studios export "Behållande av tittarintresse" (sedan publicering).
+
+| Video | Start | 0:20 | 0:30 | 0:45 | 1:00 | 1:30 | 2:00 | Mitten | Slutet | Snitt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 Dire wolf-valparna (lista) | 89 | 69 | 63 | 49 | 48 | 45 | 43 | 34 | 18 | 35,6 |
+| 2 Own a Dodo (scen) | 99 | 71 | 66 | 61 | 54 | 48 | 44 | 34 | 23 | 38,4 |
+| 3 Dodo 15 facts (nyhet + lista) | 96 | 74 | 66 | 51 | 46 | 42 | 37 | 22 | 14 | 27,4 |
+| 4 Moa 15 facts (lista) | 92 | 71 | 63 | 37 | 36 | 35 | 34 | 28 | 16 | 30,9 |
+| 5 Mastodonten (scen + lista) | 96 | 70 | 66 | 58 | 55 | 54 | 46 | 30 | 23 | 34,9 |
+| 6 Pungvargen (scen + lista) | 89 | 68 | 56 | 52 | 50 | 47 | 46 | 32 | 22 | 34,8 |
+
+Största tappen per video (enheter, tid):
+- Valparna: 13,4 vid 0:35–0:42 (första fakta), 10,0 vid 0:07–0:14, 4,5 vid 6:46.
+- Own a Dodo: 10,7 vid 0:06–0:12, 3,9 vid 0:44–0:50.
+- Dodo 15 facts: 13,5 vid 0:08–0:16 (nyhetsöppning med "2,300 genetic switches"), 12,1 vid 0:32–0:40 ("Here are fifteen facts").
+- Moa: 11,1 + 13,6 vid 0:32–0:45, tydligaste stupet av alla.
+- Mastodonten: 22,1 vid 0:08–0:17, 5,5 vid 0:35–0:44. (541 visningar, brusigt.)
+- Pungvargen: 10,2 + 9,2 vid 0:14–0:29. (284 visningar, brusigt.)
+
+Cowork läste dessutom ur Studio (sedan publicering):
+
+| Video | Visningslängd | Tittad andel | Visad miniatyr | Klick | Visningar |
+|---|---|---|---|---|---|
+| Valparna | 4:05 | 34,4 % | 566 132 | 6,8 % | 87 123 |
+| Own a Dodo | 3:59 | 37,6 % | 9 117 | 2,6 % | 1 343 |
+| Dodo 15 facts | 3:30 | 26,1 % | 27 731 | 4,4 % | 6 139 |
+| Moa 15 facts | 3:13 | 30,0 % | 40 362 | 4,8 % | 7 894 |
+| Mastodonten | 5:01 | 33,9 % | 2 217 | 5,0 % | 541 |
+| Pungvargen | 4:06 | 33,2 % | 2 230 | 3,1 % | 284 |
+
+Vad alla sex säger tillsammans:
+
+1. **Tittarkurvan förklarar inte visningarna.** Pungvargen (284) och valparna (87 123) har samma visningslängd och samma tittade andel. Skillnaden är hur ofta YouTube visade miniatyren: 2 230 mot 566 132.
+2. **Alla tappar 20–30 enheter på 20 sekunder**, oavsett öppning.
+3. **Att säga "here are fifteen facts" kostar 5–25 enheter** i samma sekund, i alla fem listvideor.
+4. **Scenöppningar håller bäst vid 0:45–1:30** (Own a Dodo 61 % vid 0:45, mastodonten 54 % vid 1:30), nyhetsöppning med fackord sämst (dodo 15 facts).
+5. **Den längsta videon har längst visningslängd** (mastodonten 14:50 → 5:01). En video är för lite för en regel, men det är värt ett test.
+6. Own a Dodo håller bäst men klickas minst (2,6 %): där är paketet felet, inte videon.
