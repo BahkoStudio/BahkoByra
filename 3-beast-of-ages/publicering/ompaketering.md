@@ -83,3 +83,21 @@ Miniatyrer som Mathias laddar upp själv (Cowork når inte filerna), tidigast tr
 - Own a Dodo, nu: `own-a-dodo/1-your-new-pet.jpg`, `2-it-eats-rocks.jpg`, `3-it-bites-lager.jpg` i Test & Compare. Titeln rörs inte. Klick i bläddringen 3,1 % med nuvarande "A DEADLY GIFT..".
 - Moa: bygga ägget, från 2026-12-05: `moa-build-its-egg/3-no-egg-no-moa-svartvit.jpg`.
 - Why Were Mammoths So Big?, när titelbytet är tre dagar gammalt: `mammoths-so-big/2-not-just-the-cold-lager.jpg`.
+
+## Gjort 2026-12-02 (Cowork del 5, cirka kl 16:30)
+
+Alla sju titlar är bytta. Visningar under 48 timmar före bytet:
+
+| Video | 48 h före | Totalt före | Läs igen 2026-12-05 |
+|---|---|---|---|
+| 61 Mammoths Died in One South Dakota Pond | 0 | 962 | |
+| Only 3 Genes in the "Woolly Mammoth Mouse" Are Mammoth | 0 | 127 | |
+| The Moa Can't Come Back Until Scientists Build Its Egg | 0 | 93 | |
+| 2 Extinct Animals That Should Be Easy to Bring Back | 0 | 123 | |
+| Why Dire Wolf Pups React Differently to Humans | 2 | 1 574 | |
+| Why the Woolly Mammoth Is Taking Longer Than Expected | 4 | 391 | |
+| The Woolly Mammoth's Return Started With a Mouse | 0 | 177 | |
+
+Också gjort: en rad om Baer och Ghost överst i valpvideons beskrivning; pungvargen och mastodonten tillagda i 15 Facts-listan (nu sex); valpvideon först i dire wolf-listan (nu tolv, manuell ordning); tre mammutvideor tillagda i Mammoth Files (nu nio); klickbar länk "Start here: the dire wolf pups" på kanalsidan.
+
+Kvar (Cowork-instruktion del 6): mammutmusvideon har en beskrivning som inte hör till videon (allmän naturfilmstext med "New videos every week."); mammutmusvideon ligger i dire wolf-listan och *You'd Never Survive a Dire Wolf* i Mammoth Files. Flera äldre videor har beskrivningsraden "More from Beast of Ages: De-Extinction Facts:" med en länk till den gamla listan; inte rörd.
