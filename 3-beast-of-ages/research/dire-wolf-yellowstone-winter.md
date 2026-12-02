@@ -16,6 +16,7 @@ Byggd 2026-11-27 med WebSearch. En rad per faktum, källa och datum. Kritikerna 
 | C8 | Den vita pälsen: i stället för dire wolf-varianterna (risk för skador) stängde man av pigmentgener med varianter som finns hos gråvargar. | Scientific American, Colossal |
 | C9 | Embryona bars av hundar som surrogatmödrar. | Scientific American |
 | C10 | En expertgrupp för hunddjur som ger råd till IUCN avvisade i april 2025 att kalla dem dire wolves. Jacquelyn Gill: "genetically modified gray wolf". | Scientific American, Nat Geo |
+| C12 | 2026-12-01 visade Colossal två nya valpar, Baer (född 18 september 2026) och Ghost (född 30 oktober 2026), bröder ur en ny donatorcellinje som inte är släkt med gråvargen bakom de tre första. Flocken är fem. Samma metod: 20 ändringar på 14 gener. | PR Newswire 2026-12-01 (Colossal), Reuters, National Geographic, Axios 2026-12-01 |
 | C11 | Colossal vill på sikt ha en flock på 6–8. Ben Lamm (CNBC okt 2026): "we could even have more dire wolves, too" inom ett till två år. | CNBC 2026-10-10, Yahoo |
 
 ## 2. Den riktiga dire wolf
@@ -62,3 +63,9 @@ Byggd 2026-11-27 med WebSearch. En rad per faktum, källa och datum. Kritikerna 
 - "Gray wolves with 20 edits" som citat från Beth Shapiro: ordagrant citat ej bekräftat.
 - 150 lb för den riktiga dire wolf: ej bekräftat.
 - Att dire wolves jagade häst och bison som säkert faktum.
+
+## 6. Rättat 2026-12-02
+
+- D4: käken från Medicine Hat, Alberta (cirka 50° N, norr om Yellowstone) beskrevs 2023 av Reynolds m.fl. som den nordligaste dire wolf-uppgiften. Manuset säger därför inte längre att fynden norrut är "not settled", utan: "Only a handful have been reported this far north, the clearest of them a single jaw from Alberta in Canada."
+- C4: att Colossal inte planerar utsläpp är belagt för de tre första vargarna, inte upprepat för valparna. Manuset säger "Colossal has said it has no plans to release its wolves into the wild."
+- C12: en källa i sökresultaten anger 26 september för Baer; USA Today, Dallas Morning News och Interesting Engineering anger 18 september, liksom pressmeddelandet.

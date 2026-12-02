@@ -2,7 +2,7 @@
 
 Beast of Ages. Manus och leveranspaket i samma fil, paketet överst.
 
-**Status: klart att spela in.** 1 810 ord (cirka 12 minuter), 2026-11-27. Tre rundor manusloop (taket): runda 1 underkände alla fyra; i runda 2 godkände krok och hantverk; i runda 3 godkände faktagranskaren och de sista rättningarna från klarhet gjordes direkt. Runda 1 flyttade löftet till första halvminuten, strök La Brea och en mening om att arterna levde sida vid sida, och skärpte ärlighetsraden (allt efter utsläppet är påhittat). Runda 2 lade till nära-ögat-scenen dag 60, tidsräkningen vid halvtid och i slutet, och hund-genen i run tre. Idé av Mathias 2026-11-26 (vald ur tre idéer byggda på modellen Era Swap, `../reference/modell-era-swap.md`). Faktabank: `../research/dire-wolf-yellowstone-winter.md`.
+**Status: klart att spela in, version 2026-12-02.** 1818 ord (cirka 12 minuter). Ändrat 2026-12-02 på Mathias ord, innan klipparen börjat: (1) öppningen är nu scenen och löftet, inom cirka 20 sekunder, (2) forskningsstycket är flyttat från starten till Remus del, där det betalas, (3) de två nya valparna Baer och Ghost (Colossal 2026-12-01) är med, (4) CTA:n pekar på Own a Dodo. Skälen står i `../strategi/tittarkurvor.md`. De ändrade delarna är faktagranskade en gång 2026-12-02 (två rättningar införda: Alberta-käken och formuleringen om utsläpp). Förra versionen: 1 810 ord, 2026-11-27. Tre rundor manusloop (taket): runda 1 underkände alla fyra; i runda 2 godkände krok och hantverk; i runda 3 godkände faktagranskaren och de sista rättningarna från klarhet gjordes direkt. Runda 1 flyttade löftet till första halvminuten, strök La Brea och en mening om att arterna levde sida vid sida, och skärpte ärlighetsraden (allt efter utsläppet är påhittat). Runda 2 lade till nära-ögat-scenen dag 60, tidsräkningen vid halvtid och i slutet, och hund-genen i run tre. Idé av Mathias 2026-11-26 (vald ur tre idéer byggda på modellen Era Swap, `../reference/modell-era-swap.md`). Faktabank: `../research/dire-wolf-yellowstone-winter.md`.
 
 **Grinden 2026-11-27, grön.**
 
@@ -31,7 +31,7 @@ Beast of Ages. Manus och leveranspaket i samma fil, paketet överst.
 | "Hold on to that, it decides who wins" | Att de genetiskt är gråvargar avgör vem som vinner | Run tre |
 | Varför dör vargar i Yellowstone? | Andra vargar inne i parken, människor utanför | Run ett och två |
 
-**A1. Första meningen:** *"On the first of October, two white wolves turned two years old."*
+**A1. Första meningen:** *"The first of November. The Lamar Valley, Yellowstone."* Löftet (tre klockor, bara en kvar i april) står i första stycket, cirka 20 sekunder in.
 
 **B. Titlar**
 1. **Could Colossal's Dire Wolves Survive One Winter in Yellowstone?** (Mathias val)
@@ -46,21 +46,20 @@ Beast of Ages. Manus och leveranspaket i samma fil, paketet överst.
 3. `3-day-1-in-the-wild.jpg`: ljus Era Swap-stil, vit varg på en snöig väg, bison och en jeep utan märke, **DAY 1 IN THE WILD**.
 
 **D. Beskrivning**
-> Colossal Biosciences' three "dire wolves", Romulus, Remus and Khaleesi, turned two in 2026 and live on a private preserve. The company says they will never be released. So what if they were? We drop all three into Yellowstone on the first of November, where 84 wild wolves already live, and give each one a clock. One winter. Who makes it to spring?
+> Colossal Biosciences now has five "dire wolves": Romulus, Remus and Khaleesi, and the pups Baer and Ghost, announced on 1 December 2026. The company has no plans to release any of them. So what if it did? We drop the three adults into Yellowstone on the first of November, where 84 wild wolves already live, and give each one a clock. One winter. Who makes it to spring?
 >
-> The release and the clocks are the only made-up part. Everything else is real: the wolves' weights, Yellowstone's 2025 wolf count, why wolves die in the park, what happens to wolves that step outside it, and what the DNA says about the real dire wolf.
+> The release, and everything that happens to the three wolves after it, is made up. Everything else is real: the wolves' weights, Yellowstone's 2025 wolf count, why wolves die in the park, what happens to wolves that step outside it, and what the DNA says about the real dire wolf.
 >
 > Sources: Colossal Biosciences and PEOPLE (two-year health report, Oct 2026); CNBC (Oct 2026); Perri et al., Nature (2021); Dundas (1999); Reynolds et al., Journal of Quaternary Science (2023); Yellowstone Wolf, Cougar and Elk Project Annual Report 2025 (NPS); NPS Wolf Ecology; NPS (Sept 2021), NPR (April 2022); Montana FWP elk count via Bozeman Daily Chronicle (2025); Scientific American and National Geographic on the edits and the IUCN canid experts' statement.
 
 **E. Fäst kommentar**
-> The real dire wolf left no trace of mating with gray wolves in its DNA. Colossal's three are gray wolves with 20 edits. That one difference decides this whole winter. Which of the three would you have bet on?
+> The real dire wolf left no trace of mating with gray wolves in its DNA. Colossal's wolves, now five with the pups Baer and Ghost, started as gray wolf cells with 20 edits. That one difference decides this whole winter. Which of the three would you have bet on?
 
-**CTA:** Watch "15 Facts About the Mastodon That Make No Sense" next. (Kanalens senaste video, `youtube.md`.)
+**CTA:** Watch "Why You'd Never Want To Own A Dodo" next. (Kanalens senaste långvideo 2026-12-02; kontrollera samma dag som uppladdningen.)
 
 **Kapitel**
 ```
 00:00 The gate opens
-Before the gate: what's walking out
 Run one: Romulus
 Run two: Khaleesi
 Run three: Remus
@@ -71,21 +70,15 @@ The final count
 
 ## Del 2: Manuset
 
-Two years ago, on the first of October, dogs gave birth to two white wolf pups. Today Romulus weighs 134 pounds. His brother Remus weighs 132. Their sister Khaleesi, a few months younger, weighs 102. They live on a private preserve of more than 2,000 acres, and the company that made them, Colossal Biosciences, calls them dire wolves. Colossal says it has no plans to release them into the wild.
+The first of November. The Lamar Valley, Yellowstone. A gate opens, and three white wolves step into snow they have never smelled. You are one of them. Each of you gets a clock. It runs until April, and only one of you will still be running when it stops.
 
-So we're going to do it here, once, on paper. The first of November. The Lamar Valley, Yellowstone. The gate opens, and three white wolves step into snow they have never smelled. Each of you gets a clock. It runs until April, and only one of you will still be running when it stops. At the last count, 84 wild wolves lived in this park. Their ancestors arrived the same way you do, out of a gate. In 1995 and 1996, wolves from Canada were let go here, 41 in all, about seventy years after the last known wolf pack in Yellowstone was killed.
+None of this has happened. The release is made up, and so is everything that happens to these three after it. The wolves, the park and every way a wolf dies here are real.
 
-The release is made up, and so is everything that happens to these three after it. The wolves, the park and every way a wolf dies here are real.
+Romulus weighs 134 pounds. His brother Remus weighs 132. They are two years old. Their sister Khaleesi, a few months younger, weighs 102. They live on a private preserve of more than 2,000 acres, and the company that made them, Colossal Biosciences, calls them dire wolves. Many outside scientists call them something else. Hold on to that. By April, it decides who wins.
 
-Before the gate opens, you should know what's walking out.
+On the first of December 2026, Colossal showed the world two more: Baer and Ghost, brothers born this fall, Baer on the eighteenth of September and Ghost on the thirtieth of October. They are still pups, so in this story they stay home. Colossal has said it has no plans to release its wolves into the wild.
 
-The real dire wolf was not a big gray wolf. In 2021 a team led by Angela Perri read its DNA and published it in the journal Nature. Dire wolves split from the line that led to gray wolves nearly six million years ago. And their genes show no trace of them ever mating with gray wolves or coyotes.
-
-Colossal's three are something else. They started as gray wolf cells. The company made 20 small changes to their DNA, spread across 14 genes. Then dogs carried the pups as surrogate mothers. Even the white coat comes from gray wolf genes, because copying the dire wolf's own version risked harming the pups. In April 2025, a group of canine experts who advise the IUCN, the world's main conservation body, said these animals should not be called dire wolves. The scientist Jacquelyn Gill, who studies ice age animals, called them genetically modified gray wolves.
-
-Keep that in your head. By April, it decides who wins.
-
-Almost every dire wolf fossil ever found comes from well south of here. Yellowstone sits farther north than nearly all of them. A handful of bones have been claimed further north, and none of them is settled. The real dire wolf may never have walked this valley at all.
+So we do it here, once, on paper. At the last count, 84 wild wolves lived in this park. Their ancestors arrived the same way you do, out of a gate. In 1995 and 1996, wolves from Canada were let go here, 41 in all, about seventy years after the last known wolf pack in Yellowstone was killed.
 
 Run one.
 
@@ -169,9 +162,13 @@ To that pack, you don't smell like an ice age animal. You smell like a wolf.
 
 Because you are one.
 
-Remember Perri's study. The real dire wolf left no trace of ever mixing with gray wolves. If the real dire wolf had walked into this valley, there would have been no family to join. Just a fight, every winter, until it lost.
+This is the thing you were told to hold on to. You started as gray wolf cells. Colossal made 20 small changes to the DNA, spread across 14 genes, and dogs carried you as surrogate mothers. Even your white coat comes from gray wolf genes, because copying the dire wolf's own version risked harming the pups.
 
-You were built from a gray wolf. Twenty changes on 14 genes.
+In April 2025, a group of canine experts who advise the IUCN, the world's main conservation body, said animals like you should not be called dire wolves. The scientist Jacquelyn Gill, who studies ice age animals, called you genetically modified gray wolves.
+
+The real dire wolf was a different animal. In 2021 a team led by Angela Perri read its DNA and published it in the journal Nature. Dire wolves split from the line that led to gray wolves nearly six million years ago, and their genes show no trace of them ever mating with gray wolves or coyotes.
+
+So if a real dire wolf had walked into this valley, there would have been no family to join. Just a fight, every winter, until it lost. And it may never have set foot in this valley at all. Almost every dire wolf fossil ever found comes from well south of here. Only a handful have been reported this far north, the clearest of them a single jaw from Alberta in Canada.
 
 And this park has taken in a bit of dog before. In 2009, a study in the journal Science traced the black coat of Yellowstone's black wolves to a gene that came from domestic dogs, picked up when wolves and dogs mated long ago. For years, nearly half the wolves out here carried a piece of dog. You only had one for a mother, and she gave you none of her genes.
 
@@ -183,4 +180,4 @@ In our version, somewhere in the north of the park, there's a pale male in a pac
 
 The only dire wolf who makes it through a Yellowstone winter is the one who stops being a dire wolf.
 
-Watch "15 Facts About the Mastodon That Make No Sense" next.
+Watch "Why You'd Never Want To Own A Dodo" next.
