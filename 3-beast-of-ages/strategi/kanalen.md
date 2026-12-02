@@ -111,8 +111,11 @@ video från och med nu: `../publicering/uppfoljning.md`.*
 Handle @beastofages. Skapad 2025-09-16. Land SE, språk engelska.
 
 **90 dagar (2026-08-09 till 2026-11-07):** +160 prenumeranter, +115 945 visningar, 25 videor
-publicerade (ungefär två i veckan). Kanalens beskrivning säger "New long-form videos every
-Tuesday and Friday" och "Start here: 15 Mindblowing Facts About De-Extinct Dire-Wolf Pups".
+publicerade (ungefär två i veckan). Kanalens beskrivning sa då "New long-form videos every
+Tuesday and Friday"; den byttes 2026-11-07 till "New long-form videos every week." och
+"Start here: the 15 Facts That Make No Sense playlist". **2026-12-02:** nya videor är
+spontana och 15 Facts är avslutad, så båda raderna ska bort eller bytas (Cowork-instruktion
+del 4, del B).
 Spellistor (7): De-Extinction Facts · Ice Age Mysteries · Coming Back... But · 15 Facts About
 De-Extinct Animals · The Moa Project · The Woolly Mammoth Files · De-Extinct: Bringing Back the
 Dire Wolf.

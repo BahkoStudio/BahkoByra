@@ -10,7 +10,7 @@ utan att CTA-raden i manuset byts. Statusen per manus står i `../manus/README.m
 
 | Plats | Manus | Fönster | CTA-mål |
 |---|---|---|---|
-| 1 | `../manus/dire-wolf-yellowstone-winter.md`, *Could Colossal's Dire Wolves Survive One Winter in Yellowstone?* | Inom två veckor, senast 2026-12-11. Lördag 17:00 eller onsdag 19:00 | Mastodonten (senaste videon) |
+| 1 | `../manus/dire-wolf-yellowstone-winter.md`, *Could Colossal's Dire Wolves Survive One Winter in Yellowstone?* **Manuset är inläst och skickat till klipparen (Mathias 2026-12-02); det ändras inte mer.** Avsnitt ett i ramen *Could [animal] Survive One Winter in [place]?*, spellistan *Could They Survive Today?* | Så snart klippet är klart, senast 2026-12-11 | Mastodonten (senaste videon) |
 | 2 | `../manus/dodo-hatch-from-a-chicken.md`, *The Dodo Is Coming Back... But It Will Hatch From a Chicken* | Efter skräckvargen. A0 kontrolleras live samma dag | Skräckvargen i Yellowstone |
 
 Tabellen längre ner är den gamla kön från 2026-11-07 och står kvar som historik.

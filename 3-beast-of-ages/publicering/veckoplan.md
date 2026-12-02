@@ -1,5 +1,8 @@
 # Veckoplan: en sida, två videor i veckan
 
+**Vilar sedan 2026-12-02.** Mathias: nya videor är spontana, inga fasta dagar. Planen nedan
+står kvar som stöd för veckor då två videor ändå ska ut. `../youtube.md` vinner.
+
 *Skapad 2026-11-07 (panelens beslut 11). Ersätter `studio-playbook.md` §11, `studio-plan-v2.md`
 Del E och Del 3–4 i `../strategi/medlemsstrategi-cowork.md`. Svensk tid. Mathias cirka 6 timmar
 i veckan. Kan onsdagsfönstret inte fyllas en vecka utgår video B; planen bryts inte.*

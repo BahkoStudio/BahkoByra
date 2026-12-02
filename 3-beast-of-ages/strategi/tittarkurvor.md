@@ -50,7 +50,9 @@ Vad paret säger:
 4. **Mitten är lika.** Skillnaden mellan formerna ligger i den första och den sista minuten.
 5. **Slutet håller bättre i scenen** (23 mot 18 %).
 
-Följd för `manus/dire-wolf-yellowstone-winter.md`: blocket "Before the gate opens, you should know what's walking out" (Perri 2021, 20 ändringar på 14 gener, IUCN, Gill) ligger direkt efter öppningen och är samma mönster som dodons läcka.
+Följd för `manus/dire-wolf-yellowstone-winter.md`: blocket "Before the gate opens, you should know what's walking out" (Perri 2021, 20 ändringar på 14 gener, IUCN, Gill) ligger direkt efter öppningen och är samma mönster som dodons läcka. **Manuset var redan
+inläst och skickat till klipparen 2026-12-02, så det ändras inte.** Läxan gäller nästa manus,
+och skräckvargens kurva vid dag 7 visar om läckan syns.
 
 ## 3. Alla sex bredvid varandra (läst 2026-12-02)
 

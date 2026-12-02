@@ -18,7 +18,10 @@ Bocka av allt innan videon blir offentlig.
 - [ ] **Taggar** som beskriver djuret och ämnet, inte bara "Beast of Ages". Inga taggar om
       djur som inte är med i videon.
 - [ ] **Slutskärm** med mallen "en video + en spellista + prenumerera": videon är exakt den
-      CTA:n i ljudet säger, spellistan är serielistan *15 Facts That Make No Sense*.
+      CTA:n i ljudet säger, spellistan är videons egen serie (`../youtube.md`, steg 7). För
+      skräckvargen i Yellowstone: *De-Extinct: Bringing Back the Dire Wolf* tills
+      *Could They Survive Today?* har två avsnitt.
+- [ ] **Spellistor:** videon ligger i sin serie, och i djurets lista om en sådan finns.
 - [ ] **Fäst kommentar**, högst två meningar, ur paketet.
 - [ ] **CTA-videon i ljudet finns och är offentlig** (kontrollera i Studio samma dag, eller
       med `vidiq_channel_videos({ videoFormat: 'long', popular: false })`). Saknas den:
@@ -28,10 +31,12 @@ Bocka av allt innan videon blir offentlig.
       straff (`../reference/youtube-ordlista.md`).
 - [ ] **Tre miniatyrer, alltid:** Studio → Information → Testa och jämför → ladda upp 1, 2, 3.
       YouTube utser vinnaren på **tittartidsandel, inte klick**, så döm inte testet på CTR.
-- [ ] **Mid-rolls PÅ**, manuellt placerade i bryggorna (Mall E: efter fakta 4, 8, 12),
-      automatiska placeringar bort; annonsikonen grön före publicering.
+- [ ] **Mid-rolls PÅ**, manuellt placerade i bryggorna mellan delarna, aldrig mitt i en
+      scen och aldrig före 2:00; automatiska placeringar bort; annonsikonen grön före
+      publicering. (Valparna tappade 1 951 tittare i ett enda ögonblick vid 6:47, troligen
+      en reklampaus, `../strategi/tittarkurvor.md`.)
 - [ ] **Tackrutan** sista 5 sekunderna visar medlemmarnas namn (`../produktion/README.md`).
-- [ ] **48-timmarsklockan** startar när videon blir offentlig.
+- [ ] **Rör inte miniatyrerna** medan Test & Compare pågår (`../youtube.md`, steg 7).
 
 ## Dag 1–2 efter publicering (15 minuter)
 
@@ -39,54 +44,33 @@ Bocka av allt innan videon blir offentlig.
       engelska svarsutkast med källa; Mathias klistrar in i Studio → Kommentarer → filtret
       "Jag har inte svarat" och hjärtar de tre bästa. Mall: "Good question. [One-sentence
       answer with the source's name.]"
-- [ ] Community-inlägg **Fakta 16** (paketets rad F, `../paket/README.md`), offentligt.
+- [ ] Community-inlägg med **ett extra fakta** ur faktabanken (paketets rad F,
+      `../paket/README.md`), offentligt.
 - [ ] **Script & Sources** som medlemsinlägg (`../strategi/medlemsstrategi-cowork.md`).
 - [ ] Fäst kommentar och slutskärm kontrollerade; slutskärmen på de fem dire wolf-videorna
-      bytt till den nya videon om den är Mall E (`studio-plan-v2.md`, A4).
-
-**Dodon nu (2026-11-07):** rösten i dodons sista 20 sekunder säger "15 Facts About the
-Tasmanian Tiger That Make No Sense" (manusets sista rad), och den videon är inte publicerad
-(kontrollerat med `vidiq_channel_videos` 2026-11-07). Sätt dodons slutskärm (Studio →
-Innehåll → dodon → Redigerare → Slutskärm → Video → Välj en viss video) till moa-listan tills
-pungvargen är ute. Pungvargen har plats 2 i `ko.md` så löftet infrias inom två veckor.
+      byts till den nya videon när den handlar om skräckvargen (`studio-plan-v2.md`, A4).
 
 ## Uppföljning
 
 Siffrorna läses i Studio (Innehåll → videon → Statistik), aldrig ur minnet, och skrivs in i
-`uppfoljning.md` (en rad per video) så nästa beslut har dem. vidIQ bara för CTA-kontrollen
-och kommentarerna (`../skills.md`, Budget per video).
+`uppfoljning.md` (en rad per video). **Mätpunkterna och gränserna står i `../youtube.md`,
+steg 7**, och bara där. Kort:
 
-| När | Vad du tittar på |
+| När | Vad som läses |
 |---|---|
-| **48 timmar** | Har videon fått visningar alls? Klickfrekvens på miniatyren (ribban 7–10 %), hur många som är kvar vid **30 sekunder** (YouTube rapporterar det direkt; över 70 %, över 80 % är "killer intro") och vid första minuten. Stämmer titel, miniatyr, beskrivning, kapitel och taggar? |
-| **7 dagar** | Visningar mot kanalens median (inte snittet). **Tittad andel** (average percentage viewed, ribban 45 %), inte tittad tid, som beror på längden. Var trafiken kommer ifrån: startsidan, sök eller förslag |
-| **28 dagar** | Domen. Visningar mot utliggarribban, se nedan. Döm inte ett format före dag 28 (vidIQ rapporterar dag 28) |
+| **Dag 2** | Visade miniatyrer och klick. Bara läsa; miniatyren byts aldrig under ett pågående test |
+| **Dag 5–9** | Klick och första 30 sekunderna mot våra fem senaste. Ny titel ELLER ny miniatyr, en sak i taget (`ompaketering.md`) |
+| **Dag 7** | Tittarkurvan (exporten "Behållande av tittarintresse", läst med `yt-retention` bredvid en annan video), trafikkällor, nya mot återkommande tittare, klick på slutskärmen. Skrivs i `../strategi/tittarkurvor.md` |
+| **Dag 28** | Domen: visningar mot målet 100 000, klick, tittad andel. Median, aldrig snitt |
 
 ## Beslutet: testa eller dubbla ner
 
-**Utliggarribban är 3 000–5 000 visningar.** Ordningen är fristående video, sedan format,
-sedan subnisch. Formatet uppfinns inte i förväg; det upptäcks när en enskild video går över
-ribban.
+Reglerna står i `../youtube.md`, avsnitt 4. Målet är 100 000 per video. En form som ger över
+5 000 vid dag 28 får ett försök till; två i rad under formens baslinje, och formen pausas.
+Källdokumentet: `../reference/testa-vs-dubbla-ner.md`.
 
-| Efter 28 dagar | Beslut |
-|---|---|
-| Under ribban | **Testa.** Nästa video prövar ett nytt format. Högst 1–3 videor i samma format innan du går vidare |
-| Över ribban | **Dubbla ner en gång och mät.** Gör en video till i samma format |
-| Nedslagningen slår originalet | Fortsätt tills det planar ut |
-| Nedslagningen slår inte originalet | Ett försök till. Slår inte heller det originalet: sluta och gå tillbaka till att testa |
-
-**Vad som räknas som utliggare (2026-11-07).** En video räknas som utliggare bara om den klarar
-BÅDA: över 3 000 visningar dag 28 OCH tittad andel över 40 %. Klarar den bara visningarna är
-det en halvvinst: formatet behålls, öppningen byggs om innan nästa video i formatet. Baslinje
-för Mall E är mammutlistan 5 972 (första utan nyhetsvåg). Stoppregel: två listor i rad under
-5 972 vid dag 28 = Mall E pausas. **Mall E avslutad 2026-11-27 (Mathias), se `../youtube.md`:
-pungvargen 280 och mastodonten 253.** Läget: moa 7 629 / 29,5 % och dodo 4 781 på fyra dygn /
-32,5 % klarar visningarna men inte behållningen; rankningen 2 741 / 22,5 % klarar ingen.
-
-Testa hela tiden parallellt, även när en nedslagning fungerar. Räkna med att en nedslagning
-ger färre visningar än originalet; det betyder inte att den misslyckats. Hela regelverket med
-exempel står i `../youtube.md` ("Testa eller dubbla ner") och källdokumentet i
-`../reference/testa-vs-dubbla-ner.md`.
+*Äldre ribbor (3 000–5 000 med 40 %-krav, 7–10 % klick, 45 % tittad andel, Mall E och dess
+stoppregel) togs bort härifrån 2026-12-02. De står kvar i `../reference/arkiv/youtube-2026-11-27.md`.*
 
 Beslutet skrivs in och nästa idé väljs i `../ideer/`.
 
@@ -96,6 +80,7 @@ Beslutet skrivs in och nästa idé väljs i `../ideer/`.
 |---|---|
 | `studio-playbook.md` | Inställningarna i YouTube Studio och checklistan per video, byggd på kanalens egen statistik |
 | `studio-plan-v2.md` | Det som är kvar i Studio, sök och att behålla tittarna |
-| `ko.md` | Inspelningskön: fyra platser, CTA-mål per rad, Mathias flyttar datum men inte ordning |
+| `ko.md` | Inspelningskön och CTA-mål per rad |
+| `ompaketering.md` | Ny titel eller miniatyr på videor med lågt klick: rutin, kö, journal |
 | `uppfoljning.md` | En rad per publicerad video: 48 h, dag 7, dag 28, beslut |
-| `veckoplan.md` | Veckorytmen: två videor i veckan, Mathias cirka 6 timmar, vidIQ-budget |
+| `veckoplan.md` | Äldre veckorytm (två videor i veckan). Vilar: nya videor är spontana sedan 2026-12-02 |

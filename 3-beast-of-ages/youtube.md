@@ -189,7 +189,12 @@ alla manus: `manus/README.md`.
 
 ### Steg 7. Publicering och mätning
 
-- **Tider:** lördag 17:00 eller onsdag 19:00 svensk tid. **Takt:** minst en video i veckan.
+- **Nya videor är spontana** (Mathias 2026-12-02): inga fasta dagar och ingen utlovad takt,
+  varken i reglerna eller i kanalbeskrivningen. Går tiden att välja är lördag 17:00 och
+  onsdag 19:00 svensk tid de tider publiken är vaken (Studio 2026-11-07).
+- **Serien:** varje video läggs i en spellista. Skräckvargen i Yellowstone är avsnitt ett i
+  ramen *Could [animal] Survive One Winter in [place]?* och öppnar spellistan
+  **Could They Survive Today?** Den läggs också i *De-Extinct: Bringing Back the Dire Wolf*.
 - Tre miniatyrer i Test & Compare från start. Checklistan: `publicering/README.md`.
 
 | När | Vad som läses | Vad som görs |
@@ -269,5 +274,7 @@ De fyra `yt-`skillsen är en låst, granskad kopia (2026-12-02). Den här filen 
   räkningen rättad (visade miniatyrer gånger klick förklarar bara en del av visningarna),
   flaskhalsen kallas hypotes, miniatyren byts aldrig under ett pågående test, dag 7 läser
   också trafikkällor, och filen har regelstopp.
+- På Mathias ord samma dag, efter regelstoppet: nya videor är spontana (inga fasta dagar),
+  och skräckvargen i Yellowstone öppnar serien *Could They Survive Today?*
 - Borttaget ur filen: historiken om 464 000-videon, konkurrentresonemangen, de gamla manusen
   från 2025 och rättelserna av äldre regler. Allt står kvar i arkivkopian.
