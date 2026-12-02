@@ -58,3 +58,28 @@ Nya miniatyrer 2026-11-27 i lagerstilen (ansiktet framför texten, Mathias önsk
 | Datum | Video | Vad byttes | Från → till | Visn/timme 3 dagar före | Visn/timme 3 dagar efter | Lärdom |
 |---|---|---|---|---|---|---|
 | | | | | | | |
+
+## Läget 2026-12-02
+
+Mathias har själv bytt titel på fyra videor (mellan 27 november och 2 december): rhinon (*Only Two Northern White Rhinos Are Left! (Both Are Female)*), Ranked (*The Mammoth Is Not the Best Animal to Bring Back!*), South Dakota (*61 Mammoths Died in One South Dakota Pond! (Almost All Were Young Males)*) och *Why Were Mammoths So Big?*. Datum och visningar per timme före bytet är inte nedskrivna.
+
+Alla titlar i kärnämnet kördes genom `yt-package` 2026-12-02. Elva är över 60 tecken. Sju byts via Cowork (instruktion del 5), alla videor under 2 000 visningar:
+
+| Video | Tecken före | Ny titel | Tecken |
+|---|---|---|---|
+| South Dakota | 72 | 61 Mammoths Died in One South Dakota Pond | 41 |
+| Mammutmusen, tre gener | 74 | Only 3 Genes in the "Woolly Mammoth Mouse" Are Mammoth | 55 |
+| Moa: bygga ägget | 68 | The Moa Can't Come Back Until Scientists Build Its Egg | 54 |
+| Råttan och minken | 66 | 2 Extinct Animals That Should Be Easy to Bring Back | 50 |
+| Valparna och människor | 66 | Why Dire Wolf Pups React Differently to Humans | 46 |
+| Mammuten dröjer | 63 | Why the Woolly Mammoth Is Taking Longer Than Expected | 53 |
+| Mammuten och musen | 62 | The Woolly Mammoth's Return Started With a Mouse | 47 |
+
+Inte ändrade, med avsikt: de som fungerar (valparna, pungvargen 27 912, dire wolf-videorna över 10 000, moa-ägget 9 601, de fyra listorna över 6 000) och listtitlarna, eftersom titeln måste stämma med videon. Två över 60 tecken står kvar av det skälet: *15 De-Extinct Mammoth Facts…* (69) och *Colossal's Dire Wolf Experiment…* (62). *The De-Extinction That Could Go Wrong…* (61) står kvar för att innehållet inte är läst.
+
+Det här bryter mot "en video i veckan": sju titlar byts samma dag. Videorna var stilla, så det går inte att förstöra en pågående mätning, men det går heller inte att säga vilken enskild ändring som hjälpte.
+
+Miniatyrer som Mathias laddar upp själv (Cowork når inte filerna), tidigast tre dagar efter titelbytet på samma video:
+- Own a Dodo, nu: `own-a-dodo/1-your-new-pet.jpg`, `2-it-eats-rocks.jpg`, `3-it-bites-lager.jpg` i Test & Compare. Titeln rörs inte. Klick i bläddringen 3,1 % med nuvarande "A DEADLY GIFT..".
+- Moa: bygga ägget, från 2026-12-05: `moa-build-its-egg/3-no-egg-no-moa-svartvit.jpg`.
+- Why Were Mammoths So Big?, när titelbytet är tre dagar gammalt: `mammoths-so-big/2-not-just-the-cold-lager.jpg`.
