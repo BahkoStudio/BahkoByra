@@ -9,8 +9,8 @@ Den här filen är samma innehåll som text. Ändras den ena ska den andra ändr
 
 Så går det till, från första samtalet till kund:
 
-1. **Förbered.** Namnet och en konkret sak på deras sida.
-2. **Ring.** Öppningen, kroppen och mejlet. Samtalet är klart när de har svarat ok.
+1. **Hitta leadet.** Två ord på Google, sista firman på kartan och en smärta på deras sida.
+2. **Ring.** Ägaren dag 1, 3, 5 och 7. Samtalet är klart när de har svarat ok på mejlet.
 3. **Förslaget.** Vi bygger och skickar det inom 48 timmar.
 4. **Följ upp.** Gillar de förslaget bestämmer ni en dag för ett samtal.
 5. **Mötet.** 15 minuter. Här, och först här, sägs priset.
@@ -19,44 +19,86 @@ I det kalla samtalet bokas inget möte. Där sägs inget pris, inga kundcase och
 
 ---
 
-## 1. Förbered leadet (3 minuter)
+## 1. Hitta leadet (3 minuter)
 
-1. **Öppna leadet i CRM:et.** Stämmer företagsnamnet som de själva skriver det, och numret? Har vi ringt förut?
-2. **Hitta namnet.** Ägarens förnamn står ofta på sidan. Finns det inget: säg "Hej!" och fråga efter den som äger firman. Gissa aldrig.
-3. **Hitta smärtan.** Öppna deras sida i mobilen och gå igenom frågorna nedan.
-4. **Skriv smärtan i en mening** i CRM:et. Du ska kunna säga den utan att läsa.
+1. **Sök på två ord på Google:** branschen och staden. Till exempel "kakel i linköping" eller "målare i västerås".
+2. **Öppna kartan** i sökresultatet, så du får hela listan med firmor.
+3. **Gå till sista sidan och ta den sista firman.** Är det fyra sidor går du till sida fyra och tar den längst ner. Där syns firmorna minst, och där är behovet störst.
+4. **Nästa gång tar du den näst sista**, och så vidare uppåt i listan.
+5. **Kolla i CRM:et** att vi inte redan har ringt dem.
+6. **Ta ägarens förnamn** om det står på sidan eller i Google-profilen. Gissa aldrig.
 
-**[SMÄRTA]** är en konkret sak på deras sida som kostar dem kunder. Läs sidan som en kund med tre firmor öppna i mobilen. Stanna vid den första frågan som brister:
+**[SMÄRTA]** är det viktigaste i hela samtalet.
 
-1. Hittar jag telefonnumret direkt, utan att öppna en meny?
-2. Förstår jag på fem sekunder vad de gör och var?
-3. Finns bilder på riktiga jobb?
-4. Finns ett sätt att be om offert?
-5. Ser sidan gammal ut?
-6. Har de ingen sida alls?
+- **Har de en hemsida?** Bra. Öppna den i mobilen och läs den som en kund som har tre firmor öppna. Det du snubblar på är smärtan.
+- **Har de ingen hemsida?** Då är det smärtan: den som hittar dem på kartan har ingen sida att titta på innan de ringer.
+
+Sju frågor som hittar den:
+
+1. **Är den snabb?** Syns något direkt i mobilen, eller står du och väntar?
+2. **Är den krånglig?** Hittar du telefonnumret utan att leta i en meny?
+3. **Är det mycket text?** Långa stycken som ingen orkar läsa.
+4. **Är den rätt uppbyggd?** Förstår du på fem sekunder vad de gör och var?
+5. **Hade du köpt av dem?** Riktiga bilder på jobb, eller köpta bilder och inget mer?
+6. **Funkar allt smidigt?** Trasiga bilder, länkar som inte går någonstans, knappar som inte gör något.
+7. **Kan man skicka in ett formulär?** Finns det ett, och går det att fylla i i mobilen? Gå fram till skicka-knappen, men skicka inte.
+
+Välj en smärta och vad den kostar dem:
+
+| Kostar dem | Till exempel |
+|---|---|
+| Tid | "man måste leta efter numret", "allt står i en lång text" |
+| Pengar | "det finns inget sätt att be om offert", "sidan laddar så länge att folk hinner gå" |
+| Risk | "formuläret går inte att skicka i mobilen", "länkarna leder ingenstans" |
+| Rykte | "det finns inga bilder på jobb ni har gjort", "sidan ser äldre ut än firman är" |
+
+En smärta räcker. Skriv den i en mening i CRM:et, så du kan säga den utan att läsa.
 
 - Bra: "man måste öppna menyn för att hitta numret i mobilen"
-- Bra: "det finns inga bilder på jobb ni har gjort"
+- Bra: "formuläret går inte att skicka från mobilen"
 - Dåligt: "er hemsida är ful och gammal"
 - Dåligt: "ni borde synas bättre på Google"
 
-Är sidan faktiskt bra ringer du nästa firma.
+Är sidan faktiskt bra tar du nästa firma uppåt i listan.
 
 ---
 
 ## 2. Manuset: kalla samtalet
 
-Tala lugnt. Lär dig stommen och säg den med egna ord.
+Vem som svarar avgör vad du gör. Nio gånger av tio är det ägaren, så nästan allt handlar om ägaren.
 
-### Öppningen
+| Vem svarar | Ditt jobb |
+|---|---|
+| Ägaren | Få ett klart besked. All din energi läggs här |
+| Någon annan | En mening: när kan jag nå ägaren? Sen lägger du på |
+| Ingen | Ring två gånger, tala in ett kort meddelande, följ schemat |
 
-> "Hej [NAMN]! [Ditt förnamn] heter jag, jag ringer från Bahko Byrå. Jag kikade på er hemsida och märkte att [SMÄRTA]. Det är lite därför jag ringer. Har du en minut över för att kanske hitta en lösning?"
+**Schemat, fyra samtal, sen stänger du:**
 
-- **Ja:** kör kroppen direkt.
-- **Nej:** tacka vänligt och logga.
+| Dag | Vad samtalet gör |
+|---|---|
+| Dag 1 | Säger vem du är, vad du såg och frågar om en minut |
+| Dag 3 | Påminner om att du ringt och frågar om det är värt en minut |
+| Dag 5 | Ber om ett klart ja eller nej |
+| Dag 7 | Stänger. Sista gången du hör av dig |
+
+Ny dag, nytt samtal. Svarar ingen kör du nästa dag i schemat. Svarar ägaren någon gång säger du det som står för den dagen, och vid ett ja kör du mejlet.
+
+**Varje samtal med ägaren slutar med ett besked.** Ja: mejlet. Nej: tacka och stäng. En dag: skriv in den. Ett "kanske" räknas inte, fråga då vilket av de tre det är.
+
+### Dag 1: ägaren svarar
+
+> "Hej, är det [NAMN]?"
+
+Vänta på svaret. Vet du inte namnet: "Hej, är det du som äger [FÖRETAG]?"
+
+> "[Ditt förnamn] heter jag, jag ringer från Bahko Byrå. Jag hittade er på Google när jag sökte efter [BRANSCH] i [STAD], och märkte att [SMÄRTA]. Det är därför jag ringer. Har du en minut över för att kanske hitta en lösning?"
+
+- **Ja:** kör mejlet direkt.
+- **Nej eller inte nu:** "Helt okej. Ska jag ringa en annan dag, eller ska jag släppa det?" En dag: skriv in den. Släpp: tacka och logga Nej tack.
 - **"Vem är du?":** "Vi bygger hemsidor åt lokala företag, och jag ringer bara när jag har sett något konkret." Sen tillbaka till frågan.
 
-### Kroppen
+### Ja: mejladressen och ett ok
 
 > "Jag ska vara snabb. [SMÄRTA] är en sån grej som gör att folk ringer nästa firma, fast ni antagligen gör ett bättre jobb.
 >
@@ -64,11 +106,7 @@ Tala lugnt. Lär dig stommen och säg den med egna ord.
 >
 > Vad har ni för mejladress?"
 
-Var tyst efter frågan.
-
-### Mejlet
-
-Mejlet är för att se vilka som är seriösa.
+Var tyst efter frågan. Mejlet är för att se vilka som är seriösa.
 
 > "Då tar jag den: [läs upp adressen]. Stämmer det?"
 >
@@ -84,11 +122,11 @@ Mejlet skickas från kontakta@bahkobyra.se. Ren text, ingen länk, ingen bild, i
 
 Läs upp adressen tecken för tecken. Skicka mejlet medan ni pratar och vänta kvar i luren tills svaret syns. Allt räknas som ett ok: "ok", "ja", en tumme upp eller ett tomt svar.
 
-Om mejlet inte syns, i den här ordningen:
+Syns inget mejl: 1. "Dra ner i inkorgen så den uppdateras." 2. "Kolla i skräpposten, det heter 'Svara OK'." 3. Läs upp adressen igen. Fel: rätta och skicka om. Rätt: "Har du en annan mejl vi kan ta?"
 
-1. "Det kan ta en halv minut. Dra ner i inkorgen så den uppdateras."
-2. "Kolla i skräpposten, det heter 'Svara OK'."
-3. Läs upp adressen en gång till. Var den fel: rätta och skicka om. Var den rätt: "Har du en annan mejl vi kan ta?"
+Kan de inte kolla nu: "Inga problem. Svara ok när du ser det, så sätter vi igång." Inget svar efter två dagar: skicka sms:et en gång.
+
+> "Hej [NAMN]! Mejlet 'Svara OK' ligger i din inkorg. Svara ok, så bygger vi förslaget till [FÖRETAG]. /[Ditt förnamn], Bahko Byrå"
 
 När svaret har kommit:
 
@@ -96,25 +134,43 @@ När svaret har kommit:
 
 **Inget svar på mejlet = inget förslag byggs.** Ett muntligt "ja" räknas inte.
 
-### Om de inte kan kolla mejlen nu
+### Dag 3: påminn om att du har ringt
 
-> "Inga problem. Svara ok när du ser det, så sätter vi igång. Förslaget kommer inom 48 timmar efter ditt svar."
+> "Hej [NAMN], [Ditt förnamn] från Bahko Byrå. Jag ringde tidigare i veckan, efter att jag märkt att [SMÄRTA] på er sida. Är det värt en minut, eller ska jag släppa det?"
 
-Har svaret inte kommit efter två dagar skickar du ett sms. Sen vilar leadet en månad.
+Ja: kör mejlet. Släpp det: tacka och logga Nej tack. Ingen svarar: dag 5.
 
-> "Hej [NAMN]! Mejlet 'Svara OK' ligger i din inkorg. Svara ok, så bygger vi förslaget till [FÖRETAG]. /[Ditt förnamn], Bahko Byrå"
+### Dag 5: be om ett klart ja eller nej
 
-### Gatekeeper
+> "Hej [NAMN], [Ditt förnamn] från Bahko Byrå. Jag har försökt nå dig några gånger efter att jag kikat på er sida. Innan jag går vidare vill jag ge dig chansen till ett klart ja eller nej. Har du en minut över för att kanske hitta en lösning?"
 
-> "Hej! Jag söker den som äger firman, det gäller er hemsida. Vem ska jag prata med, och när brukar man kunna nå honom eller henne?"
+Ja: kör mejlet. Nej: tacka och logga Nej tack. Ingen svarar: dag 7.
 
-Ta namnet och tiden, tacka och lägg på. Berätta aldrig om förslaget för fel person.
+### Dag 7: stäng
+
+> "Hej [NAMN], [Ditt förnamn] från Bahko Byrå. Det här är sista gången jag hör av mig. Jag gissar att tajmingen inte är rätt just nu, och det är helt okej. Ska jag släppa det, eller vill du ha förslaget på mejlen?"
+
+Förslaget: kör mejlet. Släpp eller ingen svarar: logga Nej tack. Leadet vilar sex månader.
 
 ### Ingen svarar
 
 1. Ring två gånger direkt efter varandra.
-2. Går det till röstbrevlådan andra gången: "Hej [NAMN], [Ditt förnamn] på Bahko Byrå. Jag såg en sak på er hemsida som jag tror kostar er förfrågningar. Du behöver inte göra något nu. Jag ringer igen i morgon förmiddag."
-3. Ring igen dagen efter. Högst tre försök på tre olika dagar.
+2. Går det till röstbrevlådan andra gången: tala in meddelandet. Ett per dag, aldrig fler.
+3. Ring nästa dag i schemat: dag 3, 5 och 7.
+
+Röstmeddelandet dag 1, 3 och 5:
+
+> "Hej [NAMN], [Ditt förnamn] på Bahko Byrå. Jag såg en sak på er hemsida som jag tror kostar er förfrågningar. Du behöver inte ringa tillbaka. Jag ringer igen på [DAG]. Ha det gott!"
+
+Röstmeddelandet dag 7:
+
+> "Hej [NAMN], [Ditt förnamn] på Bahko Byrå. Det här är sista gången jag hör av mig om er hemsida. Vill du ha förslaget, ring tillbaka på det här numret. Annars önskar jag er lycka till!"
+
+### Någon annan svarar
+
+> "Hej! Jag söker den som äger firman. När brukar man kunna nå honom eller henne?"
+
+Ta namnet och tiden, tacka och lägg på. Berätta aldrig om förslaget för fel person. Frågar de vad det gäller: "en konkret sak på er hemsida, det tar en minut."
 
 ### Invändningar
 
@@ -149,17 +205,22 @@ Lägg på vänligt och logga Nej tack. Argumentera aldrig.
 
 ## 3. Logga i CRM
 
+**Ringlistan** (i webbversionen, bladet Ringlistan) är ett mini-CRM för dag 1 till 7. Du lägger in firman, telefonen, smärtan och vad den kostar dem. Varje morgon visar den vilka du ska ringa och vilket manus som gäller. Efter varje samtal trycker du på utfallet: ingen svarade, någon annan svarade, ja (mejl taget), svarade ok, ring en annan dag eller nej tack. Ingen svarade flyttar firman två vardagar fram till nästa dag i schemat, och efter dag 7 blir den Nej tack. Den sparas i webbläsaren, så ta en backup varje fredag.
+
+Hit till stora CRM:et flyttar du firman när de har svarat ok på mejlet eller sagt nej.
+
 Direkt efter varje samtal: https://www.bahkobyra.se/crm-f2822a6f3a/
 
 | Utfall | I CRM |
 |---|---|
-| Inte nådd | Kvar i **Ny**, öka ringförsöken, ring tillbaka nästa dag. Högst tre försök |
-| Gatekeeper, fick ett namn | Namnet i Kontaktperson, ringdatum på tiden du fick |
+| Ingen svarade | Kvar i **Ny**, öka ringförsöken, ring tillbaka nästa dag i schemat (dag 3, 5, 7) |
+| Dag 7 utan besked | **Nej tack**, skriv "ingen kontakt". Vilar sex månader |
+| Någon annan svarade | Namnet i Kontaktperson, ringdatum på tiden du fick |
 | Mejl taget, inget svar än | **Mejl tagen**, fyll i adressen, sms om två dagar |
 | Svar på mejlet | **Svarat**. Säg till Mathias samma dag |
 | Förslag skickat | **Demo skickad**, följ upp dag 1 eller 2 |
 | Samtal bokat | **Möte bokat** med datum och tid |
-| Ja, men senare | Ring tillbaka-datum och en rad om vad som sas |
+| Ring en annan dag | Ring tillbaka-datum och en rad om vad som sas |
 | Nej | **Nej tack** och en rad om varför. Vilar sex månader |
 | Betald faktura | **Kund** |
 
@@ -233,20 +294,22 @@ Var tyst efter frågan.
 ## 7. Regler
 
 1. **Kalla samtalet har ett mål: mejladressen och ett svar.** Inget möte, ingen försäljning.
-2. **Inget svar på mejlet = inget förslag byggs.**
-3. **48 timmar hålls.** Säg till Mathias samma dag som svaret kommer.
-4. **En konkret observation per samtal.** Utan [SMÄRTA] ringer du inte.
-5. **Ljug aldrig om vad du har sett.**
-6. **Inget pris, inga kundcase och inga siffror i det kalla samtalet.**
-7. **Vi säljer hemsidor.** Prata inte om SEO eller annonser i det kalla samtalet.
-8. **Två invändningar, sen tackar du för tiden.** Ett nej vilar i sex månader.
-9. **Logga direkt efter varje samtal.**
+2. **Varje samtal med ägaren slutar med ett besked:** ja, nej eller en dag.
+3. **Inget svar på mejlet = inget förslag byggs.**
+4. **48 timmar hålls.** Säg till Mathias samma dag som svaret kommer.
+5. **En konkret observation per samtal.** Utan [SMÄRTA] ringer du inte.
+6. **Ljug aldrig om vad du har sett.**
+7. **Inget pris, inga kundcase och inga siffror i det kalla samtalet.**
+8. **Vi säljer hemsidor.** Prata inte om SEO eller annonser i det kalla samtalet.
+9. **Två invändningar, sen tackar du för tiden.** Ett nej vilar i sex månader.
+10. **Fyra samtal: dag 1, 3, 5 och 7.** Efter dag 7 stänger du, och leadet vilar sex månader.
+11. **Logga direkt efter varje samtal.**
 
 ---
 
 ## 8. Tider och mål
 
-- **Ring tisdag till torsdag.** Hantverkare svarar bäst 07.00 till 09.00 och 16.00 till 17.30.
+- Hantverkare svarar bäst 07.00 till 09.00 och 16.00 till 17.30.
 - **10 till 20 samtal per dag.**
 - **Mål:** 2 mejladresser per 10 nådda, och 1 svar per 2 tagna mejl.
 
