@@ -56,7 +56,7 @@ Alla är AI-bilder. Riktiga foton av Baer och Ghost är Colossals pressbilder oc
 
 ## Del 2: Manuset
 
-On the thirtieth of October 2026, a dog gave birth to a wolf pup. Men's Journal reported that the vets had planned a C-section for the next day, Halloween. They never needed it. The pup came out on his own, and Colossal Biosciences named him Ghost. He is the fifth wolf Colossal calls a dire wolf, and not one of the five can start a family on its own.
+On the thirtieth of October 2026, a dog gave birth to a wolf pup. The vets had planned a C-section for the next day, Halloween. They never needed it. The pup came out on his own, and Colossal Biosciences named him Ghost. He is the fifth wolf Colossal calls a dire wolf, and not one of the five can start a family on its own.
 
 Six weeks earlier, Ghost's brother Baer was born. The two are something brothers almost never are: genetic copies of each other.
 
