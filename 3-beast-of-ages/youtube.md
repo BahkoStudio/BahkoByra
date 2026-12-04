@@ -131,8 +131,9 @@ Tio titlar, tre miniatyrer, beskrivning, fäst kommentar på högst två meninga
 - Bilder görs med GPT Image 2.5 (`hf.mjs --modell sunburst`), en i taget, och granskas för
   stavning och för att djuret ser rätt ut. Rutin: `paket/README.md`.
 
-**CTA** pekar på senaste videon i samma serie (samma format eller samma djur), annars
-kanalens senaste långvideo. Hämtas med `vidiq_channel_videos`, gissas aldrig.
+**CTA** pekar alltid på en av kanalens populära videor (Mathias 2026-12-04), helst en
+med samma djur eller samma format. Hämtas med `vidiq_channel_videos`, gissas aldrig.
+Ingen prenumerationsrad, varken i manuset eller i CTA:n.
 
 ### Steg 4. Grinden (fem frågor, alla ska vara gröna eller gula)
 
@@ -173,8 +174,8 @@ talen är riktmärken och inga gränser.)
   Tittaren får gärna rollen själv ("You're Romulus").
 - **Slutet:** starkaste meningen sist, direkt före CTA:n. **Ingen sammanfattning:**
   valparnas sammanfattning tappade 4 300 tittare innan CTA:n kom.
-- **Ingen prenumerationsrad mitt i manuset** (Mathias 2026-12-04). Be om prenumeration
-  bara i CTA:n i slutet.
+- **Ingen prenumerationsrad någonstans i manuset** (Mathias 2026-12-04), inte i mitten
+  och inte i slutet. Slutet skickar tittaren vidare till en av kanalens populära videor.
 
 Granskas med `/manusloop` (krok, klarhet, hantverk, fakta). Manusregler och listan över
 alla manus: `manus/README.md`.
