@@ -94,8 +94,6 @@ The strange part is that Colossal already knows how to do better. On the same da
 
 Three founder lines for the red wolf. Two for the dire wolf. And one of the dire wolf's two lines produced a female who cannot breed.
 
-If you're getting something out of this, subscribe. There's more on this pack coming.
-
 Now, America has run this experiment before, twice, with real wolves.
 
 The first time was in the Southwest. By the 1970s the Mexican wolf had almost disappeared from the wild, and the last few were caught and brought into a breeding program. The wild population that lives in Arizona and New Mexico today goes back to just seven founders. It has grown. The count for 2025 found at least 317 wild wolves. But the agencies running the program still treat their genes like a bank account that is running low. Since 2016, they have taken 143 pups born in captivity and slipped them into nearly 50 wild dens, so that wild mothers raise them and their genes spread.

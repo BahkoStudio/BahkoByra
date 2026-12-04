@@ -173,7 +173,8 @@ talen är riktmärken och inga gränser.)
   Tittaren får gärna rollen själv ("You're Romulus").
 - **Slutet:** starkaste meningen sist, direkt före CTA:n. **Ingen sammanfattning:**
   valparnas sammanfattning tappade 4 300 tittare innan CTA:n kom.
-- **En prenumerationsrad**, tidigast efter första delens resultat, aldrig i första minuten.
+- **Ingen prenumerationsrad mitt i manuset** (Mathias 2026-12-04). Be om prenumeration
+  bara i CTA:n i slutet.
 
 Granskas med `/manusloop` (krok, klarhet, hantverk, fakta). Manusregler och listan över
 alla manus: `manus/README.md`.

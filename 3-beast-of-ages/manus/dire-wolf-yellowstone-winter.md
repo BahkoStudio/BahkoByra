@@ -108,7 +108,7 @@ You don't run. Front-runners don't.
 
 Romulus. Twenty-three days. Beaten by a family of sixteen.
 
-Twenty-three days is the number to beat. And the smallest of the three watched the whole fight. If you're enjoying this, subscribe. Now, run two.
+Twenty-three days is the number to beat. And the smallest of the three watched the whole fight. Now, run two.
 
 You're Khaleesi. You saw what happened at the creek bed from a distance, and you learned one thing from it. Don't stay where the packs are.
 
