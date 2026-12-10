@@ -868,7 +868,9 @@ export default function DemoSida({ data: d }) {
                 {d.jobb.utvalda.map((u) => (
                   <li key={u.src}>
                     <figure className={s.utvaldKort}>
-                      <div className={s.utvaldBild}><Image src={u.src} alt={u.alt} width={u.w} height={u.h} sizes="(max-width: 640px) 92vw, (max-width: 900px) 46vw, 380px" loading="lazy" /></div>
+                      <div className={s.utvaldBild}>{u.video
+                        ? <LatFilm src={u.video} poster={u.src} aria-label={u.alt} />
+                        : <Image src={u.src} alt={u.alt} width={u.w} height={u.h} sizes="(max-width: 640px) 92vw, (max-width: 900px) 46vw, 380px" loading="lazy" />}</div>
                       <figcaption>{u.etikett ? <b>{u.etikett}</b> : null}<span>{u.txt}</span>{u.lank ? <a href={u.lank.href} target="_blank" rel="noopener">{u.lank.txt}</a> : null}</figcaption>
                     </figure>
                   </li>

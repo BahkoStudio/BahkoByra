@@ -1462,7 +1462,8 @@ a.betyg { color: var(--text); }
   background: var(--mjuk);
   box-shadow: var(--skugga);
 }
-.utvaldBild img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.utvaldBild img,
+.utvaldBild video { width: 100%; height: 100%; object-fit: cover; display: block; }
 .utvaldKort figcaption { display: grid; gap: 0.15rem; font-size: var(--tx-s); color: var(--text-2); }
 .utvaldKort figcaption b { font-family: var(--f-rubrik); font-size: var(--tx-m); font-weight: 700; color: var(--text); }
 .utvaldKort figcaption a {
