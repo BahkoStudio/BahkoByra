@@ -52,6 +52,15 @@ import { M, tema, logo, kontakt, cta, formular, bokning, kundtyp, formNot, epost
    platstagg Stockholm), ordagrant: "Hotell projekt alla rum Kompletterade och fogade..Nästa
    steg slipning sen ifyllning av kompletteringar". Samma hotelljobb, 15 bilder.
    invandig-hotell-6/-7/-8.webp = bild 3, 8 och 9 ur inlägget, beskurna 4:3, först i övre bandet.
+   NYA BILDER (2026-12-10, Ghandi via WhatsApp 2026-12-08, 15 foton + 10 filmer): samma
+   hotelljobb, nu färdigmålat (panelväggar, dörrar, stuckatur; bågfönster mot vattnet).
+   invandig-hotell-9..16.webp = foto 1, 3, 4, 7, 8, 9, 14, 15 (filordning), beskurna 4:3,
+   först i övre bandet. video-hotell-klart.mp4 (17 s, tyst, 3:4, poster-hotell-klart.jpg) =
+   film 23.46.12 (0–9 s), 23.46.14 (6–15 s) och 23.46.15 (2–9 s), de enda i 576×1024, tonade
+   ihop och 1,4× snabbare; först i utvalda (mallfältet jobb.utvalda[].video, nytt 2026-12-10).
+   De sju andra filmerna är 352×624 efter WhatsApp och används inte på sajten.
+   Fem foton valdes bort (plast för fönster, öppna takluckor, byggröra). Ingen text eller
+   ort följde med, så ingen står. Parketten nämns inte: inte belagt att GD lade den.
    FLAGGOR: alla bilder är GD:s egna foton (samma som huvudsidan). Omdömena här
    är fasta (inte levande), så att de handlar om invändig målning.
    GOOGLE (2026-10-09, se ../_gd.js GOOGLE_OMDOMEN): betygsbrickan 4,8 av 5 (18)
@@ -109,12 +118,21 @@ const data = {
     lead: 'Hallar, vardagsrum, tak och trappor. Alla bilder är från våra egna projekt.',
     not: 'Fler jobb, med ort och yta, finns på vårt Instagram.',
     tid: '70s',
-    // Utvalda (mallfältet jobb.utvalda): senaste innertaksjobbet, se NYA BILDER 2026-10-18 ovan.
+    // Utvalda (mallfältet jobb.utvalda): hotelljobbet klart (NYA BILDER 2026-12-10) och innertaksjobbet (2026-10-18).
     utvalda: [
+      { video: `${M}/video-hotell-klart.mp4`, src: `${M}/poster-hotell-klart.jpg`, w: 576, h: 768, etikett: 'Klart', txt: 'Hotellprojektet färdigmålat: panelväggar, dörrar och stuckatur. Samma hotell som under arbete i bilderna nedan.', alt: 'Film: rundtur i färdigmålade hotellrum med ljusgrå panelväggar och fyllningsfält, svarta bågfönster och fiskbensparkett' },
       { src: `${M}/invandig-tak-fore-efter.webp`, w: 900, h: 1200, etikett: 'Före och efter', txt: 'Flagnande innertak med sprickor, lagat med armeringsduk och specialspackel. Två foton: före överst, efter nederst.', alt: 'Sammansatt före/efter-bild av ett innertak: övre halvan visar ett flagnande, sprucket tak runt en rund taklampa, nedre halvan ett slätt, nymålat vitt tak med taklampa ovanför ett fönster', lank: { href: 'https://www.instagram.com/p/DeoISssEUS9/', txt: 'Se jobbet på Instagram' } },
       { src: `${M}/invandig-tak-efter.webp`, w: 900, h: 1200, etikett: 'Efter', txt: 'Slätt och nymålat tak, klart i oktober 2026.', alt: 'Ljust rum med slätt, nymålat vitt innertak, taklampa, bokhylla och trägolv efter jobbet', lank: { href: 'https://www.instagram.com/p/DeoISssEUS9/', txt: 'Se jobbet på Instagram' } },
     ],
     rad1: [
+      { src: `${M}/invandig-hotell-12.webp`, alt: 'Färdigmålat hotellrum med ljusgrå panelväggar, ett bågfönster och en glasad balkongdörr mot vattnet', txt: 'Hotellprojekt: klart' },
+      { src: `${M}/invandig-hotell-13.webp`, alt: 'Lång panelvägg med fyllningsfält i två gråtoner, målad, med bågfönster i rummets bortre ände', txt: 'Hotellprojekt: panelväggar färdigmålade' },
+      { src: `${M}/invandig-hotell-16.webp`, alt: 'Hotellrum med målade paneler, svart glasdörr och bågfönster med radiatorgaller under', txt: 'Hotellprojekt: klart' },
+      { src: `${M}/invandig-hotell-10.webp`, alt: 'Målad skjutdörr med fyllningar bredvid panelvägg, vit stuckatur längs taket', txt: 'Hotellprojekt: dörrar och paneler' },
+      { src: `${M}/invandig-hotell-9.webp`, alt: 'Rum med färdigmålade panelväggar i varmgrått och vit taklist', txt: 'Hotellprojekt: färdigmålat rum' },
+      { src: `${M}/invandig-hotell-11.webp`, alt: 'Hörn med målad panel och bågfönster, väggen i två kulörer ovanför och under listen', txt: 'Hotellprojekt: två kulörer' },
+      { src: `${M}/invandig-hotell-15.webp`, alt: 'Färdigmålade paneler med fyllningsfält runt en glasad bågdörr', txt: 'Hotellprojekt: paneler runt dörren' },
+      { src: `${M}/invandig-hotell-14.webp`, alt: 'Bågfönster mot vattnet och målad panelvägg i ett hotellrum', txt: 'Hotellprojekt: färdigmålat' },
       { src: `${M}/invandig-hotell-6.webp`, alt: 'Panelvägg med fyllningsfält i ett hotellrum, kompletterad och fogad, inplastat rundbågefönster i hörnet', txt: 'Hotellprojekt: alla rum kompletterade och fogade' },
       { src: `${M}/invandig-hotell-7.webp`, alt: 'Höga panelade väggar och dörr i ett hotellrum med spacklade och fogade skarvar, skyddspapp på golvet', txt: 'Hotellprojekt: paneler fogade' },
       { src: `${M}/invandig-hotell-8.webp`, alt: 'Fyllningsdörr i hotellrum med nyspacklade lagningar på väggen bredvid, inför slipning', txt: 'Hotellprojekt: nästa steg slipning' },
