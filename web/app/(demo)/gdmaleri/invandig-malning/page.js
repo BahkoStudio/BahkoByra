@@ -55,10 +55,12 @@ import { M, tema, logo, kontakt, cta, formular, bokning, kundtyp, formNot, epost
    NYA BILDER (2026-12-10, Ghandi via WhatsApp 2026-12-08, 15 foton + 10 filmer): samma
    hotelljobb, nu färdigmålat (panelväggar, dörrar, stuckatur; bågfönster mot vattnet).
    invandig-hotell-9..16.webp = foto 1, 3, 4, 7, 8, 9, 14, 15 (filordning), beskurna 4:3,
-   först i övre bandet. video-hotell-klart.mp4 (17 s, tyst, 3:4, poster-hotell-klart.jpg) =
+   först i övre bandet. video-hotell-vaggar.mp4 (17 s, tyst, 4:3, poster-hotell-vaggar.jpg) =
    film 23.46.12 (0–9 s), 23.46.14 (6–15 s) och 23.46.15 (2–9 s), de enda i 576×1024, tonade
-   ihop och 1,4× snabbare; först i utvalda (mallfältet jobb.utvalda[].video, nytt 2026-12-10).
-   De sju andra filmerna är 352×624 efter WhatsApp och används inte på sajten.
+   ihop och 1,4× snabbare. Ligger på tjänstekortet Väggar (mallfältet tjanster.kort[].video):
+   Ghandi 2026-12-11 "Byt på denna" (skärmbild på Väggar-kortet), "Hotellet", "Videona".
+   Fanns 2026-12-10 först i utvalda som 3:4 (video-hotell-klart.mp4), flyttad hit; utvalda är
+   tillbaka till innertaksjobbet. De sju andra filmerna är 352×624 efter WhatsApp, oanvända.
    Fem foton valdes bort (plast för fönster, öppna takluckor, byggröra). Ingen text eller
    ort följde med, så ingen står. Parketten nämns inte: inte belagt att GD lade den.
    FLAGGOR: alla bilder är GD:s egna foton (samma som huvudsidan). Omdömena här
@@ -105,7 +107,7 @@ const data = {
     lead: 'Från en lägenhet på 80 kvm till ett radhus på 125 kvm. Vi spacklar, slipar och grundar själva, och golv och möbler täcks innan vi börjar.',
     lattKort: true,
     kort: [
-      { id: 'vaggar', namn: 'Väggar', bild: `${M}/jobb-vardagsrum.jpg`, alt: 'Tomt vardagsrum med ljusrosa väggar och tre fönster', text: 'Ett rum eller hela hemmet, i kulören du väljer.', punkter: ['Spackling och slipning', 'Hjälp med färgval', 'Golv och möbler täcks'], ritning: (<><path d="M30 26h140v72H30z" /><path d="M30 26l22 16h96l22-16" /><path d="M52 42v56M148 42v56" /><path d="M84 60h32v24H84z" /></>) },
+      { id: 'vaggar', namn: 'Väggar', video: `${M}/video-hotell-vaggar.mp4`, bild: `${M}/poster-hotell-vaggar.jpg`, alt: 'Film: färdigmålade panelväggar i ett hotellrum, ljusgrå med fyllningsfält, och svarta bågfönster', text: 'Ett rum eller hela hemmet, i kulören du väljer.', punkter: ['Spackling och slipning', 'Hjälp med färgval', 'Golv och möbler täcks'], ritning: (<><path d="M30 26h140v72H30z" /><path d="M30 26l22 16h96l22-16" /><path d="M52 42v56M148 42v56" /><path d="M84 60h32v24H84z" /></>) },
       { id: 'innertak', namn: 'Innertak', bild: `${M}/tjanst-invandig.jpg`, alt: 'Rum med mörkblått målat tak, ljusa väggar och vitt fönster', text: 'Sprickor lagas och taket målas jämnt.', punkter: ['Sprickor lagas', 'Spackling och grundmålning', 'Kulört eller vitt'], ritning: (<><path d="M20 30h160" /><path d="M20 30l30 24h100l30-24" /><path d="M50 54v46M150 54v46" /><path d="M70 40l10 6M110 38l-6 8" /></>) },
       { id: 'tapet', namn: 'Tapet och bredspackling', bild: `${M}/tjanst-tapet.jpg`, alt: 'Nyuppsatt mönstrad tapet runt en dörr', text: 'Gammal tapet bort, väggen slät, ny tapet eller färg upp.', punkter: ['Tapetborttagning', 'Bredspackling', 'Tapetsering'], ritning: (<><path d="M40 16h50v88H40zM90 16h50v88H90z" /><path d="M140 16h20v88h-20" /><path d="M56 40l10 10M106 60l10 10M56 80l10 10" /></>) },
       { id: 'snickerier', namn: 'Dörrar och snickerier', bild: `${M}/tjanst-snickerier.jpg`, alt: 'Spegeldörr målad i mörkgrönt i en ljus lägenhet', text: 'Dörrar, foder och lister skrapas, slipas och målas.', punkter: ['Dörrmålning', 'Foder och lister', 'Fönster inifrån'], ritning: (<><path d="M54 16h92v88H54z" /><path d="M66 28h68v30H66zM66 68h68v26H66z" /><path d="M136 62h4" /></>) },
@@ -118,9 +120,8 @@ const data = {
     lead: 'Hallar, vardagsrum, tak och trappor. Alla bilder är från våra egna projekt.',
     not: 'Fler jobb, med ort och yta, finns på vårt Instagram.',
     tid: '70s',
-    // Utvalda (mallfältet jobb.utvalda): hotelljobbet klart (NYA BILDER 2026-12-10) och innertaksjobbet (2026-10-18).
+    // Utvalda (mallfältet jobb.utvalda): senaste innertaksjobbet, se NYA BILDER 2026-10-18 ovan. Hotellfilmen ligger på Väggar-kortet.
     utvalda: [
-      { video: `${M}/video-hotell-klart.mp4`, src: `${M}/poster-hotell-klart.jpg`, w: 576, h: 768, etikett: 'Klart', txt: 'Hotellprojektet färdigmålat: panelväggar, dörrar och stuckatur. Samma hotell som under arbete i bilderna nedan.', alt: 'Film: rundtur i färdigmålade hotellrum med ljusgrå panelväggar och fyllningsfält, svarta bågfönster och fiskbensparkett' },
       { src: `${M}/invandig-tak-fore-efter.webp`, w: 900, h: 1200, etikett: 'Före och efter', txt: 'Flagnande innertak med sprickor, lagat med armeringsduk och specialspackel. Två foton: före överst, efter nederst.', alt: 'Sammansatt före/efter-bild av ett innertak: övre halvan visar ett flagnande, sprucket tak runt en rund taklampa, nedre halvan ett slätt, nymålat vitt tak med taklampa ovanför ett fönster', lank: { href: 'https://www.instagram.com/p/DeoISssEUS9/', txt: 'Se jobbet på Instagram' } },
       { src: `${M}/invandig-tak-efter.webp`, w: 900, h: 1200, etikett: 'Efter', txt: 'Slätt och nymålat tak, klart i oktober 2026.', alt: 'Ljust rum med slätt, nymålat vitt innertak, taklampa, bokhylla och trägolv efter jobbet', lank: { href: 'https://www.instagram.com/p/DeoISssEUS9/', txt: 'Se jobbet på Instagram' } },
     ],
