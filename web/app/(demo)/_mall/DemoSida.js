@@ -835,7 +835,10 @@ export default function DemoSida({ data: d }) {
               {d.tjanster.kort.map((tj) => (
                 <article className={tj.marke ? `${s.tjanst} ${s.tjanstMedMarke}` : s.tjanst} key={tj.id}>
                   <div className={s.tjanstBild}>
-                    <div className={s.tjanstBildIn}><Image src={tj.bild} alt={tj.alt} width={800} height={600} sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 300px" /></div>
+                    {/* Valfritt tj.video: tyst 4:3-film i stället för bilden, tj.bild blir poster och tj.alt aria-label (GD Måleri 2026-12-11). */}
+                    <div className={s.tjanstBildIn}>{tj.video
+                      ? <LatFilm src={tj.video} poster={tj.bild} aria-label={tj.alt} />
+                      : <Image src={tj.bild} alt={tj.alt} width={800} height={600} sizes="(max-width: 640px) 92vw, (max-width: 1100px) 46vw, 300px" />}</div>
                     {/* Valfritt tj.marke (bildfil): runt 3D-märke på bildkanten i stället för linjeikonen, som tjänsterna på bahkobyra.se (Mathias 2026-11-11). */}
                     {tj.marke
                       ? <span className={s.tjanstMarke} aria-hidden="true"><Image src={tj.marke} alt="" width={240} height={240} sizes="112px" loading="lazy" /></span>
