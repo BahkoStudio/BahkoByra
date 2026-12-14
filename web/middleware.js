@@ -16,7 +16,7 @@ const KUNDER = {
     sidor: ['https://kakel0413.se/', 'https://kakel0413.se/kakelarbete-eslov/'],
     // Undersidor som bara finns på kunddomänen (statisk metadata med index och canonical), serveras
     // från /<mapp>/kund/<sida>/. kakelarbete-eslov: SEO 2026-11-18 (Mathias, "kakelarbete Eslöv").
-    kundsidor: ['/kakelarbete-eslov'],
+    kundsidor: ['/kakelarbete-eslov', '/integritet'],
     // llms.txt och favicon i roten (filerna ligger under /kakel0413/), SEO 2026-11-17.
     rotfiler: true,
   },
@@ -29,6 +29,8 @@ const KUNDER = {
     // Enkelsida: gamla WordPress-adresser (/om-oss/, /maskiner/, /kontakt/, /hyra-snoskoter/)
     // och allt annat utan filändelse går med 301 till startsidan.
     enkelsida: true,
+    // Integritetssidan (2026-12-14) är enda undersidan: den matchas före enkelsida-regeln nedan.
+    kundsidor: ['/integritet'],
   },
 };
 

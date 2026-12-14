@@ -18,7 +18,7 @@ const GRUPP = path.join(HAR, 'app/(br)');
 export const DOMAN = 'https://brommatradgardsservice.se';
 
 // Demo-mapp = sökväg på domänen. En ny undersida i web/ som inte står här får bygget att faila med flit.
-export const SLUGS = ['', 'snorojning', 'tradgardsskotsel', 'hackklippning', 'tradgardsskotsel-brf'];
+export const SLUGS = ['', 'snorojning', 'tradgardsskotsel', 'hackklippning', 'tradgardsskotsel-brf', 'integritet'];
 // Filer ur den gamla sajten som ska ligga kvar i domänroten.
 const ROTFILER = ['favicon.png', 'apple-touch-icon.png', 'og-image.png', 'logo.svg', 'logo-ljus.svg', 'logo.png', 'logo-ljus.png', 'symbol.svg', 'llms.txt'];
 
