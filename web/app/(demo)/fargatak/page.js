@@ -94,7 +94,8 @@ const data = {
   kund: true,
   skapadAv: 'Hemsida skapad av',
   // Kundens runda logga (2026-12-14): svart cirkel, genomskinligt runtom. Den avlånga (logo-mork/logo) ligger kvar i media.
-  logo: { src: `${M}/logo-rund.webp`, ljus: `${M}/logo-rund.webp`, w: 640, h: 640, alt: 'Färga Tak', topp: 'fri' },
+  // .svg (webp inbäddad) så att next/image serverar filen direkt: Vercels bildoptimering svarade 402 (kvoten slut) 2026-12-14.
+  logo: { src: `${M}/logo-rund.svg`, ljus: `${M}/logo-rund.svg`, w: 640, h: 640, alt: 'Färga Tak', topp: 'fri' },
   // Philip/Mathias 2026-11-09: knapparna matchar loggan men utan neon = dämpad, matt korall (loggans #FE504F
   // mörkad). Vit text 5,47:1. Hover mörkare, aldrig ljusare. Ingen glöd (STIL).
   tema: {
