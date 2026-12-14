@@ -1,6 +1,7 @@
 import DemoSida from '../_mall/DemoSida';
 import BildUpload from './BildUpload';
 import KontaktFalt from './KontaktFalt';
+import FacebookRad from './FacebookRad';
 import Galleri from './Galleri';
 import Referenser from './Referenser';
 import { jobb } from './jobb';
@@ -153,6 +154,9 @@ const OM_DOLJD = {
 
 // Företagsschema (lokal SEO-SOP, easy-win-checken punkt 4, 2026-11-17). Bara uppgifter som redan står på sidan.
 // Ingen gatuadress: Nuh har ingen butik och adressen är dold i Google-profilen. Inget betyg, inga omdömen.
+// Facebook-sidan (Mathias 2026-12-14; kundens delningslänk leder hit): rad i Kontakt + sameAs.
+const FACEBOOK = 'https://www.facebook.com/profile.php?id=61597642284241';
+
 const FORETAG_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'HomeAndConstructionBusiness',
@@ -167,6 +171,7 @@ const FORETAG_SCHEMA = {
   description: 'Kakel och klinker åt privatpersoner och företag i Eslöv och hela Skåne: kakelarbete och badrumsrenovering, kakel i kök, hallar, trapphus och tvättstugor, och mindre arbeten.',
   knowsAbout: ['Kakel', 'Klinker', 'Kakelsättning', 'Kakelarbete', 'Badrumsrenovering'],
   address: { '@type': 'PostalAddress', addressLocality: 'Eslöv', addressRegion: 'Skåne län', addressCountry: 'SE' },
+  sameAs: [FACEBOOK],
   areaServed: ['Eslöv', 'Malmö', 'Lund', 'Helsingborg', 'Landskrona', 'Höör', 'Hörby', 'Svalöv', 'Trelleborg', 'Kristianstad'].map((name) => ({ '@type': 'City', name })),
 };
 
@@ -247,8 +252,7 @@ const data = {
     telHref: 'tel:+46738752725',
     epost: 'info@kakel0413.se',
     adress: 'Eslöv · hela Skåne',
-    // Facebook-sidan (Mathias 2026-12-14). Delningslänken leder hit; footern visar ikonen.
-    fb: 'https://www.facebook.com/profile.php?id=61597642284241',
+    // Facebook (Mathias 2026-12-14): en rad i Kontakt via FacebookRad.js, inte ikonen i footern.
   },
   cta: { txt: 'Skicka förfrågan', kort: 'Skicka förfrågan', lank: 'Skicka förfrågan' },
   nav: {
@@ -432,6 +436,7 @@ export function Kakel0413Sida({ kund = false }) {
       <Referenser />
       <Galleri jobb={jobb} />
       <KontaktFalt />
+      <FacebookRad url={FACEBOOK} />
       <BildUpload epost={data.kontakt.epost} />
       {kund ? <Matning /> : null}
     </>
