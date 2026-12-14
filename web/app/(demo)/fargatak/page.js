@@ -53,7 +53,8 @@ import Tjanster from './Tjanster';
    ÄNDRAT 2026-12-14 (kunden via Mathias, inför lansering):
    - Loggan: den RUNDA (svart cirkel), kundens fil = logo-original-rund.jpg. logo-rund.png/.webp =
      cirkeln beskuren med genomskinligt runtom (640×640), inte omritad. Headern visar den större (STIL).
-     Sloganen i loggan stavas "SVERGIE" (sic, kundens fil); i sidtexten skrivs "Sverige".
+     Kundens fil stavade sloganen "SVERGIE". Rättat 2026-12-14 (Mathias): G och I bytta med loggans egna
+     bokstäver, inget omritat. Rättad helbild: logo-original-rund-rattad.png.
    - Heron: "Vi målar tak i hela Sverige" (kundens text, stavningen rättad).
    - Fasadtvätt: tilläggstjänst vid takmålning (kort i Tjanster.js, fråga, formulärval).
    - VERIFIERAT av kunden: rotavdrag gäller för tjänsterna; 12 års garanti på själva färgen
