@@ -198,7 +198,7 @@ export default function KakelarbeteEslov() {
           <p style={{ margin: 0, fontWeight: 700 }}>Kakel 0413 AB</p>
           <p style={{ margin: '0.3rem 0 0' }}>Eslöv · hela Skåne</p>
           <p style={{ margin: '0.3rem 0 0' }}><a href="tel:+46738752725" style={{ color: '#F3F4F5' }}>073-875 27 25</a> · <a href="mailto:info@kakel0413.se" style={{ color: '#F3F4F5' }}>info@kakel0413.se</a></p>
-          <p style={{ margin: '1rem 0 0' }}><a href="/" style={{ color: '#F3F4F5' }}>Startsida</a> · <a href="#cookieval" style={{ color: '#F3F4F5' }}>Cookieinställningar</a></p>
+          <p style={{ margin: '1rem 0 0' }}><a href="/" style={{ color: '#F3F4F5' }}>Startsida</a> · <a href="/integritet/" style={{ color: '#F3F4F5' }}>Integritet</a> · <a href="#cookieval" style={{ color: '#F3F4F5' }}>Cookieinställningar</a></p>
         </div>
       </footer>
       <Matning />

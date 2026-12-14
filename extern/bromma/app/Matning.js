@@ -50,6 +50,8 @@ export default function Matning() {
       const a = e.target.closest && e.target.closest('a');
       if (!a) return;
       const href = a.getAttribute('href') || '';
+      // Länken Cookieinställningar i sidfoten och på integritetssidan öppnar rutan igen (2026-12-14).
+      if (href === '#cookieval') { e.preventDefault(); setVisa(true); requestAnimationFrame(() => requestAnimationFrame(() => setIn(true))); return; }
       if (href.startsWith('tel:')) track('ring_klick', { plats: plats(a) });
       else if (href.startsWith('mailto:')) track('reservvag_mejl', { plats: plats(a) });
       else if (href.startsWith('sms:')) track('reservvag_sms', { plats: plats(a) });
@@ -63,7 +65,7 @@ export default function Matning() {
       oppnad = true;
       track('offert_oppnad', {});
     };
-    addEventListener('click', klick, { passive: true });
+    addEventListener('click', klick);
     addEventListener('focusin', fokus);
 
     // Inskicket: formuläret postar till Web3Forms med fetch. Utfallet avgör händelsen, precis som förut:
@@ -93,10 +95,13 @@ export default function Matning() {
   }, []);
 
   const svara = (ok) => {
+    const hadeJa = las() === 'yes' || window.__gaLoaded;
     spara(ok ? 'yes' : 'no');
     setIn(false);
     setTimeout(() => setVisa(false), 450);
     if (ok) laddaGA();
+    // Nej efter ett tidigare ja: ladda om så att mätkoden försvinner (samma som på de andra kundsajterna).
+    else if (hadeJa) location.reload();
   };
 
   if (!visa) return null;

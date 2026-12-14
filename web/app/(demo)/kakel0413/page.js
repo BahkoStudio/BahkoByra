@@ -412,7 +412,7 @@ const KUND_DATA = {
   footer: {
     ...data.footer,
     orter: { rubrik: 'Områden', lankar: [{ href: LANK_ESLOV, txt: 'Kakelarbete i Eslöv' }] },
-    lankar: [{ href: '#cookieval', txt: 'Cookieinställningar' }],
+    lankar: [{ href: '/integritet/', txt: 'Integritet' }, { href: '#cookieval', txt: 'Cookieinställningar' }],
   },
 };
 
