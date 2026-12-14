@@ -247,6 +247,8 @@ const data = {
     telHref: 'tel:+46738752725',
     epost: 'info@kakel0413.se',
     adress: 'Eslöv · hela Skåne',
+    // Facebook-sidan (Mathias 2026-12-14). Delningslänken leder hit; footern visar ikonen.
+    fb: 'https://www.facebook.com/profile.php?id=61597642284241',
   },
   cta: { txt: 'Skicka förfrågan', kort: 'Skicka förfrågan', lank: 'Skicka förfrågan' },
   nav: {
