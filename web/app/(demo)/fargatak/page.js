@@ -51,7 +51,7 @@ import Tjanster from './Tjanster';
    - Texten enligt design-loop/references/skriv-som-en-manniska.md, inom VERIFIERAT.
 
    ÄNDRAT 2026-12-14 (kunden via Mathias, inför lansering):
-   - Loggan: den RUNDA (svart cirkel), kundens fil = logo-original-rund.jpg. logo-rund.png/.webp =
+   - Loggan: den RUNDA (svart cirkel); samma kväll ändrad till LJUS (svart text på vitt), se logo nedan, kundens fil = logo-original-rund.jpg. logo-rund.png/.webp =
      cirkeln beskuren med genomskinligt runtom (640×640), inte omritad. Headern visar den större (STIL).
      Kundens fil stavade sloganen "SVERGIE". Rättat 2026-12-14 (Mathias): G och I bytta med loggans egna
      bokstäver, inget omritat. Rättad helbild: logo-original-rund-rattad.png.
@@ -93,9 +93,11 @@ const data = {
   // Kundens egen sida (runda 3, Mathias): ingen demo-knapp, ingen förslagsruta, kreditrad i footern.
   kund: true,
   skapadAv: 'Hemsida skapad av',
-  // Kundens runda logga (2026-12-14): svart cirkel, genomskinligt runtom. Den avlånga (logo-mork/logo) ligger kvar i media.
+  // Kundens logga, LJUS (kunden 2026-12-14 kväll): svart text på vit botten, korallen orörd. logo-ljus = den runda loggan
+  // inverterad (svart↔vitt, korallen kvar) och tätt beskuren med genomskinligt runtom. Helbild till kunden: logo-original-ljus.png.
+  // Den svarta runda (logo-rund.*) ligger kvar i media.
   // .svg (webp inbäddad) så att next/image serverar filen direkt: Vercels bildoptimering svarade 402 (kvoten slut) 2026-12-14.
-  logo: { src: `${M}/logo-rund.svg`, ljus: `${M}/logo-rund.svg`, w: 640, h: 640, alt: 'Färga Tak', topp: 'fri' },
+  logo: { src: `${M}/logo-ljus.svg`, ljus: `${M}/logo-ljus.svg`, w: 1000, h: 427, alt: 'Färga Tak', topp: 'fri' },
   // Philip/Mathias 2026-11-09: knapparna matchar loggan men utan neon = dämpad, matt korall (loggans #FE504F
   // mörkad). Vit text 5,47:1. Hover mörkare, aldrig ljusare. Ingen glöd (STIL).
   tema: {
@@ -268,11 +270,10 @@ body:has([class*="sida"]){background:#fff}
 [class*="sida"] [class*="eyebrow"]::before{content:"";display:inline-block;width:.9em;height:.5em;margin-right:.45em;vertical-align:.1em;background:${K}!important;clip-path:polygon(0 100%,50% 0,100% 100%,82% 100%,50% 36%,18% 100%)}
 [class*="sida"] [class*="bock"]{color:var(--text)!important}
 [class*="sida"] footer{border-top:2px solid ${K}}
-/* Runda loggan (2026-12-14): större i headern så att namnet går att läsa, och lagom i footern. */
-[class*="sida"] header [class*="logoFri"] img{height:62px!important;width:62px!important;max-width:none}
-[class*="sida"] header [class*="hdrLogo"]{height:66px}
-@media (max-width:900px){[class*="sida"] header [class*="logoFri"] img{height:52px!important;width:52px!important}}
-[class*="sida"] footer [class*="ftrLogo"] img{width:110px;height:110px;max-height:none}
+/* Ljusa loggan (2026-12-14): bred, svart text på vitt. Lite större än mallen så sloganen syns. */
+[class*="sida"] header [class*="logoFri"] img{height:50px!important;width:auto!important;max-width:none}
+@media (max-width:900px){[class*="sida"] header [class*="logoFri"] img{height:44px!important}}
+[class*="sida"] footer [class*="ftrLogo"] img{width:220px;height:auto;max-height:none}
 /* Tätare: mindre luft under heron och mellan sektionerna (inga stora hål på telefon eller dator). */
 [class*="sida"] #top{padding-bottom:clamp(2rem,5vh,3.5rem)!important}
 [class*="sida"] main > section[class*="sek"]{padding-block:clamp(3.5rem,7vw,5.5rem)}
