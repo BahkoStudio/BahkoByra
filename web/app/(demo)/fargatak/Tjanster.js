@@ -20,6 +20,8 @@ const KORT = [
   { id: 'takmalning', namn: 'Takmålning', text: 'Vi målar tak i hela Sverige.', bild: `${M}/ikon-takmalning.webp` },
   { id: 'fargval', namn: 'Färgval', text: 'Du väljer kulör till taket.', bild: `${M}/ikon-fargval.webp` },
   { id: 'klart', namn: 'Ett tak som ser nytt ut', text: 'Ett nymålat tak syns från gatan.', bild: `${M}/ikon-klart.webp` },
+  // 2026-12-14 (kunden): fasadtvätt erbjuds som tillägg vid en takmålning, inte som egen tjänst.
+  { id: 'fasadtvatt', namn: 'Fasadtvätt', text: 'Som tillägg när vi målar taket.', bild: `${M}/ikon-fasadtvatt.webp`, tagg: 'Tillägg' },
 ];
 
 export default function Tjanster() {
@@ -46,7 +48,7 @@ export default function Tjanster() {
         <h2 className={styles.rubrik}>
           Det här <span className={styles.accent}>gör vi.</span>
         </h2>
-        <p className={styles.lede}>Takmålning i hela Sverige.</p>
+        <p className={styles.lede}>Takmålning i hela Sverige. Fasadtvätt kan du lägga till.</p>
       </div>
       <div className={styles.nat}>
         {KORT.map((t) => (
@@ -57,7 +59,7 @@ export default function Tjanster() {
             <h3>{t.namn}</h3>
             <p>{t.text}</p>
             <span className={styles.fot}>
-              <span className={styles.tagg}>Begär offert</span>
+              <span className={styles.tagg}>{t.tagg || 'Begär offert'}</span>
               <span className={styles.pil}>{PIL}</span>
             </span>
           </a>

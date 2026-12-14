@@ -53,9 +53,17 @@
 
 .nat {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 1rem;
   margin-top: 2.6rem;
+}
+
+@media (max-width: 1100px) and (min-width: 901px) {
+  .nat {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 46rem;
+    margin-inline: auto;
+  }
 }
 
 @media (max-width: 900px) {
