@@ -50,8 +50,17 @@ import Tjanster from './Tjanster';
      Alt- och aria-texterna säger "Illustration:". Se leadfilens FLAGGOR.
    - Texten enligt design-loop/references/skriv-som-en-manniska.md, inom VERIFIERAT.
 
+   ÄNDRAT 2026-12-14 (kunden via Mathias, inför lansering):
+   - Loggan: den RUNDA (svart cirkel), kundens fil = logo-original-rund.jpg. logo-rund.png/.webp =
+     cirkeln beskuren med genomskinligt runtom (640×640), inte omritad. Headern visar den större (STIL).
+     Sloganen i loggan stavas "SVERGIE" (sic, kundens fil); i sidtexten skrivs "Sverige".
+   - Heron: "Vi målar tak i hela Sverige" (kundens text, stavningen rättad).
+   - Fasadtvätt: tilläggstjänst vid takmålning (kort i Tjanster.js, fråga, formulärval).
+   - VERIFIERAT av kunden: rotavdrag gäller för tjänsterna; 12 års garanti på själva färgen
+     (t.ex. om färgen släpper eller krackelerar från pannorna).
+
    INTE verifierat, och finns därför INTE på sidan: ort,
-   hemsida, Instagram, org.nr, F-skatt, ROT-avdrag, priser, garantier,
+   hemsida, Instagram, org.nr, F-skatt, priser, andra garantier än färgens,
    ledtider, omdömen, jobbfoton, taktyper, metoder, vem som svarar i telefon.
 
    PLATSHÅLLARE (för Mathias):
@@ -70,8 +79,8 @@ import Tjanster from './Tjanster';
    =========================================================================== */
 
 export const metadata = {
-  title: 'Färga Tak: takmålning i hela Sverige',
-  description: 'Färga Tak är en ny firma som målar tak i hela Sverige. Ring 070-789 45 61 eller begär en offert.',
+  title: 'Färga Tak: vi målar tak i hela Sverige',
+  description: 'Färga Tak målar tak i hela Sverige. Rotavdrag, 12 års garanti på färgen och fasadtvätt som tillägg. Ring 070-789 45 61 eller begär en offert.',
   robots: { index: false, follow: false },
   icons: { icon: '/fargatak/media/ikon.png', apple: '/fargatak/media/apple-ikon.png' },
 };
@@ -83,8 +92,8 @@ const data = {
   // Kundens egen sida (runda 3, Mathias): ingen demo-knapp, ingen förslagsruta, kreditrad i footern.
   kund: true,
   skapadAv: 'Hemsida skapad av',
-  // Kundens logga: svart text + korall (logo-mork) på vit sida. logo.webp (vit text) ligger kvar i media.
-  logo: { src: `${M}/logo-mork.webp`, ljus: `${M}/logo-mork.webp`, w: 1504, h: 648, alt: 'Färga Tak', topp: 'fri' },
+  // Kundens runda logga (2026-12-14): svart cirkel, genomskinligt runtom. Den avlånga (logo-mork/logo) ligger kvar i media.
+  logo: { src: `${M}/logo-rund.webp`, ljus: `${M}/logo-rund.webp`, w: 640, h: 640, alt: 'Färga Tak', topp: 'fri' },
   // Philip/Mathias 2026-11-09: knapparna matchar loggan men utan neon = dämpad, matt korall (loggans #FE504F
   // mörkad). Vit text 5,47:1. Hover mörkare, aldrig ljusare. Ingen glöd (STIL).
   tema: {
@@ -112,7 +121,7 @@ const data = {
 
   hero: {
     // h1 = texten (hero.rubrik). Den stora loggan i heron döljs i STIL: headern bär loggan.
-    rubrik: { fraga: 'Takmålning', svar: 'i hela Sverige' },
+    rubrik: { fraga: 'Vi målar tak', svar: 'i hela Sverige' },
     tjanster: ['Takmålning', 'Hela Sverige'],
     video: `${M}/video-hero.mp4`,
     videoMobil: `${M}/video-hero-mobil.mp4`,
@@ -121,7 +130,7 @@ const data = {
     // Före/efter: samma tak och vinkel, illustration (bara i alt). ForeEfterReglage lägger den dragbara jämförelsen ovanpå.
     foreEfter: { src: `${M}/hero-fore.webp`, alt: 'Illustration: tak före målning, mossigt och blekt', w: 900, h: 1200, txt: 'Dra i handtaget: före och efter' },
   },
-  tejp: ['Takmålning', 'Hela Sverige', 'Färga Tak'],
+  tejp: ['Takmålning', 'Rotavdrag', '12 års garanti på färgen', 'Fasadtvätt som tillägg', 'Hela Sverige'],
 
   // Tjänstekorten renderas av Tjanster.js (samma mönster som bahkobyra.se),
   // portaleras in i #tjanster. Mallens kort är tomma; formulärets val kommer ur kontaktSektion.typer.
@@ -179,6 +188,9 @@ const data = {
     kort: { rubrik: 'Hittar du inte svaret?', text: (<>Ring, eller <a href="#kontakt">skriv några rader i formuläret</a>.</>) },
     lista: [
       { q: 'Vad kostar det att måla taket?', a: 'Det beror på hur stort taket är och vilket skick det är i. Priset står i offerten.' },
+      { q: 'Kan jag göra rotavdrag?', a: 'Ja. Rotavdraget gäller för våra tjänster.' },
+      { q: 'Vad har jag för garanti?', a: 'Du får 12 års garanti på själva färgen. Till exempel om färgen skulle släppa eller krackelera från pannorna.' },
+      { q: 'Kan ni tvätta fasaden också?', a: 'Ja. Fasadtvätt kan du lägga till när vi målar taket.' },
       { q: 'Huset står i Norrland. Kommer ni dit?', a: 'Ja. Vi tar jobb i hela Sverige.' },
       { q: 'Måste jag skicka bilder?', a: 'Nej. Men ett par foton säger mer än en lång beskrivning.' },
     ],
@@ -195,7 +207,7 @@ const data = {
     formRubrik: 'Din förfrågan',
     placeholder: 'Till exempel ort, typ av tak och ungefär hur stort det är.',
     formNot: 'Namn och telefon räcker. Resten fyller du i om du vill.',
-    typer: ['Takmålning'],
+    typer: ['Takmålning', 'Takmålning + fasadtvätt'],
   },
 
   // Ämnesraden i mejlet (dolt fält i formuläret): ingen förslagstext i sidans HTML. Nyckeln är fortfarande
@@ -254,6 +266,11 @@ body:has([class*="sida"]){background:#fff}
 [class*="sida"] [class*="eyebrow"]::before{content:"";display:inline-block;width:.9em;height:.5em;margin-right:.45em;vertical-align:.1em;background:${K}!important;clip-path:polygon(0 100%,50% 0,100% 100%,82% 100%,50% 36%,18% 100%)}
 [class*="sida"] [class*="bock"]{color:var(--text)!important}
 [class*="sida"] footer{border-top:2px solid ${K}}
+/* Runda loggan (2026-12-14): större i headern så att namnet går att läsa, och lagom i footern. */
+[class*="sida"] header [class*="logoFri"] img{height:62px!important;width:62px!important;max-width:none}
+[class*="sida"] header [class*="hdrLogo"]{height:66px}
+@media (max-width:900px){[class*="sida"] header [class*="logoFri"] img{height:52px!important;width:52px!important}}
+[class*="sida"] footer [class*="ftrLogo"] img{width:110px;height:110px;max-height:none}
 /* Tätare: mindre luft under heron och mellan sektionerna (inga stora hål på telefon eller dator). */
 [class*="sida"] #top{padding-bottom:clamp(2rem,5vh,3.5rem)!important}
 [class*="sida"] main > section[class*="sek"]{padding-block:clamp(3.5rem,7vw,5.5rem)}
