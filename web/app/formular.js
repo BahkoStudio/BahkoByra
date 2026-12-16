@@ -52,6 +52,6 @@ export function DoldaFalt({ amne, fran, tack = TACK, nyckel = NYCKEL }) {
 }
 
 /* Bokningslänken (Cal.com, 15 minuter) som den som passar får efter demoformuläret
-   på /demo, /kontakt och /forslag. Tom tills Mathias skickat länken: då säger
-   kvittensen i stället att han ringer upp. (Mathias beslut 2026-12-16.) */
-export const BOKNING = '';
+   på /demo, /kontakt och /forslag. Satt upp av Cowork 2026-12-16 på bahkostudio@gmail.com: 15 min,
+   Google Meet, minst 48 timmar fram. Tom sträng = kvittensen säger att Mathias ringer upp. */
+export const BOKNING = 'https://cal.com/bahkobyra/demo';
