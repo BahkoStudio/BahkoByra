@@ -45,12 +45,6 @@
   color: var(--text-lag);
 }
 
-.brodtext {
-  max-width: 62ch;
-  margin-top: 1.8rem;
-  color: var(--ink-3);
-  text-wrap: pretty;
-}
 
 .ytaLjus {
   background: var(--lt-2);

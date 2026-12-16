@@ -24,6 +24,11 @@
   color: var(--ink);
 }
 
+/* Kontaktuppgifterna är ingen fråga och får ingen siffra: sidan lovar "fyra frågor". */
+.fraga legend.kontakt {
+  padding-top: 0.25rem;
+}
+
 .nr {
   display: grid;
   place-items: center;

@@ -61,7 +61,7 @@ export default function DemoFragor({ fran }) {
     >
       <fieldset className={styles.fraga}>
         <legend>
-          <span className={styles.nr}>1</span> Ert företag
+          <span className={styles.nr} aria-hidden="true">1</span> Ert företag
         </legend>
         <div className={kontaktStil.rad}>
           <label>
@@ -78,7 +78,7 @@ export default function DemoFragor({ fran }) {
       {FRAGOR.map((f, i) => (
         <fieldset key={f.namn} className={styles.fraga}>
           <legend>
-            <span className={styles.nr}>{i + 2}</span> {f.fraga}
+            <span className={styles.nr} aria-hidden="true">{i + 2}</span> {f.fraga}
           </legend>
           <div className={styles.valen}>
             {f.val.map((v, j) => (
@@ -92,8 +92,8 @@ export default function DemoFragor({ fran }) {
       ))}
 
       <fieldset className={styles.fraga}>
-        <legend>
-          <span className={styles.nr}>5</span> Hur når jag dig?
+        <legend className={styles.kontakt}>
+          Hur når jag dig?
         </legend>
         <label>
           Namn

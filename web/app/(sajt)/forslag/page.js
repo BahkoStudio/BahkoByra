@@ -20,13 +20,6 @@ export const metadata = {
   openGraph: { title: TITEL, description: BESKRIVNING, url: '/forslag/', images: ['/brand/logo-raster-16x9.png'] },
 };
 
-const TITTAR = [
-  { h: 'Första skärmen.', p: 'Förstår man vad du gör och var, innan man har scrollat?' },
-  { h: 'Numret.', p: 'Syns det direkt? Ringer det rätt när man trycker? Jag har sett en ringknapp som ringde 123-456-7890.' },
-  { h: 'Formuläret.', p: 'Går det att fylla i med tummen?' },
-  { h: 'Google.', p: 'Vad kommer upp när någon söker på det du gör i din stad?' },
-];
-
 const FAR = [
   { h: 'Video först.', p: 'Kunden ser ditt jobb innan hen läser ett ord.' },
   { h: 'Snabb i mobilen.', p: 'Sidan laddar direkt.' },
@@ -39,9 +32,9 @@ const FAR = [
 /* Vanliga frågor under formuläret (Mathias 2026-11-04). Texten ordagrant, samma i FAQPage-schemat. */
 const FRAGOR = [
   { fraga: 'Kostar det något?', svar: 'Nej. Passar det bygger jag förslaget gratis.' },
-  { fraga: 'Måste jag köpa något sen?', svar: 'Nej. Du får förslaget och bestämmer själv om du vill prata vidare.' },
+  { fraga: 'Måste jag köpa något sen?', svar: 'Nej. Passar det får du demon, och sedan bestämmer du själv om du vill prata vidare.' },
   { fraga: 'Vad behöver du från mig?', svar: 'Svar på fyra korta frågor. Det tar en minut.' },
-  { fraga: 'Kan jag visa förslaget för min kompanjon?', svar: 'Ja, skicka det bara vidare.' },
+  { fraga: 'Kan jag visa demon för min kompanjon?', svar: 'Ja, skicka den bara vidare.' },
   { fraga: 'Vem är du?', svar: 'Mathias Bahko. Jag driver Bahkobyrå i Huskvarna och bygger hemsidor åt småföretag i hela Sverige.' },
 ];
 
@@ -85,10 +78,8 @@ export default function Forslag() {
               Svara på fyra korta frågor. Passar det får du förslaget inom 48 timmar. Hela Sverige.
             </p>
             <p className="lede">
-              Jag öppnar din sida i mobilen, som en kund gör. Jag letar efter numret och trycker på det.
-            </p>
-            <p className="lede" style={{ marginTop: '0.8rem' }}>
-              Sedan skriver jag vad jag skulle ändra först, och varför. Gratis och utan förpliktelse.
+              Jag bygger en demo av hur din nya hemsida kan se ut, så att du ser den innan du bestämmer
+              dig. Gratis och utan förpliktelse.
             </p>
           </div>
 
@@ -104,24 +95,6 @@ export default function Forslag() {
           <div style={{ marginTop: '2rem' }}>
             <Faq frager={FRAGOR} />
           </div>
-        </div>
-      </section>
-
-      <section>
-        <div className="wrap">
-          <h2>Det här tittar jag på</h2>
-          <ul className={styles.nat}>
-            {TITTAR.map((t) => (
-              <li key={t.h} className="kort">
-                <h3>{t.h}</h3>
-                <p>{t.p}</p>
-              </li>
-            ))}
-          </ul>
-          <p className={styles.brodtext}>
-            Förslaget säger vad jag skulle ändra först, och varför. Kort och på svenska. Sedan
-            bestämmer du själv om du vill höra mer.
-          </p>
         </div>
       </section>
 
