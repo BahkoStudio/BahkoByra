@@ -14,50 +14,6 @@
   text-wrap: pretty;
 }
 
-/* Formulärkortet: rubrik och bransch-listan, som /kontakt/ inte har. */
-.formRubrik {
-  font-size: 1.4rem;
-  color: var(--ink);
-}
-
-.form select {
-  font: inherit;
-  font-size: 1rem; /* minst 16px, annars zoomar iOS in vid fokus */
-  font-weight: 400;
-  text-transform: none;
-  letter-spacing: normal;
-  color: var(--ink);
-  background: var(--lt);
-  border: 1px solid var(--linje-2);
-  border-radius: var(--r);
-  padding: 0.75rem 0.9rem;
-  width: 100%;
-  transition: border-color 0.2s var(--ease), background 0.2s var(--ease);
-}
-
-.form select:hover {
-  border-color: var(--ink-3);
-}
-
-.form select:focus {
-  background: var(--vit);
-  border-color: var(--em-deep);
-}
-
-.integritet {
-  font-size: 0.8rem;
-  color: var(--ink-3);
-  border-top: 1px solid var(--linje);
-  padding-top: 0.9rem;
-  text-wrap: pretty;
-}
-
-.integritet a {
-  color: var(--em-deep);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
 .nat {
   list-style: none;
   display: grid;
@@ -88,6 +44,7 @@
 :global(.mork) .nat p {
   color: var(--text-lag);
 }
+
 
 .brodtext {
   max-width: 62ch;

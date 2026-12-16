@@ -15,8 +15,12 @@ import { DEMO_NYCKEL, TACK } from '../formular';
    Går anropet inte igenom påstår kvittensen aldrig att något skickats. Då visas
    felet och besökaren får försöka igen eller ringa. Samma regel som på kundsajterna. */
 
-export default function DemoFormular({ className, amne, children, nyckel = DEMO_NYCKEL, fran = 'Bahko-förslag', tack, kvittens, reserv = 'mailto:mathias@bahkobyra.se', tel }) {
+export default function DemoFormular({ className, amne, children, nyckel = DEMO_NYCKEL, fran = 'Bahko-förslag', tack, kvittens, reserv = 'mailto:mathias@bahkobyra.se', tel, sortera, kvittensFor }) {
   const [lage, setLage] = useState('redo');
+  // sortera(data) -> t.ex. 'PASSAR' eller 'KOLLA'. Läggs i fältet sortering, så att
+  // {sortering} i ämnesraden fylls i. Besökaren ser bara kvittensFor(sorteringen).
+  // Utan de två propsen beter sig formuläret precis som förut (alla demosidor).
+  const [sortering, setSortering] = useState(null);
   // Kvittensen är mycket kortare än formuläret: utan det här hamnade tacket ovanför skärmen
   // på telefon (Rena Rör 2026-11-11, mätt top -159 px). Skrolla dit och flytta fokus.
   const kvittoRef = useRef(null);
@@ -37,6 +41,11 @@ export default function DemoFormular({ className, amne, children, nyckel = DEMO_
       // set, inte append: de dolda fälten finns redan i formuläret för besökare utan
       // JavaScript. Dubbletter gör anropet ogiltigt.
       data.set('access_key', nyckel);
+      if (sortera) {
+        const s = sortera(data);
+        data.set('sortering', s);
+        setSortering(s);
+      }
       // {falt} i ämnesraden byts mot fältets värde, t.ex. "Ny förfrågan – {kundtyp}". Utan klamrar: oförändrad.
       // amne/fran = null: skicka inga sådana fält, så gäller ämne och avsändare från kundens Web3Forms-panel.
       if (amne) data.set('subject', amne.replace(/\{(\w+)\}/g, (_, f) => String(data.get(f) || '').trim()));
@@ -65,7 +74,7 @@ export default function DemoFormular({ className, amne, children, nyckel = DEMO_
   if (lage === 'klar') {
     return (
       <div className={className} role="status" aria-live="polite" ref={kvittoRef} tabIndex={-1}>
-        {kvittens || (
+        {(kvittensFor && kvittensFor(sortering)) || kvittens || (
           <>
             <p style={{ fontWeight: 700, fontSize: '1.15rem' }}>Tack! Din förfrågan är skickad.</p>
             <p>Vi läser den så snart vi kan och hör av oss. Har du bråttom går det bra att ringa.</p>
@@ -89,7 +98,8 @@ export default function DemoFormular({ className, amne, children, nyckel = DEMO_
       {tack && nyckel ? (
         <>
           <input type="hidden" name="access_key" value={nyckel} />
-          <input type="hidden" name="subject" value={amne} />
+          {/* Med sortering och utan JavaScript går mallen inte att fylla i: skicka ett fast ämne i stället. */}
+          <input type="hidden" name="subject" value={sortera ? `Nytt demoformulär via ${fran}` : amne} />
           <input type="hidden" name="from_name" value={fran} />
           <input type="hidden" name="redirect" value={tack === true ? TACK : tack} />
         </>
