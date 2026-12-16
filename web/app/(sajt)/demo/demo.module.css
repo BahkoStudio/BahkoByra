@@ -1,0 +1,46 @@
+/* /demo. Layouten lånas från /kontakt/ (kontakt.module.css), här bara stegen och beviset. */
+
+.steg {
+  list-style: none;
+  display: grid;
+  gap: 1rem;
+  margin: 2rem 0;
+  padding: 0;
+}
+
+.steg li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  color: var(--text-lag);
+  font-size: 1.02rem;
+  line-height: 1.45;
+}
+
+.steg strong {
+  color: var(--text);
+}
+
+.nr {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  flex: none;
+  border-radius: 50%;
+  background: rgba(16, 185, 129, 0.16);
+  color: var(--em-lt);
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.bevis {
+  margin: 0 0 1.4rem;
+  padding: 1rem 1.2rem;
+  border-left: 4px solid var(--em);
+  background: var(--yta);
+  border-radius: var(--r);
+  color: var(--text);
+  font-weight: 600;
+  text-wrap: pretty;
+}

@@ -1,5 +1,5 @@
 import Faq from '../../komponenter/Faq';
-import ForslagFormular from './ForslagFormular';
+import DemoFragor from '../../komponenter/DemoFragor';
 import kontaktStil from '../kontakt/kontakt.module.css';
 import styles from './forslag.module.css';
 
@@ -10,7 +10,7 @@ import styles from './forslag.module.css';
 
 const TITEL = 'Gratis förslag: så ger din hemsida fler kunder | Bahko Byrå';
 const BESKRIVNING =
-  'Skicka adressen till din hemsida. Inom 48 timmar får du ett gratis förslag i DM på LinkedIn om hur sidan kan ge dig fler kunder.';
+  'Svara på fyra korta frågor. Passar det får du inom 48 timmar ett gratis förslag på hur din hemsida kan ge dig fler kunder.';
 
 export const metadata = {
   /* absolute: layoutens mall lägger annars till "| Bahko Byrå" en gång till. */
@@ -38,9 +38,9 @@ const FAR = [
 
 /* Vanliga frågor under formuläret (Mathias 2026-11-04). Texten ordagrant, samma i FAQPage-schemat. */
 const FRAGOR = [
-  { fraga: 'Kostar det något?', svar: 'Nej. Förslaget är gratis.' },
+  { fraga: 'Kostar det något?', svar: 'Nej. Passar det bygger jag förslaget gratis.' },
   { fraga: 'Måste jag köpa något sen?', svar: 'Nej. Du får förslaget och bestämmer själv om du vill prata vidare.' },
-  { fraga: 'Vad behöver du från mig?', svar: 'Adressen till sidan. Inget mer.' },
+  { fraga: 'Vad behöver du från mig?', svar: 'Svar på fyra korta frågor. Det tar en minut.' },
   { fraga: 'Kan jag visa förslaget för min kompanjon?', svar: 'Ja, skicka det bara vidare.' },
   { fraga: 'Vem är du?', svar: 'Mathias Bahko. Jag driver Bahkobyrå i Huskvarna och bygger hemsidor åt småföretag i hela Sverige.' },
 ];
@@ -82,7 +82,7 @@ export default function Forslag() {
               Gratis förslag på hur din hemsida ger dig <span className="accent">fler kunder.</span>
             </h1>
             <p className={styles.under}>
-              Inom 48 timmar. I DM på LinkedIn, eller i mejlen om du inte har LinkedIn. Hela Sverige.
+              Svara på fyra korta frågor. Passar det får du förslaget inom 48 timmar. Hela Sverige.
             </p>
             <p className="lede">
               Jag öppnar din sida i mobilen, som en kund gör. Jag letar efter numret och trycker på det.
@@ -93,7 +93,7 @@ export default function Forslag() {
           </div>
 
           <div className={kontaktStil.formYta} id="formular" data-avsloja="upp">
-            <ForslagFormular />
+            <DemoFragor fran="bahkobyra.se/forslag" />
           </div>
         </div>
       </section>
