@@ -17,3 +17,6 @@ En rad per ändring. Läs igen efter tre månader.
 | 2026-12-21 | Alla sidor med formulär | Valfri fråga "Hur hittade du oss?" i formuläret (fältet hittade_oss), och en mening om den på integritetssidan | AI SEO-SOP Steg 1.6: enda sättet att se om en kund kom via ChatGPT eller Google | optimering 2026-12-21 |
 | 2026-12-21 | 18 sidor | Google-betyget säger 20 recensioner i stället för 19 | Profilen hade 20 den 2026-12-14 (Grokbot och Cowork). Samma uppgifter överallt | optimering 2026-12-21 |
 | 2026-12-21 | Integritetssidan | En mening om kartan från Google Maps på startsidan | Sidan ska säga vad sajten faktiskt gör | optimering 2026-12-21 |
+| 2026-12-21 | 6 sidor | 48 omdömen på Reco i stället för 46 | reco.se 2026-12-21 | matning-och-nap |
+| 2026-12-21 | 7 sidor | "Under 2026" i stället för "I år", och "2025 i Handen" i stället för "förra året" | Texten hade blivit fel 1 januari | matning-och-nap |
+| 2026-12-21 | Sitemap | lastmod 2026-12-21 i stället för 2026-11-17 | Samma som ovan | matning-och-nap |

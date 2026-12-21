@@ -85,9 +85,9 @@ const STEG = [
   },
 ];
 
-/* Segment. Länka bara till sidor som finns: /hemsida-for-byggfirma/ är 404
-   (2026-10-14), lägg till länken när sidan är publicerad. Ingen e-handel här
-   förrän Mathias bekräftat erbjudandet. */
+/* Segment. Länka bara till sidor som finns (/hemsida-for-byggfirma/ finns sedan
+   november och länkas från 2026-12-21). Ingen e-handel här förrän Mathias
+   bekräftat erbjudandet. */
 const SEGMENT = [
   {
     h: 'Målerifirmor',
@@ -102,6 +102,7 @@ const SEGMENT = [
   {
     h: 'Bygg och andra hantverkare',
     p: 'Byggfirmor, VVS, el, tak och mark: samma moduler, anpassade efter hur era kunder letar och vad de vill se innan de ringer.',
+    lank: { href: '/hemsida-for-byggfirma/', text: 'Hemsida för byggfirma' },
   },
   {
     h: 'Lokala tjänsteföretag',

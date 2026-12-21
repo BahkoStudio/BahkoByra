@@ -31,6 +31,8 @@ const BYTEN = {
   '_rr.js': [
     ["export const BAS = '/renaror';", "export const BAS = '';"],
     ['export const metadataBas = { robots: { index: false, follow: false } };', 'export const metadataBas = {};'],
+    // Cookielänken bara på domänen, där mätningen finns (extern/renaror/app/Matning.js, 2026-12-21).
+    ["lankar: [{ href: href('integritet'), txt: 'Integritet' }],", "lankar: [{ href: href('integritet'), txt: 'Integritet' }, { href: '#cookieval', txt: 'Cookieinställningar' }],"],
   ],
   'page.js': [['...metadataBas,', `alternates: { canonical: '${DOMAN}/' },`]],
   'integritet/page.js': [['...metadataBas,', `alternates: { canonical: '${DOMAN}/integritet/' },`]],

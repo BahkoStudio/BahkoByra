@@ -10,3 +10,5 @@ En rad per ändring. Läs igen efter tre månader.
 | 2026-12-21 | Alla sidor med formulär | Valfri fråga "Hur hittade du oss?" i formuläret (fältet hittade_oss) | AI SEO-SOP Steg 1.6 | optimering 2026-12-21 |
 | 2026-12-21 | Startsidan | 15 recensioner på Google i stället för 14 | Profilen hade 15 den 2026-12-21 (Grokbot). Samma uppgifter överallt | renaror-verifiering |
 | 2026-12-21 | Alla sidor | Search Consoles verifieringstagg i head | Egendomen https://www.renaror.se/ lades till av Cowork samma dag, men var inte verifierad | renaror-verifiering |
+| 2026-12-21 | Alla sidor | Google Analytics efter samtycke (G-4HYGB57852), cookielänk i sidfoten, integritetssidan beskriver mätningen | Avtalet lovar uppföljning av besökare och förfrågningar | matning-och-nap |
+| 2026-12-21 | Sitemap | Integritetssidan med | Den är indexerbar men saknades | matning-och-nap |

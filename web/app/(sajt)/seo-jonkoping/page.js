@@ -119,7 +119,7 @@ const SCHEMA = {
       description: BESKRIVNING,
       inLanguage: 'sv-SE',
       datePublished: '2026-11-02',
-      dateModified: '2026-11-02',
+      dateModified: '2026-11-17',
       about: { '@id': 'https://www.bahkobyra.se/#organization' },
       breadcrumb: { '@id': SIDA + '#breadcrumb' },
     },

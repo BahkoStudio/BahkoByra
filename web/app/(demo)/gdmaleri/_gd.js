@@ -185,7 +185,7 @@ export const om = {
     'Vi målar åt villaägare, bostadsrätter och företag, från en lägenhet på 43 kvm till en fasad på 350 kvm i Täby kyrkby. Färgen är Flügger, och vi är försäkrade via Trygg-Hansa.',
   ],
   bevis: [
-    { ord: '4,9 av 5', text: 'i snitt på Reco, 46 omdömen' },
+    { ord: '4,9 av 5', text: 'i snitt på Reco, 48 omdömen' },
     { ord: 'Tre år i rad', text: 'Rekommenderat företag på Reco' },
     { ord: 'F-skatt', text: 'och fullt försäkrade' },
   ],
@@ -313,7 +313,7 @@ export const RECO_IFRAME = {
 // reviewCount 45, rating 4,87 (visas 4,9), transparencyRating "Best" = "Mycket Bra".
 export const RECO_WIDGET = {
   betyg: '4,9',
-  antal: 45,
+  antal: 48, // reco.se/gd-maleri-sthlm 2026-12-21
   trovardighet: 'Mycket bra',
   lank: 'https://www.reco.se/gd-maleri-sthlm',
   not: 'Verifiering av kundrelationen sker då företaget delar, via sitt affärssystem, sin kunds kontaktinformation varpå Reco kan inhämta verifierade kundomdömen via e-post eller SMS. Här visas de senaste fyrorna och femmorna, ordagrant.',
