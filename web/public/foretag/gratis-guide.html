@@ -276,6 +276,12 @@
   // Redan registrerad? Guiden förblir upplåst vid återbesök.
   try { if (localStorage.getItem(UNLOCK_KEY)) unlock(false); } catch {}
 
+  // Länken i autosvaret (Web3Forms, "Bahko Byrå: Gratis guide") slutar på ?guide=upplast: lås upp direkt.
+  if (new URLSearchParams(location.search).get('guide') === 'upplast') {
+    try { localStorage.setItem(UNLOCK_KEY, '1'); } catch {}
+    unlock(true);
+  }
+
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     gErr.hidden = true;
