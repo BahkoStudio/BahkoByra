@@ -25,3 +25,14 @@ Prislistan (2 250 / 3 500 / 4 750 kr, 995 kr per lägenhet), 12 eller 14 år, lo
 ## Google Företagsprofil
 
 Två profiler på samma adress 2026-12-21: en verifierad (behålls, har omdömena) och en inaktiverad dubblett (tas bort av ägarkontot).
+
+## Granskning 2026-12-21 (mot renaror.se, alla 13 sidor hämtade samma dag)
+
+Stämmer med hans egen sajt: priserna (2 250 / 3 500 / 4 750 kr, 995 kr per lägenhet), telefon, adress, mejl, teamet, orterna, 3 400+ kunder, 8 000+ jobb. **14 år** står på hans startsida; prislistan och kontaktsidan säger 12 och är de som är gamla. Google: 4,7 (läst samma dag).
+
+Rättat: "Föreslå en tid" går till kontakt@renaror.se (gick till bahkostudio@gmail.com), bilduppladdning i formuläret (`BildUpload.js`, upp till 5 bilder), ikon från hans gamla sajt, delningsbild, öppettider och bild i schemat, "byggdamm" → "byggavfall" (hans eget ord).
+
+Kvar:
+- **Formuläret är inte provskickat.** Web3Forms nekar anrop från den här datorns testwebbläsare, även från den gamla versionen av sidan. Skicka ett prov från en telefon, en gång utan bild och en gång med.
+- Google-profilen säger "Stänger kl. 17". Ska vara öppet dygnet runt.
+- Loggan är svårläst i headern i liten storlek. Be om originalfilen.

@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import DemoSida from '../../_mall/DemoSida';
-import { sida, tjanstKort, kontaktSektion, href, TEL, TELHREF, BAS, ORTER, ORTNAMN, metadataBas, M } from '../_rr';
+import { sida, tjanstKort, kontaktSektion, href, TEL, TELHREF, BAS, ORTER, ORTNAMN, metadataBas, ikoner, delning, M, kontakt } from '../_rr';
+import BildUpload from '../BildUpload';
 
 /* ===========================================================================
    RENA RÖR I VÄST — landningssidorna (2026-11-11). Sex tjänstesidor, BRF-sidan och
@@ -85,7 +86,7 @@ const SIDOR = {
     rader: ['rorinspektion', 'avloppsjour', 'byta-avlopp'],
     fragor: [
       { q: 'Vad kostar det?', a: '995 kr per lägenhet exklusive moms vid 5–10 lägenheter. Större fastigheter får offert.' },
-      { q: 'När är det dags?', a: 'Vattnet rinner sakta, det luktar, stoppen kommer tillbaka. Eller efter en renovering, när byggdamm har hamnat i rören.' },
+      { q: 'När är det dags?', a: 'Vattnet rinner sakta, det luktar, stoppen kommer tillbaka. Eller efter en renovering, när byggavfall har hamnat i rören.' },
       { q: 'Kan ni filma stammarna?', a: (<>Ja. <a href={href('rorinspektion')}>Mer om rörinspektion</a>.</>) },
       { q: 'Får föreningen ROT-avdrag?', a: 'Nej. ROT gäller privatpersoner, inte föreningens gemensamma stammar.' },
       { q: 'Har ni jour för de boende?', a: `Ja, dygnet runt på ${TEL}.` },
@@ -364,7 +365,7 @@ export async function generateMetadata({ params }) {
   const { sida: slug } = await params;
   const p = ALLA[slug];
   if (!p) return {};
-  return { title: p.titel, description: p.besk, ...metadataBas };
+  return { title: p.titel, description: p.besk, icons: ikoner, openGraph: { ...delning, title: p.titel, description: p.besk }, ...metadataBas };
 }
 
 export default async function RenaRorSida({ params }) {
@@ -398,5 +399,10 @@ export default async function RenaRorSida({ params }) {
   delete data.tejp;
   delete data.jobb;
   delete data.om;
-  return <DemoSida data={data} />;
+  return (
+    <>
+      <DemoSida data={data} />
+      <BildUpload epost={kontakt.epost} />
+    </>
+  );
 }
