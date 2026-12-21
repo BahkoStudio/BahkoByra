@@ -89,7 +89,7 @@ export default function DemoFormular({ className, amne, children, nyckel = DEMO_
       className={className}
       onSubmit={skicka}
       aria-describedby="form-not"
-      {...(nyckel ? {} : { action: reserv, method: 'post', encType: 'text/plain' })}
+      {...(nyckel && !tack ? {} : { action: reserv, method: 'post', encType: 'text/plain' })}
     >
       {/* Skräppost 2026-12-21: 48 robotinskick på ett dygn via /kontakt, alla med reservämnet
           "Nytt demoformulär via ..." och tom sortering. Robotarna postade alltså HTML-formuläret
