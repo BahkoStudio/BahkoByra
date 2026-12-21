@@ -293,7 +293,7 @@ const data = {
   tjanster: {
     eyebrow: 'Vad vi gör',
     rubrik: ['Inne, ute och', 'allt förarbete'],
-    lead: '4,9 av 5 i snitt på Reco från 46 omdömen, och Rekommenderat företag på Reco tre år i rad. Vi målar inne och ute och gör förarbetet själva: skrapning, slipning, spackling och tapetborttagning.',
+    lead: '4,9 av 5 i snitt på Reco från 48 omdömen, och Rekommenderat företag på Reco tre år i rad. Vi målar inne och ute och gör förarbetet själva: skrapning, slipning, spackling och tapetborttagning.',
     lattKort: true,
     // Åtta kort sedan 2026-10-13 (Mathias: "varje tjänst ska ha en undersida"), ett per tjänstesida.
     // Rutnätet håller 4 → 2 → 1 (två rader på dator). Bilderna är GD:s egna foton, varje fil en gång per sida.
@@ -368,7 +368,7 @@ const data = {
       <>Vi tar uppdrag i hela Stockholm, till exempel <a href="/gdmaleri/fasadmalning-bromma/">fasadmålning i Bromma</a>, <a href="/gdmaleri/fasadmalning-taby/">fasadmålning i Täby</a>, <a href="/gdmaleri/fasadmalning-lidingo/">fasadmålning på Lidingö</a> och fasadmålning i <a href="/gdmaleri/fasadmalning-sollentuna/">Sollentuna</a>, <a href="/gdmaleri/fasadmalning-danderyd/">Danderyd</a> och <a href="/gdmaleri/fasadmalning-huddinge/">Huddinge</a>. Firman har sitt säte i Södertälje: läs mer om oss som <a href="/gdmaleri/malare-sodertalje/">målare i Södertälje</a>.</>,
     ],
     bevis: [
-      { ord: '4,9 av 5', text: 'i snitt på Reco, 46 omdömen' },
+      { ord: '4,9 av 5', text: 'i snitt på Reco, 48 omdömen' },
       { ord: 'Tre år i rad', text: 'Rekommenderat företag på Reco' },
       { ord: 'F-skatt', text: 'och fullt försäkrade' },
     ],
@@ -433,7 +433,7 @@ const data = {
       { q: 'Har ni garanti?', a: 'Ja, ett år på måleriarbetet. Behöver något åtgärdas under den tiden gör vi det utan extra kostnad.' },
       { q: 'Är ni försäkrade?', a: 'Ja. Vi har F-skatt och är fullt försäkrade via Trygg-Hansa. Skulle något gå fel under arbetet är du skyddad.' },
       { q: 'Hur skyddar ni hemmet?', a: 'Allt som inte ska målas täcks med plast eller papper, och vi skyddar möbler och golv innan vi börjar.' },
-      { q: 'Var arbetar ni?', a: 'I hela Stockholm. I år har vi bland annat målat fasader i Bromma och Täby kyrkby och tak och väggar i Södertälje.' },
+      { q: 'Var arbetar ni?', a: 'I hela Stockholm. Under 2026 har vi bland annat målat fasader i Bromma och Täby kyrkby och tak och väggar i Södertälje.' },
     ],
   },
 

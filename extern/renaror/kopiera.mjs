@@ -31,13 +31,21 @@ const BYTEN = {
   '_rr.js': [
     ["export const BAS = '/renaror';", "export const BAS = '';"],
     ['export const metadataBas = { robots: { index: false, follow: false } };', 'export const metadataBas = {};'],
+    // Cookielänken bara på domänen, där mätningen finns (extern/renaror/app/Matning.js, 2026-12-21).
+    ["lankar: [{ href: href('integritet'), txt: 'Integritet' }],", "lankar: [{ href: href('integritet'), txt: 'Integritet' }, { href: '#cookieval', txt: 'Cookieinställningar' }],"],
   ],
   'page.js': [['...metadataBas,', `alternates: { canonical: '${DOMAN}/' },`]],
-  'integritet/page.js': [['...metadataBas,', `alternates: { canonical: '${DOMAN}/integritet/' },`]],
+  'integritet/page.js': [
+    ['...metadataBas,', `alternates: { canonical: '${DOMAN}/integritet/' },`],
+    // Mätningen finns bara på domänen (app/Matning.js): där beskriver sidan den, i demon inte.
+    ["och lämna pris. Vi säljer inget vidare och skickar inga nyhetsbrev. Sidan mäter inte dina\n          besök och sätter inga egna cookies.", "och lämna pris. Vi säljer inget vidare och skickar inga nyhetsbrev. Statistik från Google\n          Analytics används bara om du säger ja."],
+    ["        <h2 style={stil.h2}>Cookies och kartan</h2>\n        <p style={stil.p}>\n          Sidan använder ingen besöksstatistik och sätter inga egna cookies. Kartan på startsidan\n          hämtas från Google Maps. När den visas får Google din IP-adress och kan sätta egna cookies\n          enligt sin policy.\n        </p>\n\n", "        <h2 style={stil.h2}>Cookies, statistik och kartan</h2>\n        <p style={stil.p}>\n          Sidan använder Google Analytics för att se hur många som besöker den och vilka sidor som\n          leder till förfrågningar. Det sätter cookies och laddas bara om du har tryckt Okej i rutan\n          som visas vid första besöket. Du kan ändra dig när som helst via länken{' '}\n          <a style={stil.a} href=\"#cookieval\">Cookieinställningar</a> i sidfoten. Ditt val sparas i din\n          webbläsare.\n        </p>\n        <p style={stil.p}>\n          Kartan på startsidan hämtas från Google Maps. När den visas får Google din IP-adress och kan\n          sätta egna cookies enligt sin policy.\n        </p>\n\n"],
+  ],
   '[sida]/page.js': [['...metadataBas };', `alternates: { canonical: \`${DOMAN}/\${slug}/\` } };`]],
 };
 const kopiera = (rel) => {
-  let txt = readFileSync(path.join(KALLA, rel), 'utf8');
+  // Radbrytningar som LF: BYTEN har flerradiga strängar, och Windows-utcheckningar har CRLF.
+  let txt = readFileSync(path.join(KALLA, rel), 'utf8').replace(/\r\n/g, '\n');
   for (const [fran, till] of BYTEN[rel] || []) {
     if (txt.split(fran).length !== 2) throw new Error(`${rel}: hittar inte exakt en "${fran}"`);
     txt = txt.split(fran).join(till);

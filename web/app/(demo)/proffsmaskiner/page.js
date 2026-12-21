@@ -270,7 +270,8 @@ const FORETAG_SCHEMA = {
   openingHoursSpecification: [
     { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '06:00', closes: '16:00' },
   ],
-  sameAs: ['https://www.instagram.com/proffsmaskinerab/'],
+  sameAs: ['https://www.instagram.com/proffsmaskinerab/', 'https://maps.google.com/?cid=9932286260790513300'],
+  hasMap: 'https://maps.google.com/?cid=9932286260790513300',
 };
 
 const FAQ_SCHEMA = {

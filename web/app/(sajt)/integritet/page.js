@@ -53,7 +53,9 @@ export default function Integritet() {
           <a href="#cookieval">Cookieinställningar</a>.
         </p>
         <p>
-          Videon på startsidan kommer från YouTube och laddas först när ni trycker på den.
+          Filmerna på sajten ligger hos oss och laddas inte från någon annan tjänst. Kartan på
+          sidan om webbyrå i Jönköping hämtas från Google Maps. När den visas får Google er
+          IP-adress och kan sätta egna cookies enligt sin policy.
         </p>
 
         <h2>Era rättigheter</h2>
@@ -65,7 +67,7 @@ export default function Integritet() {
         </p>
 
         <p className={styles.fot}>
-          Senast uppdaterad 23 september 2026. <Link href="/kontakt/">Till kontaktsidan</Link>
+          Senast uppdaterad 21 december 2026. <Link href="/kontakt/">Till kontaktsidan</Link>
         </p>
       </div>
     </section>

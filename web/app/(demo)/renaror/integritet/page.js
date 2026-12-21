@@ -12,7 +12,11 @@ import { BAS, TEL, TELHREF, kontakt, tema, metadataBas, ikoner } from '../_rr';
    - Fälten: kundtyp, namn, telefon, e-post, vad det gäller, hur du hittade oss (valfritt),
      meddelande och upp till fem bilder (BildUpload.js).
    - "Föreslå en tid" öppnar ett mejl till kontakt@renaror.se i besökarens eget mejlprogram.
-   - Ingen mätning, ingen samtyckesruta, inga egna cookies. Inga Instagram-inbäddningar på sidorna.
+   - GA4 (G-4HYGB57852) laddas bara på www.renaror.se och bara efter ja i samtyckesrutan
+     (extern/renaror/app/Matning.js, 'rr-consent'), sedan 2026-12-21. Demokopian på bahkobyra.se mäter inget.
+     Därför beskriver texten här demon, och extern/renaror/kopiera.mjs byter in stycket om Google Analytics
+     och cookielänken i domänbygget. Ändras texten nedan: ändra BYTEN i kopiera.mjs samtidigt.
+     Inga Instagram-inbäddningar på sidorna.
    - Google-profilens karta är inbäddad som iframe från maps.google.com på startsidan (page.js). */
 export const metadata = {
   title: 'Integritet · Rena Rör i Väst',
@@ -71,14 +75,14 @@ export default function RenaRorIntegritet() {
           om det blir ett uppdrag.
         </p>
 
-        <h2 style={stil.h2}>Cookies och kartan</h2>
+           <h2 style={stil.h2}>Cookies och kartan</h2>
         <p style={stil.p}>
           Sidan använder ingen besöksstatistik och sätter inga egna cookies. Kartan på startsidan
           hämtas från Google Maps. När den visas får Google din IP-adress och kan sätta egna cookies
           enligt sin policy.
         </p>
 
-        <h2 style={stil.h2}>Dina rättigheter</h2>
+     <h2 style={stil.h2}>Dina rättigheter</h2>
         <p style={stil.p}>
           Du kan be oss visa, rätta eller radera de uppgifter vi har om dig. Skriv till{' '}
           <a style={stil.a} href={`mailto:${kontakt.epost}`}>{kontakt.epost}</a>. Är du missnöjd med hur

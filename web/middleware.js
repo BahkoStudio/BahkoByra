@@ -13,7 +13,7 @@ const KUNDER = {
     // Öppnad igen (Mathias 2026-11-10). Var stängd 2026-10-23 till 2026-11-10 på Nuhs begäran.
     stangd: false,
     // /om-oss/ borttagen 2026-11-10 (omdirigeras till startsidan), därför inte i sitemapen.
-    sidor: ['https://kakel0413.se/', 'https://kakel0413.se/kakelarbete-eslov/'],
+    sidor: ['https://kakel0413.se/', 'https://kakel0413.se/kakelarbete-eslov/', 'https://kakel0413.se/integritet/'],
     // Undersidor som bara finns på kunddomänen (statisk metadata med index och canonical), serveras
     // från /<mapp>/kund/<sida>/. kakelarbete-eslov: SEO 2026-11-18 (Mathias, "kakelarbete Eslöv").
     kundsidor: ['/kakelarbete-eslov', '/integritet'],
@@ -23,8 +23,9 @@ const KUNDER = {
   'proffsmaskiner.se': {
     bas: '/proffsmaskiner',
     stangd: false,
-    sidor: ['https://proffsmaskiner.se/'],
-    lastmod: '2026-11-17',
+    // integritet sedan 2026-12-14. lastmod = när startsidans innehåll senast ändrades: uppdatera vid varje ändring.
+    sidor: ['https://proffsmaskiner.se/', 'https://proffsmaskiner.se/integritet/'],
+    lastmod: '2026-12-21',
     rotfiler: true,
     // Enkelsida: gamla WordPress-adresser (/om-oss/, /maskiner/, /kontakt/, /hyra-snoskoter/)
     // och allt annat utan filändelse går med 301 till startsidan.

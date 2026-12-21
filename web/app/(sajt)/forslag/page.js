@@ -35,7 +35,7 @@ const FRAGOR = [
   { fraga: 'Måste jag köpa något sen?', svar: 'Nej. Passar det får du demon, och sedan bestämmer du själv om du vill prata vidare.' },
   { fraga: 'Vad behöver du från mig?', svar: 'Svar på fyra korta frågor. Det tar en minut.' },
   { fraga: 'Kan jag visa demon för min kompanjon?', svar: 'Ja, skicka den bara vidare.' },
-  { fraga: 'Vem är du?', svar: 'Mathias Bahko. Jag driver Bahkobyrå i Huskvarna och bygger hemsidor åt småföretag i hela Sverige.' },
+  { fraga: 'Vem är du?', svar: 'Mathias Bahko. Jag driver Bahko Byrå i Huskvarna och bygger hemsidor åt småföretag i hela Sverige.' },
 ];
 
 /* Strukturerad data: sidan + FAQPage. Organisationen finns i layouten (@id #organization). */
@@ -127,7 +127,7 @@ export default function Forslag() {
             {/* Mathias valde fotot 2026-10-28 (stillbild ur hans video). 800x1000 webp, visas cirka 220 px brett. */}
             <img
               src="/img/mathias-bahko.webp"
-              alt="Mathias Bahko, Bahkobyrå"
+              alt="Mathias Bahko, Bahko Byrå"
               width="800"
               height="1000"
               loading="lazy"
