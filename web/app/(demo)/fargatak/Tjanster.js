@@ -1,9 +1,9 @@
 'use client';
 
-/* Tjänstesektionen speglar "Våra tjänster" på bahkobyra.se (web/app/(sajt)/page.js
-   + page.module.css): runda 3D-märken som hänger över kortens överkant, rubrik och
-   en mening, tagg och cirkelpil i foten. Mallen (🔒 _mall) rörs inte; komponenten
-   portaleras in i #tjanster och mallens egen wrap döljs i CSS. */
+/* Tjänstesektionen visar stora, stilrena foton i rena kort (samma kortlayout som
+   Smålands Måleri, anpassad till Färga Taks ljusa palett och dämpade korall).
+   Mallen (🔒 _mall) rörs inte; komponenten portaleras in i #tjanster och
+   mallens egen wrap döljs i CSS. */
 import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 import styles from './tjanster.module.css';
@@ -17,11 +17,39 @@ const PIL = (
 const M = '/fargatak/media';
 
 const KORT = [
-  { id: 'takmalning', namn: 'Takmålning', text: 'Vi målar tak i hela Sverige.', bild: `${M}/ikon-takmalning.webp` },
-  { id: 'fargval', namn: 'Färgval', text: 'Du väljer kulör till taket.', bild: `${M}/ikon-fargval.webp` },
-  { id: 'klart', namn: 'Ett tak som ser nytt ut', text: 'Ett nymålat tak syns från gatan.', bild: `${M}/ikon-klart.webp` },
+  {
+    id: 'takmalning',
+    namn: 'Takmålning',
+    text: 'Vi målar tak i hela Sverige.',
+    bild: `${M}/tjanst-takmalning.webp`,
+    alt: 'Nymålat mattsvart betongtak på en svensk villa',
+    tagg: 'Tak',
+  },
+  {
+    id: 'fargval',
+    namn: 'Färgval',
+    text: 'Du väljer kulör till taket.',
+    bild: `${M}/tjanst-fargval.webp`,
+    alt: 'Fyra målade takpanneprover i svart, antracitgrått, tegelrött och mörkbrunt',
+    tagg: 'Kulör',
+  },
+  {
+    id: 'klart',
+    namn: 'Ett tak som ser nytt ut',
+    text: 'Ett nymålat tak syns från gatan.',
+    bild: `${M}/tjanst-klart.webp`,
+    alt: 'Vit svensk villa med nymålat svart tak sedd från gatan',
+    tagg: 'Resultat',
+  },
   // 2026-12-14 (kunden): fasadtvätt erbjuds som tillägg vid en takmålning, inte som egen tjänst.
-  { id: 'fasadtvatt', namn: 'Fasadtvätt', text: 'Som tillägg när vi målar taket.', bild: `${M}/ikon-fasadtvatt.webp`, tagg: 'Tillägg' },
+  {
+    id: 'fasadtvatt',
+    namn: 'Fasadtvätt',
+    text: 'Som tillägg när vi målar taket.',
+    bild: `${M}/tjanst-fasadtvatt.webp`,
+    alt: 'Rentvättad ljusgrå träfasad med vita fönsterfoder på en svensk villa',
+    tagg: 'Tillägg',
+  },
 ];
 
 export default function Tjanster() {
@@ -53,15 +81,20 @@ export default function Tjanster() {
       <div className={styles.nat}>
         {KORT.map((t) => (
           <a key={t.id} href="#kontakt" className={styles.kort}>
-            <span className={styles.marke}>
-              <img src={t.bild} alt="" width="640" height="640" loading="lazy" decoding="async" />
-            </span>
-            <h3>{t.namn}</h3>
-            <p>{t.text}</p>
-            <span className={styles.fot}>
-              <span className={styles.tagg}>{t.tagg || 'Begär offert'}</span>
-              <span className={styles.pil}>{PIL}</span>
-            </span>
+            <div className={styles.bild}>
+              <img src={t.bild} alt={t.alt} width="1200" height="900" loading="lazy" decoding="async" />
+            </div>
+            <div className={styles.meta}>
+              <div className={styles.metaTop}>
+                <h3>{t.namn}</h3>
+                <span className={styles.tagg}>{t.tagg}</span>
+              </div>
+              <p>{t.text}</p>
+              <span className={styles.fot}>
+                <span className={styles.cta}>Begär offert</span>
+                <span className={styles.pil}>{PIL}</span>
+              </span>
+            </div>
           </a>
         ))}
       </div>
