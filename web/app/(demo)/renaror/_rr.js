@@ -208,7 +208,8 @@ export const team = {
 export const omdomen = {
   eyebrow: 'Omdömen',
   rubrik: ['Kunderna', 'om oss'],
-  betyg: { varde: 4.7, antal: 14, href: GOOGLE },
+  // 2026-12-21: 15 recensioner, 4,7 (Google Maps, läst av Grokbot samma dag).
+  betyg: { varde: 4.7, antal: 15, href: GOOGLE },
   lappar: true,
   lista: [
     { namn: 'Lennart Skoglund', kalla: 'Google', google: true, betyg: 5, text: 'Ett fantastiskt bra jobb med mitt avlopp i köket, snabbt och snyggt. Nu fungerar det perfekt, var helt täppt.' },
@@ -217,7 +218,7 @@ export const omdomen = {
     { namn: 'Fredrik Sjölin', kalla: '', stjarnor: false, text: 'Man vet hur man beter sig i privata hem och man sköter arbetsplatsen med omsorg.' },
     { namn: 'David Ljunggren', kalla: '', stjarnor: false, text: 'Snabb service och bra återkoppling. Trevlig och proffsig personal. Rekommenderas!' },
   ],
-  not: 'Betyget 4,7 av 5 bygger på 14 recensioner på Google.',
+  not: 'Betyget 4,7 av 5 bygger på 15 recensioner på Google.',
 };
 
 export const instagram = {

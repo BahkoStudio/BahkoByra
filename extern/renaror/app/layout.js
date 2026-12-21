@@ -1,6 +1,7 @@
 // Rot-layout för renaror.se. Sidorna kommer från web/app/(demo)/renaror/ (kopiera.mjs).
-// RENAROR_GSC_META = innehållet i Search Consoles meta-tagg, om verifieringen via DNS inte räcker. Valfri.
-const GSC_META = process.env.RENAROR_GSC_META || '';
+// Search Consoles meta-tagg för https://www.renaror.se/ (egendomen lades till av Cowork 2026-12-21, webbadressprefix).
+// Värdet är publikt av design: det står i sidans HTML. RENAROR_GSC_META i Vercel går före, om den sätts.
+const GSC_META = process.env.RENAROR_GSC_META || 'Ctm76JTfwoVF4RQpjE7FqgRfPXJNEtQMRJOc0AV32S0';
 
 export const metadata = {
   metadataBase: new URL('https://www.renaror.se'),
