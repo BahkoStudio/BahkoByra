@@ -14,6 +14,8 @@ import { BAS, TEL, TELHREF, kontakt, tema, metadataBas, ikoner } from '../_rr';
    - "Föreslå en tid" öppnar ett mejl till kontakt@renaror.se i besökarens eget mejlprogram.
    - GA4 (G-4HYGB57852) laddas bara på www.renaror.se och bara efter ja i samtyckesrutan
      (extern/renaror/app/Matning.js, 'rr-consent'), sedan 2026-12-21. Demokopian på bahkobyra.se mäter inget.
+     Därför beskriver texten här demon, och extern/renaror/kopiera.mjs byter in stycket om Google Analytics
+     och cookielänken i domänbygget. Ändras texten nedan: ändra BYTEN i kopiera.mjs samtidigt.
      Inga Instagram-inbäddningar på sidorna.
    - Google-profilens karta är inbäddad som iframe från maps.google.com på startsidan (page.js). */
 export const metadata = {
@@ -52,8 +54,8 @@ export default function RenaRorIntegritet() {
         <h1 style={stil.h1}>Så hanterar vi dina uppgifter</h1>
         <p style={stil.lede}>
           Kort version: det du skriver i formuläret använder vi bara för att svara dig, boka en tid
-          och lämna pris. Vi säljer inget vidare och skickar inga nyhetsbrev. Statistik från Google
-          Analytics används bara om du säger ja.
+          och lämna pris. Vi säljer inget vidare och skickar inga nyhetsbrev. Sidan mäter inte dina
+          besök och sätter inga egna cookies.
         </p>
 
         <h2 style={stil.h2}>Vem som ansvarar</h2>
@@ -73,20 +75,14 @@ export default function RenaRorIntegritet() {
           om det blir ett uppdrag.
         </p>
 
-        <h2 style={stil.h2}>Cookies, statistik och kartan</h2>
+           <h2 style={stil.h2}>Cookies och kartan</h2>
         <p style={stil.p}>
-          Sidan använder Google Analytics för att se hur många som besöker den och vilka sidor som
-          leder till förfrågningar. Det sätter cookies och laddas bara om du har tryckt Okej i rutan
-          som visas vid första besöket. Du kan ändra dig när som helst via länken{' '}
-          <a style={stil.a} href="#cookieval">Cookieinställningar</a> i sidfoten. Ditt val sparas i din
-          webbläsare.
-        </p>
-        <p style={stil.p}>
-          Kartan på startsidan hämtas från Google Maps. När den visas får Google din IP-adress och kan
-          sätta egna cookies enligt sin policy.
+          Sidan använder ingen besöksstatistik och sätter inga egna cookies. Kartan på startsidan
+          hämtas från Google Maps. När den visas får Google din IP-adress och kan sätta egna cookies
+          enligt sin policy.
         </p>
 
-        <h2 style={stil.h2}>Dina rättigheter</h2>
+     <h2 style={stil.h2}>Dina rättigheter</h2>
         <p style={stil.p}>
           Du kan be oss visa, rätta eller radera de uppgifter vi har om dig. Skriv till{' '}
           <a style={stil.a} href={`mailto:${kontakt.epost}`}>{kontakt.epost}</a>. Är du missnöjd med hur

@@ -233,7 +233,7 @@ const data = {
   tjanster: {
     eyebrow: 'Tjänster för föreningen',
     rubrik: ['Trapphus, entréer, fasader', 'och lägenheter'],
-    lead: 'Nu tar vi även uppdrag åt bostadsrättsföreningar. Våra privatkunder har gjort oss till Rekommenderat företag på Reco tre år i rad, med 4,9 av 5 i snitt från 45 omdömen.',
+    lead: 'Nu tar vi även uppdrag åt bostadsrättsföreningar. Våra privatkunder har gjort oss till Rekommenderat företag på Reco tre år i rad, med 4,9 av 5 i snitt från 48 omdömen.',
     not: 'Bilderna på entré och fasad är illustrationsbilder. Trapp- och lägenhetsbilden är från egna projekt. Fler egna jobb, med ort och yta, finns på vårt Instagram.',
     kort: [
       { id: 'trapphus', namn: 'Trapphus', bild: `${M}/jobb-trapphus.jpg`, alt: 'Trappa i ett hem med mörkrosa nederdel och ljus vägg ovanför, målad av GD Måleri', text: 'Väggar och tak i trapphuset, med spackling och slipning gjord innan färgen går på.', punkter: ['Spackling och slipning', 'Grundmålning och färdigmålning', 'Hjälp med färgval'], ritning: (<><path d="M30 104h28V82h28V60h28V38h28V16h28" /><path d="M30 104h140" /><path d="M44 78l70-56" /></>) },
