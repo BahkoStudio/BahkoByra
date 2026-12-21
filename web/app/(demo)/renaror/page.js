@@ -99,11 +99,16 @@
 
 
 import DemoSida from '../_mall/DemoSida';
-import { sida, ORTNAMN, TEL, href, metadataBas } from './_rr';
+import { sida, ORTNAMN, TEL, href, metadataBas, ikoner, delning, kontakt, M } from './_rr';
+import BildUpload from './BildUpload';
 
+const TITEL = 'Avloppsspolning och avloppsjour i Göteborg · Rena Rör i Väst';
+const BESK = 'Stopp i avloppet? Rena Rör spolar, filmar och byter avlopp i Göteborg med omnejd. Fast pris: spolning 2 250 kr efter ROT. Jour dygnet runt på 070-413 97 00.';
 export const metadata = {
-  title: 'Avloppsspolning och avloppsjour i Göteborg · Rena Rör i Väst',
-  description: 'Stopp i avloppet? Rena Rör spolar, filmar och byter avlopp i Göteborg med omnejd. Fast pris: spolning 2 250 kr efter ROT. Jour dygnet runt på 070-413 97 00.',
+  title: TITEL,
+  description: BESK,
+  icons: ikoner,
+  openGraph: { ...delning, title: TITEL, description: BESK },
   ...metadataBas,
 };
 
@@ -113,6 +118,11 @@ const schema = {
   name: 'Rena Rör i Väst',
   legalName: 'Rena Rör i Väst AB',
   url: 'https://www.renaror.se/',
+  image: `https://www.renaror.se${M}/poster-hero.jpg`,
+  logo: `https://www.renaror.se${M}/logo-renaror.png`,
+  // Jour dygnet runt, året runt (renaror.se: "jourtjänst dygnet runt och året runt").
+  openingHoursSpecification: { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '00:00', closes: '23:59' },
+  hasMap: 'https://maps.google.com/?cid=11694852875622201275',
   telephone: '+46704139700',
   email: 'kontakt@renaror.se',
   taxID: '556921-8927',
@@ -145,6 +155,7 @@ export default function RenaRor() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <DemoSida data={data} />
+      <BildUpload epost={kontakt.epost} />
     </>
   );
 }

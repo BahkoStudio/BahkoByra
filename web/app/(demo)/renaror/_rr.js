@@ -237,7 +237,7 @@ export const kontaktSektion = (ort, forst) => ({
   video: `${M}/video-kontakt.mp4`,
   poster: `${M}/poster-kontakt.jpg`,
   formRubrik: 'Boka tid',
-  placeholder: 'Var är stoppet? Kök, toalett, golvbrunn eller brunn ute. Adress och gärna fastighetsbeteckning för ROT.',
+  placeholder: 'Var är stoppet? Kök, toalett, golvbrunn eller brunn ute. Adress och gärna fastighetsbeteckning för ROT. Lägg gärna med en bild.',
   formNot: 'Vi bekräftar tiden och lämnar pris innan vi kommer.',
   kundtyp: ['Privatperson', 'BRF', 'Företag'],
 });
@@ -245,10 +245,10 @@ export const kontaktSektion = (ort, forst) => ({
 // Popupen är avstängd (runda 1: den täckte prislistan och formuläret på mobil). Mallen: popup: false.
 export const popup = false;
 
-// Bokning (Mathias 2026-11-11: "lägg som ett förslag men länka nu till vår mejl bahkostudio@gmail.com").
-// Ingen Cal.com-kalender hos Rena Rör än; knappen går till Bahkos mejl tills de har en egen.
+// Bokning: ingen egen kalender hos Rena Rör än, så knappen öppnar ett mejl till deras egen adress.
+// (2026-11-11 gick den till bahkostudio@gmail.com medan sidan var ett förslag; ändrat inför lanseringen 2026-12-21.)
 export const bokning = {
-  url: 'mailto:bahkostudio@gmail.com?subject=Boka%20tid%20hos%20Rena%20R%C3%B6r',
+  url: 'mailto:kontakt@renaror.se?subject=Boka%20tid%20hos%20Rena%20R%C3%B6r',
   txt: 'Föreslå en tid',
   kortTxt: 'Föreslå en tid',
 };
@@ -308,5 +308,9 @@ export const sida = (over = {}) => ({
   footer,
   ...over,
 });
+
+// Ikonen är den gamla sajtens egen (renaror.se/wp-content/uploads/2024/06/rr_ico.png, hämtad 2026-12-21).
+export const ikoner = { icon: `${M}/ikon.png`, apple: `${M}/apple-ikon.png` };
+export const delning = { type: 'website', locale: 'sv_SE', siteName: 'Rena Rör i Väst', images: [{ url: `${M}/poster-hero.jpg`, width: 1920, height: 1086 }] };
 
 export const metadataBas = { robots: { index: false, follow: false } };
