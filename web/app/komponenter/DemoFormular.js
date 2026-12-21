@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { DEMO_NYCKEL, TACK } from '../formular';
+import { DEMO_NYCKEL } from '../formular';
 
 /* Formuläret i ett hemsideförslag.
 
@@ -89,20 +89,20 @@ export default function DemoFormular({ className, amne, children, nyckel = DEMO_
       className={className}
       onSubmit={skicka}
       aria-describedby="form-not"
-      {...(nyckel
-        ? tack
-          ? { action: 'https://api.web3forms.com/submit', method: 'POST' }
-          : {}
-        : { action: reserv, method: 'post', encType: 'text/plain' })}
+      {...(nyckel ? {} : { action: reserv, method: 'post', encType: 'text/plain' })}
     >
+      {/* Skräppost 2026-12-21: 48 robotinskick på ett dygn via /kontakt, alla med reservämnet
+          "Nytt demoformulär via ..." och tom sortering. Robotarna postade alltså HTML-formuläret
+          rakt av, utan JavaScript. Därför står varken nyckeln eller adressen till Web3Forms i HTML:en
+          längre: nyckeln läggs bara till i skicka() ovan. Utan JavaScript visas raden nedan i stället. */}
+      {/* Bara på Bahkos egna formulär (tack): på kundernas sidor är reserv Bahkos mejl och ska inte synas. */}
       {tack && nyckel ? (
-        <>
-          <input type="hidden" name="access_key" value={nyckel} />
-          {/* Med sortering och utan JavaScript går mallen inte att fylla i: skicka ett fast ämne i stället. */}
-          <input type="hidden" name="subject" value={sortera ? `Nytt demoformulär via ${fran}` : amne} />
-          <input type="hidden" name="from_name" value={fran} />
-          <input type="hidden" name="redirect" value={tack === true ? TACK : tack} />
-        </>
+        <noscript>
+          <p style={{ fontWeight: 600 }}>
+            Formuläret behöver JavaScript. Mejla <a href={reserv}>{reserv.replace(/^mailto:/, '')}</a>
+            {tel ? <> eller ring <a href={`tel:${tel.replace(/[^+\d]/g, '')}`}>{tel}</a></> : null} i stället.
+          </p>
+        </noscript>
       ) : null}
       {/* Honungsfälla mot skräppost. Robotar fyller i den, människor ser den inte. */}
       <input type="checkbox" name="botcheck" tabIndex={-1} aria-hidden="true" style={{ display: 'none' }} />
