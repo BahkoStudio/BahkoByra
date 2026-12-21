@@ -99,7 +99,7 @@
 
 
 import DemoSida from '../_mall/DemoSida';
-import { sida, ORTNAMN, TEL, href, metadataBas, ikoner, delning, kontakt, M } from './_rr';
+import { sida, ORTNAMN, TEL, href, metadataBas, ikoner, delning, kontakt, kontaktSektion, M } from './_rr';
 import BildUpload from './BildUpload';
 
 const TITEL = 'Avloppsspolning och avloppsjour i Göteborg · Rena Rör i Väst';
@@ -134,6 +134,9 @@ const schema = {
 const SKV = 'https://www.skatteverket.se/privat/fastigheterochbostad/rotarbeteochrutarbete.4.2e56d4ba1202f95012080002966.html';
 
 const data = sida({
+  // Google-profilens karta under formuläret, bara på startsidan (lokal SEO-SOP steg 4.6). Samma cid som GOOGLE i _rr.js:
+  // den verifierade profilen med omdömena, inte dubbletten.
+  kontaktSektion: { ...kontaktSektion(), karta: { cid: '11694852875622201275', titel: 'Rena Rör i Väst AB på Google Maps, Bååthsgatan 5 i Göteborg' } },
   fragor: {
     eyebrow: 'Vanliga frågor',
     rubrik: ['Det du undrar', 'innan du ringer'],

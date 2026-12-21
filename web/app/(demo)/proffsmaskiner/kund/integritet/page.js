@@ -69,7 +69,7 @@ export default function ProffsmaskinerIntegritet() {
 
         <h2 style={stil.h2}>Formuläret</h2>
         <p style={stil.p}>
-          Företagsnamn, telefon, e-post om du anger den, vad ni behöver och det du skriver om jobbet skickas via tjänsten Web3Forms till vår e-post. Vi använder uppgifterna för att
+          Företagsnamn, telefon, e-post om du anger den, vad ni behöver och det du skriver om jobbet skickas via tjänsten Web3Forms till vår e-post. Svarar du på frågan om hur du hittade oss följer svaret med. Vi använder uppgifterna för att
           återkomma till dig och för att lämna offert. De sparas i vår e-post så länge ärendet pågår
           och enligt bokföringslagen om det blir ett uppdrag.
         </p>
@@ -93,7 +93,7 @@ export default function ProffsmaskinerIntegritet() {
           dina uppgifter kan du vända dig till Integritetsskyddsmyndigheten (IMY).
         </p>
 
-        <p style={stil.fot}>Uppdaterad 14 december 2026.</p>
+        <p style={stil.fot}>Uppdaterad 21 december 2026.</p>
       </main>
       <Matning />
     </div>

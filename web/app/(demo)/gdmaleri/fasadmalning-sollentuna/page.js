@@ -92,7 +92,7 @@ const data = {
     rubrik: ['Kunderna om', 'hur det gick'],
     betyg: GOOGLE_BETYG,
     lista: [recoKort('Bo M'), recoKort('Inga-Lill M'), recoKort('Lovisa B'), GOOGLE_OMDOMEN.jenny, GOOGLE_OMDOMEN.therese, GOOGLE_OMDOMEN.oliwer],
-    not: 'Från Google (4,8 av 5, 19 recensioner) och Reco.se, där kundrelationen kontrolleras. Ordagrant, hämtade 2026-10-09. Inget av omdömena säger var i Stockholm jobbet gjordes.',
+    not: 'Från Google (4,8 av 5, 20 recensioner) och Reco.se, där kundrelationen kontrolleras. Ordagrant, hämtade 2026-10-09. Inget av omdömena säger var i Stockholm jobbet gjordes.',
     lank: RECO,
   },
 

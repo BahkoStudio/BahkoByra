@@ -201,6 +201,8 @@ const data = {
   },
 
   kontaktSektion: {
+    // Frågan "Hur hittade du oss?" är inte påslagen här: Färga Tak ingår inte i SEO-arbetet (2026-12-21).
+    hittadeOss: false,
     eyebrow: 'Kontakt',
     rubrik: ['Hör av dig', 'om ditt tak'],
     lead: 'Skriv några rader här, eller ring om du hellre pratar.',

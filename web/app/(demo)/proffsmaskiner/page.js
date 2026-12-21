@@ -454,6 +454,7 @@ export function ProffsmaskinerSida({ kund = false }) {
               <label>Telefon<input type="tel" name="telefon" autoComplete="tel" required /></label>
               <label>E-post (valfritt)<input type="email" name="epost" autoComplete="email" /></label>
               <label>Vad behöver ni?<select name="typ" defaultValue="Bygg"><option>Bygg</option><option>Rivning</option><option>Sanering</option><option>Håltagning</option><option>Köpa maskin eller verktyg</option><option>Något annat</option></select></label>
+              <label>Hur hittade du oss? (valfritt)<select name="hittade_oss" defaultValue=""><option value="">Välj</option><option>Google</option><option>Google Maps</option><option>ChatGPT eller annan AI</option><option>Rekommendation</option><option>Instagram eller Facebook</option><option>Såg er bil eller skylt</option><option>Annat</option></select></label>
               <label>Kort om jobbet<textarea name="meddelande" rows={4} placeholder="Vad som ska göras, var, hur länge, och om ni vill ha maskinen levererad" /></label>
               <button className={styles.btn} type="submit">Få offert på maskin</button>
               <a className={`${styles.btn} ${styles.btnGhost}`} href={TEL_HREF}>Eller ring {TEL}</a>

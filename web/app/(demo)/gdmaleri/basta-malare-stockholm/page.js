@@ -14,7 +14,7 @@ import { M, DOMAN, tema, logo, kontakt, cta, formular, bokning, kundtyp, formNot
 
    VERIFIERAT, utöver huvudsidans VERIFIERAT-block och _gd.js:
    Reco 4,9 av 5, 46 omdömen (RECO_IFRAME, kontrollerat 2026-10-14), Rekommenderat företag
-   2024, 2025 och 2026 (Recos märken på profilen). Google 4,8 av 5, 19 recensioner (GOOGLE_BETYG).
+   2024, 2025 och 2026 (Recos märken på profilen). Google 4,8 av 5, 20 recensioner (GOOGLE_BETYG).
    Recos egen sida reco.se/foretag/rekommenderat-foretag (hämtad 2026-10-14): "minst 10 omdömen
    från dina kunder, från det aktuella kalenderåret", "snittbetyg på minst 4,0 av 5,0", "Ett
    Rekommenderat företag har uppnått volym- och betygskraven på Reco"; "Verifierat företag" =
@@ -97,7 +97,7 @@ const data = {
         bild: `${M}/jobb-taby-43.webp`,
         alt: 'Nymålad grå träfasad på ett modernt tvåvåningshus i Täby kyrkby, sedd från tomten',
         text: 'Läs omdömen där kundrelationen kontrolleras, inte bara citat på firmans egen sajt. Titta på hur många de är och hur nya, inte bara på snittbetyget.',
-        punkter: ['4,9 av 5 på Reco, 46 omdömen', 'Rekommenderat företag 2024, 2025 och 2026', '4,8 av 5 på Google, 19 recensioner'],
+        punkter: ['4,9 av 5 på Reco, 46 omdömen', 'Rekommenderat företag 2024, 2025 och 2026', '4,8 av 5 på Google, 20 recensioner'],
         lank: { href: '#omdomen', txt: 'Läs omdömena' },
         ritning: (<path d="M100 12L112 45L148 47L120 68L129 102L100 83L71 102L80 68L52 47L88 45z" />),
       },
@@ -194,7 +194,7 @@ const data = {
     googleLista: [GOOGLE_OMDOMEN.therese, GOOGLE_OMDOMEN.jenny, GOOGLE_OMDOMEN.viktor],
     recoIframe: RECO_IFRAME,
     lista: RECO_LISTA,
-    not: 'Omdömena är hämtade från Google (4,8 av 5, 19 recensioner) och Reco.se, där kundrelationen kontrolleras. Google-citaten ordagrant, hämtade 2026-10-09; Reco-rutan visar Recos egna, senaste omdömen.',
+    not: 'Omdömena är hämtade från Google (4,8 av 5, 20 recensioner) och Reco.se, där kundrelationen kontrolleras. Google-citaten ordagrant, hämtade 2026-10-09; Reco-rutan visar Recos egna, senaste omdömen.',
     lank: RECO,
   },
 

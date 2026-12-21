@@ -88,7 +88,7 @@ const data = {
     rubrik: ['Vad kunderna', 'skriver efteråt'],
     betyg: GOOGLE_BETYG,
     lista: [recoKort('Stefan G'), recoKort('Ola A'), GOOGLE_OMDOMEN.per, GOOGLE_OMDOMEN.patrik, recoKort('Bo M'), GOOGLE_OMDOMEN.marianne],
-    not: 'Från Google (4,8 av 5, 19 recensioner) och Reco.se, där kundrelationen kontrolleras. Ordagrant, hämtade 2026-10-09. Omdömena gäller jobb i hela Stockholm, inte bara Täby.',
+    not: 'Från Google (4,8 av 5, 20 recensioner) och Reco.se, där kundrelationen kontrolleras. Ordagrant, hämtade 2026-10-09. Omdömena gäller jobb i hela Stockholm, inte bara Täby.',
     lank: RECO,
   },
 

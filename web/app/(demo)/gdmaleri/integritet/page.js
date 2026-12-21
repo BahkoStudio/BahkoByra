@@ -70,7 +70,7 @@ export default function GdMaleriIntegritet() {
         <h2 style={stil.h2}>Formuläret</h2>
         <p style={stil.p}>
           Namn, telefon, e-post, vilken typ av kund du är och ditt meddelande skickas via tjänsten
-          Web3Forms till vår e-post. Vi använder uppgifterna för att återkomma till dig, oftast
+          Web3Forms till vår e-post. Svarar du på frågan om hur du hittade oss följer svaret med. Vi använder uppgifterna för att återkomma till dig, oftast
           inom 24 timmar, och för att lämna offert. De sparas i vår e-post så länge ärendet pågår
           och enligt bokföringslagen om det blir ett uppdrag.
         </p>
@@ -95,6 +95,8 @@ export default function GdMaleriIntegritet() {
           Går flödet inte att hämta bäddas inläggen in direkt från instagram.com, och då kan
           Instagram (Meta) sätta egna cookies enligt sin policy. Omdömesrutan från Reco laddas från
           widget.reco.se och sätter inga cookies. Omdömena från Google är vanlig text på sidan.
+          Kartan på startsidan hämtas från Google Maps. När den visas får Google din IP-adress och
+          kan sätta egna cookies enligt sin policy.
         </p>
 
         <h2 style={stil.h2}>Dina rättigheter</h2>
@@ -104,7 +106,7 @@ export default function GdMaleriIntegritet() {
           hanterar dina uppgifter kan du vända dig till Integritetsskyddsmyndigheten (IMY).
         </p>
 
-        <p style={stil.fot}>Uppdaterad 14 oktober 2026.</p>
+        <p style={stil.fot}>Uppdaterad 21 december 2026.</p>
       </main>
     </div>
   );

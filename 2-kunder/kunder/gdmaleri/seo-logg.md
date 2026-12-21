@@ -14,3 +14,6 @@ En rad per ändring. Läs igen efter tre månader.
 | 2026-11-23 | Fönster och snickerier | Länk: fasadmålning i Sollentuna | 105 visningar, plats 7,5 | rättningar 2 |
 | 2026-11-23 | Taktvätt | Länk: fasadmålning i Bromma | 117 visningar, plats 7,9 | rättningar 2 |
 | 2026-11-27 | 17 sidor | Meningen under rubriken börjar med "GD Måleri" i stället för "Vi" | Lokal SOP 2026-11-27 Steg 4.4: en mening en AI kan lyfta ut | rättningar 2 |
+| 2026-12-21 | Alla sidor med formulär | Valfri fråga "Hur hittade du oss?" i formuläret (fältet hittade_oss), och en mening om den på integritetssidan | AI SEO-SOP Steg 1.6: enda sättet att se om en kund kom via ChatGPT eller Google | optimering 2026-12-21 |
+| 2026-12-21 | 18 sidor | Google-betyget säger 20 recensioner i stället för 19 | Profilen hade 20 den 2026-12-14 (Grokbot och Cowork). Samma uppgifter överallt | optimering 2026-12-21 |
+| 2026-12-21 | Integritetssidan | En mening om kartan från Google Maps på startsidan | Sidan ska säga vad sajten faktiskt gör | optimering 2026-12-21 |

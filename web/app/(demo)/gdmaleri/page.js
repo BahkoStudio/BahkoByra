@@ -396,7 +396,7 @@ const data = {
     // Recos egen, levande widget (2026-10-14) i stället för de statiska Reco-korten.
     recoIframe: RECO_IFRAME,
     lista: RECO_LISTA,
-    not: 'Omdömena är hämtade från Google (4,8 av 5, 19 recensioner) och Reco.se, där kundrelationen kontrolleras. Google-citaten ordagrant, hämtade 2026-10-09; Reco-rutan visar Recos egna, senaste omdömen.',
+    not: 'Omdömena är hämtade från Google (4,8 av 5, 20 recensioner) och Reco.se, där kundrelationen kontrolleras. Google-citaten ordagrant, hämtade 2026-10-09; Reco-rutan visar Recos egna, senaste omdömen.',
     lank: { href: 'https://www.reco.se/gd-maleri-sthlm', txt: 'Läs alla på Reco' },
     // Levande omdömen (mallens levande.js). Utan nycklar i miljön visas listan ovan oförändrad.
     // Google: GOOGLE_PLACES_KEY i Vercel. placeId saknas än: Text Search på namnet, och cid
