@@ -52,6 +52,11 @@ import { M, tema, logo, kontakt, cta, formular, bokning, kundtyp, formNot, epost
    platstagg Stockholm), ordagrant: "Hotell projekt alla rum Kompletterade och fogade..Nästa
    steg slipning sen ifyllning av kompletteringar". Samma hotelljobb, 15 bilder.
    invandig-hotell-6/-7/-8.webp = bild 3, 8 och 9 ur inlägget, beskurna 4:3, först i övre bandet.
+   NYA BILDER (2026-12-21, Instagram DhKYTB_kZkb, ca 2026-12-20, platstagg Bromma): ordagrant
+   "Nya projekt klara denna gång fick denna lägenhet en riktig uppfräschning i Bromma.
+   Golvslipning/Golvläggning Väggar Tak Dörrkarmar Golvlister Garderob Fönster foder", 7 bilder
+   (barn DhKX...), bara efterbilder. invandig-bromma-1/-2/-3.webp = bild 1, 2 och 7, beskurna 4:3,
+   först i övre bandet.
    NYA BILDER (2026-12-10, Ghandi via WhatsApp 2026-12-08, 15 foton + 10 filmer): samma
    hotelljobb, nu färdigmålat (panelväggar, dörrar, stuckatur; bågfönster mot vattnet).
    invandig-hotell-9..16.webp = foto 1, 3, 4, 7, 8, 9, 14, 15 (filordning), beskurna 4:3,
@@ -126,6 +131,9 @@ const data = {
       { src: `${M}/invandig-tak-efter.webp`, w: 900, h: 1200, etikett: 'Efter', txt: 'Slätt och nymålat tak, klart i oktober 2026.', alt: 'Ljust rum med slätt, nymålat vitt innertak, taklampa, bokhylla och trägolv efter jobbet', lank: { href: 'https://www.instagram.com/p/DeoISssEUS9/', txt: 'Se jobbet på Instagram' } },
     ],
     rad1: [
+      { src: `${M}/invandig-bromma-1.webp`, alt: 'Nyrenoverat rum i Bromma med ljust fiskbensgolv, målade grå väggar och vitt tak', txt: 'Bromma: lägenhet uppfräschad' },
+      { src: `${M}/invandig-bromma-2.webp`, alt: 'Rum med slipat fiskbensgolv, nymålade väggar och vita golvlister fram mot fönstret', txt: 'Bromma: golvslipning och väggar' },
+      { src: `${M}/invandig-bromma-3.webp`, alt: 'Sovrum med nytt ljust trägolv, målade väggar och tak och en garderob med spegeldörr', txt: 'Bromma: garderob, karmar och lister' },
       { src: `${M}/invandig-hotell-12.webp`, alt: 'Färdigmålat hotellrum med ljusgrå panelväggar, ett bågfönster och en glasad balkongdörr mot vattnet', txt: 'Hotellprojekt: klart' },
       { src: `${M}/invandig-hotell-13.webp`, alt: 'Lång panelvägg med fyllningsfält i två gråtoner, målad, med bågfönster i rummets bortre ände', txt: 'Hotellprojekt: panelväggar färdigmålade' },
       { src: `${M}/invandig-hotell-16.webp`, alt: 'Hotellrum med målade paneler, svart glasdörr och bågfönster med radiatorgaller under', txt: 'Hotellprojekt: klart' },
