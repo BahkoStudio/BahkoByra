@@ -13,7 +13,10 @@
 /* Våra egna formulär på bahkobyra.se. Ett formulär per sida i Web3Forms dashboard,
    alla till mathias@bahkobyra.se, alla med autosvar påslaget i Mathias röst.
    Tomma tills nycklarna är inklistrade: då faller formuläret tillbaka på mailto. */
-export const NYCKEL_KONTAKT = '23a421cc-59d7-45b7-988a-0fd294715ed3';
+// Bytt 2026-12-21: robotar hade sparat den gamla nyckeln (23a421cc…) och postade skräp direkt till
+// Web3Forms. Nya formuläret heter "Bahko Byrå: Kontakt 2" i dashboarden, med Restrict to Domains satt
+// till bahkobyra.se. Det gamla formuläret tas bort när den här nyckeln är live och provskickad.
+export const NYCKEL_KONTAKT = '3e5cf502-72bd-4144-bdf1-b9616ff31891';
 export const NYCKEL_GRANSKNING = 'e298adde-586d-4396-bd9a-354eb29be0f6';
 export const NYCKEL_GUIDE = '46c81217-6498-4880-a329-602e6884c017';
 
