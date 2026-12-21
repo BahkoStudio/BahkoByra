@@ -40,6 +40,7 @@ const T = {
     exempel: 'Exempel', femStjarnor: 'Fem stjärnor', exempelStjarnor: 'Exempelomdöme, inget betyg',
     folj: 'Följ på Instagram', foljFb: 'Följ på Facebook', inlagg: 'Instagram-inlägg från',
     namn: 'Namn', telefon: 'Telefon', epost: 'E-post (valfritt)', typ: 'Vad gäller det?', annat: 'Något annat',
+    hittade: 'Hur hittade du oss? (valfritt)', hittadeValj: 'Välj', hittadeVal: ['Google', 'Google Maps', 'ChatGPT eller annan AI', 'Rekommendation', 'Instagram eller Facebook', 'Såg er bil eller skylt', 'Annat'],
     meddelande: 'Kort om jobbet', ellerRing: 'Eller ring', kundtyp: 'Förfrågan från',
     telRad: 'Telefon', epostRad: 'E-post', oppetRad: 'Öppettider', igRad: 'Instagram', adressRad: 'Adress',
     sidan: 'Sidan', tjanster: 'Tjänster', kontaktuppg: 'Kontaktuppgifter',
@@ -56,6 +57,7 @@ const T = {
     exempel: 'Eksempel', femStjarnor: 'Fem stjerner', exempelStjarnor: 'Eksempelomtale, ingen vurdering',
     folj: 'Følg på Instagram', foljFb: 'Følg på Facebook', inlagg: 'Instagram-innlegg fra',
     namn: 'Navn', telefon: 'Telefon', epost: 'E-post (valgfritt)', typ: 'Hva gjelder det?', annat: 'Noe annet',
+    hittade: 'Hvordan fant du oss? (valgfritt)', hittadeValj: 'Velg', hittadeVal: ['Google', 'Google Maps', 'ChatGPT eller annen AI', 'Anbefaling', 'Instagram eller Facebook', 'Så bilen eller skiltet', 'Annet'],
     meddelande: 'Kort om jobben', ellerRing: 'Eller ring', kundtyp: 'Forespørsel fra',
     telRad: 'Telefon', epostRad: 'E-post', oppetRad: 'Åpningstider', igRad: 'Instagram', adressRad: 'Adresse',
     sidan: 'Siden', tjanster: 'Tjenester', kontaktuppg: 'Kontaktinformasjon',
@@ -500,6 +502,11 @@ function Kontakt({ d, t, k, harTel }) {
               <label>{t.typ}<select name="typ" defaultValue={d.kontaktSektion.typer?.[0] || d.tjanster.kort[0].namn}>{d.kontaktSektion.typer
                 ? d.kontaktSektion.typer.map((v) => <option key={v}>{v}</option>)
                 : d.tjanster.kort.map((tj) => <option key={tj.id}>{tj.namn}</option>)}<option>{t.annat}</option></select></label>
+              {/* "Hur hittade du oss?" (AI SEO-SOP steg 1.6, 2026-12-21): valfritt val, följer med som fältet hittade_oss.
+                  Visas bara på kundsajter (kund: true). Stängs av med kontaktSektion.hittadeOss: false. */}
+              {d.kund && d.kontaktSektion.hittadeOss !== false ? (
+                <label>{t.hittade}<select name="hittade_oss" defaultValue=""><option value="">{t.hittadeValj}</option>{t.hittadeVal.map((v) => <option key={v}>{v}</option>)}</select></label>
+              ) : null}
               {/* Valfritt kontaktSektion.meddelandeEtikett: egen etikett på fritextfältet när "Kort om jobbet" inte passar nischen (Vantooro 2026-10-09: "Kort om bolaget"). */}
               <label>{d.kontaktSektion.meddelandeEtikett || t.meddelande}<textarea name="meddelande" rows={4} placeholder={d.kontaktSektion.placeholder} /></label>
               <button className={s.btn} type="submit">{d.cta.txt}</button>

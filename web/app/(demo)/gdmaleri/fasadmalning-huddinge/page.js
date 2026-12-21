@@ -93,7 +93,7 @@ const data = {
     googleLista: [GOOGLE_OMDOMEN.jenny, GOOGLE_OMDOMEN.maja, GOOGLE_OMDOMEN.daniel],
     recoIframe: RECO_IFRAME,
     lista: RECO_LISTA,
-    not: 'Google-citaten ordagrant, hämtade 2026-10-09 (4,8 av 5, 19 recensioner). Reco-rutan visar Recos egna, senaste omdömen. Inget av omdömena säger var i Stockholm jobbet gjordes.',
+    not: 'Google-citaten ordagrant, hämtade 2026-10-09 (4,8 av 5, 20 recensioner per 2026-12-14). Reco-rutan visar Recos egna, senaste omdömen. Inget av omdömena säger var i Stockholm jobbet gjordes.',
     lank: RECO,
   },
 

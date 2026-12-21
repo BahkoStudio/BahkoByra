@@ -125,7 +125,7 @@ const data = {
       { namn: 'Bo M', kalla: 'Verifierad kund · Reco', text: 'GD Måleri målade om två fritidshus och en sjöstuga. Allt gick jätte snabbt från offert till igångsättning (< 1vecka). Arbetet utfördes snabbt och resultatet var det jag förväntade mej. (bra jobbat).' },
       GOOGLE_OMDOMEN.jenny,
     ],
-    not: 'Från Google (4,8 av 5, 19 recensioner) och Reco.se, där kundrelationen kontrolleras. Ordagrant, hämtade 2026-10-09, antalet 2026-10-13.',
+    not: 'Från Google (4,8 av 5, 20 recensioner) och Reco.se, där kundrelationen kontrolleras. Ordagrant, hämtade 2026-10-09, antalet 2026-12-14.',
     lank: RECO,
   },
 

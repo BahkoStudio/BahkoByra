@@ -33,6 +33,7 @@ const BYTEN = {
     ['export const metadataBas = { robots: { index: false, follow: false } };', 'export const metadataBas = {};'],
   ],
   'page.js': [['...metadataBas,', `alternates: { canonical: '${DOMAN}/' },`]],
+  'integritet/page.js': [['...metadataBas,', `alternates: { canonical: '${DOMAN}/integritet/' },`]],
   '[sida]/page.js': [['...metadataBas };', `alternates: { canonical: \`${DOMAN}/\${slug}/\` } };`]],
 };
 const kopiera = (rel) => {

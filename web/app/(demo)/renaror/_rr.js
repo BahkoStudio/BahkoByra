@@ -257,6 +257,8 @@ export const footer = {
   text: 'Avlopp i Göteborg med omnejd. Jour dygnet runt, året runt.',
   tjanster: [...TJANSTER.map((t) => ({ href: href(t.slug), txt: t.kort })), { href: `${BAS}/#priser`, txt: 'Prislista' }],
   orter: { rubrik: 'Här jobbar vi', lankar: ORTER.map((o) => ({ href: href(o.slug), txt: o.ort })) },
+  // Integritetssidan (lokal SEO-SOP steg 4.9, 2026-12-21). Ingen cookielänk: sajten har ingen mätning och sätter inga egna cookies.
+  lankar: [{ href: href('integritet'), txt: 'Integritet' }],
   bild: {
     src: `${M}/ftr-goteborg.jpg`,
     srcMobil: `${M}/ftr-goteborg-mobil.jpg`,

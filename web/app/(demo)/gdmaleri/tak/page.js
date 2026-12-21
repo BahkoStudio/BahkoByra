@@ -121,7 +121,7 @@ const data = {
       GOOGLE_OMDOMEN.per,
       GOOGLE_OMDOMEN.oliwer,
     ],
-    not: 'Från Google (4,8 av 5, 19 recensioner) och Reco.se, där kundrelationen kontrolleras. Ordagrant, hämtade 2026-10-09, antalet 2026-10-13.',
+    not: 'Från Google (4,8 av 5, 20 recensioner) och Reco.se, där kundrelationen kontrolleras. Ordagrant, hämtade 2026-10-09, antalet 2026-12-14.',
     lank: RECO,
   },
 

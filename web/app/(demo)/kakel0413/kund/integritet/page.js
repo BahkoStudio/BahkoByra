@@ -68,7 +68,7 @@ export default function Kakel0413Integritet() {
 
         <h2 style={stil.h2}>Formuläret</h2>
         <p style={stil.p}>
-          Namn, telefon, e-post, om du kontaktar oss som privatperson eller företag, din kommun, ditt meddelande och de bilder du bifogar skickas via tjänsten Web3Forms till vår e-post. Vi använder uppgifterna för att
+          Namn, telefon, e-post, om du kontaktar oss som privatperson eller företag, din kommun, ditt meddelande och de bilder du bifogar skickas via tjänsten Web3Forms till vår e-post. Svarar du på frågan om hur du hittade oss följer svaret med. Vi använder uppgifterna för att
           återkomma till dig och för att lämna offert. De sparas i vår e-post så länge ärendet pågår
           och enligt bokföringslagen om det blir ett uppdrag.
         </p>
@@ -88,7 +88,7 @@ export default function Kakel0413Integritet() {
           dina uppgifter kan du vända dig till Integritetsskyddsmyndigheten (IMY).
         </p>
 
-        <p style={stil.fot}>Uppdaterad 14 december 2026.</p>
+        <p style={stil.fot}>Uppdaterad 21 december 2026.</p>
       </main>
       <Matning />
     </div>

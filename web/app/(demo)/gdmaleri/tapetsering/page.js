@@ -133,7 +133,7 @@ const data = {
       GOOGLE_OMDOMEN.viktor,
       GOOGLE_OMDOMEN.matteus,
     ],
-    not: 'Från Google (4,8 av 5, 19 recensioner) och Reco.se, där kundrelationen kontrolleras. Ordagrant, hämtade 2026-10-09, antalet 2026-10-13; två av dem kortade där det står …',
+    not: 'Från Google (4,8 av 5, 20 recensioner) och Reco.se, där kundrelationen kontrolleras. Ordagrant, hämtade 2026-10-09, antalet 2026-12-14; två av dem kortade där det står …',
     lank: RECO,
   },
 

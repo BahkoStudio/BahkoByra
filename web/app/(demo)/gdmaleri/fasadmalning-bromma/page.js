@@ -97,7 +97,7 @@ const data = {
     rubrik: ['Kunder om', 'sina fasader'],
     betyg: GOOGLE_BETYG,
     lista: [recoKort('Lovisa B'), recoKort('Susanne J'), GOOGLE_OMDOMEN.marianne, GOOGLE_OMDOMEN.per, GOOGLE_OMDOMEN.thorellski, recoKort('Ola A')],
-    not: 'Från Google (4,8 av 5, 19 recensioner) och Reco.se, där kundrelationen kontrolleras. Ordagrant, hämtade 2026-10-09. Omdömena gäller jobb i Stockholm; de säger inte i vilken stadsdel.',
+    not: 'Från Google (4,8 av 5, 20 recensioner) och Reco.se, där kundrelationen kontrolleras. Ordagrant, hämtade 2026-10-09. Omdömena gäller jobb i Stockholm; de säger inte i vilken stadsdel.',
     lank: RECO,
   },
 
