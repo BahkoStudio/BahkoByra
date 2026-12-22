@@ -138,16 +138,19 @@ const data = sida({
   // den verifierade profilen med omdömena, inte dubbletten.
   kontaktSektion: { ...kontaktSektion(), karta: { cid: '11694852875622201275', titel: 'Rena Rör i Väst AB på Google Maps, Bååthsgatan 5 i Göteborg' } },
   fragor: {
+    // Svaren synliga från start, som på de andra kundsajterna (General SEO-SOP steg 3.6, 2026-12-21).
+    oppna: true,
     eyebrow: 'Vanliga frågor',
     rubrik: ['Det du undrar', 'innan du ringer'],
     kort: { rubrik: 'Akut stopp?', text: `Ring ${TEL}. Vi svarar dygnet runt, året runt.` },
     lista: [
-      { q: 'Vad kostar en spolning?', a: '2 250 kr efter ROT-avdrag, inklusive moms. Framkörning, en timmes arbete och hetvatten ingår.' },
+      { q: 'Vad kostar en spolning?', a: (<>2 250 kr efter ROT-avdrag, inklusive moms. Framkörning, en timmes arbete och hetvatten ingår. <a href={href('prislista')}>Hela prislistan</a>.</>) },
       { q: 'Får jag veta priset innan ni kommer?', a: 'Ja. Du får priset när vi bekräftar tiden.' },
       { q: 'Måste ni filma?', a: (<>Nej. Kameran rekommenderar vi bara när den behövs, till exempel när stoppet kommer tillbaka. <a href={href('rorinspektion')}>Mer om rörinspektion</a>.</>) },
       { q: 'Hur funkar ROT-avdraget?', a: (<>Priserna är redan efter ROT. Ha fastighetsbeteckningen till hands när du bokar, så sköter vi resten. Regler hos <a href={SKV} target="_blank" rel="noopener">Skatteverket</a>.</>) },
       { q: 'Jobbar ni med föreningar?', a: (<>Ja. Stamspolning kostar 995 kr per lägenhet exklusive moms. <a href={href('brf')}>För BRF</a>.</>) },
-      { q: 'Kan jag lösa stoppet själv?', a: 'Ibland. Vaskrensare eller bakpulver och ättika kan räcka i köket. Häll aldrig kokande vatten i toaletten: porslinet kan spricka.' },
+      { q: 'Kan jag lösa stoppet själv?', a: (<>Ibland. Så gör du vid <a href={href('stopp-i-toaletten')}>stopp i toaletten</a> och vid <a href={href('stopp-i-avlopp')}>stopp i köksavloppet</a>. Häll aldrig kokande vatten i toaletten: porslinet kan spricka.</>) },
+      { q: 'Är rörspolning och avloppsrensning samma sak?', a: 'Ja. Rörspolning, avloppsrensning och avloppsspolning är olika namn på samma jobb: vi kommer med spolbil och spolar rent ledningen med hetvatten.' },
       { q: 'Var jobbar ni?', a: 'Göteborg, Partille, Mölndal, Kungsbacka, Kungälv, Ale och Mölnlycke.' },
     ],
   },

@@ -63,6 +63,16 @@ export const ORTER = ORTNAMN.map((ort) => ({
   slug: `avlopp-${ort.toLowerCase().replace(/ö/g, 'o').replace(/ä/g, 'a').replace(/å/g, 'a')}`,
 }));
 
+/* Guiderna: samma adresser som på den gamla WordPress-sajten (2026-12-21). Search Console 23 nov–20 dec: stopp-i-toaletten
+   4 198 visningar och 16 klick, prislista 2 439 och 14, stopp-i-avlopp 1 118, vanliga-avloppsproblem 540. De gick först med
+   301 till en tjänstesida eller startsidan, och det hade kostat placeringarna. Sidorna ligger i [sida]/page.js. */
+export const GUIDER = [
+  { slug: 'prislista', kort: 'Prislista' },
+  { slug: 'stopp-i-toaletten', kort: 'Stopp i toaletten' },
+  { slug: 'stopp-i-avlopp', kort: 'Stopp i avloppet' },
+  { slug: 'vanliga-avloppsproblem', kort: 'Vanliga avloppsproblem' },
+];
+
 /* Korttexterna: korta (Mathias: "copyn är för texttung"). */
 const KORT = {
   avloppsspolning: {
@@ -256,7 +266,7 @@ export const bokning = {
 
 export const footer = {
   text: 'Avlopp i Göteborg med omnejd. Jour dygnet runt, året runt.',
-  tjanster: [...TJANSTER.map((t) => ({ href: href(t.slug), txt: t.kort })), { href: `${BAS}/#priser`, txt: 'Prislista' }],
+  tjanster: [...TJANSTER.map((t) => ({ href: href(t.slug), txt: t.kort })), ...GUIDER.map((g) => ({ href: href(g.slug), txt: g.kort }))],
   orter: { rubrik: 'Här jobbar vi', lankar: ORTER.map((o) => ({ href: href(o.slug), txt: o.ort })) },
   // Integritetssidan (lokal SEO-SOP steg 4.9, 2026-12-21). Cookielänken (#cookieval) läggs till av extern/renaror/kopiera.mjs,
   // bara på domänen där app/Matning.js mäter. Demon mäter inget. Ändra inte raden nedan utan att ändra BYTEN där.
@@ -269,6 +279,9 @@ export const footer = {
 };
 
 export const hero = {
+  // H1 i text (SEO 2026-12-21): utan rubrik var loggan sidans H1.
+  rubrik: { fraga: 'Avloppsspolning i Göteborg', svar: 'Jour dygnet runt.' },
+  ingress: 'Rena Rör i Väst spolar, filmar och byter avlopp i Göteborg med omnejd. Du får priset innan vi kommer.',
   ort: 'Göteborg',
   tjanster: ['Avloppsspolning', 'Jour'],
   lank: { href: `${BAS}/#priser`, txt: 'Se prislistan' },

@@ -109,6 +109,11 @@ export function middleware(req) {
     url.pathname = `${BAS}${KUNDSTART}/`;
     return NextResponse.rewrite(url);
   }
+  // Gamla WordPress-arkiv utan ersättare: 410, så att Google tar bort dem (/author/aria/ visas fortfarande på firmanamnet,
+  // SEO 2026-12-21). En 301 till startsidan läser Google som mjuk 404.
+  if (kund.enkelsida && /^\/(author|category|tag|feed|comments|wp-json)(\/|$)/.test(pathname)) {
+    return new NextResponse('Sidan finns inte längre.', { status: 410, headers: { 'content-type': 'text/plain; charset=utf-8' } });
+  }
   // Enkelsida: allt som inte är startsidan går till startsidan (gamla WordPress-länkar).
   if (kund.enkelsida && pathname !== '/') {
     const url = req.nextUrl.clone();
