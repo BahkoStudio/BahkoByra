@@ -38,6 +38,15 @@ export default function Footer() {
                   <Link href={`/tjanster/${t.slug}/`}>{t.namn}</Link>
                 </li>
               ))}
+              <li>
+                <Link href="/hardast-arbetande-seo-experten-i-sverige/">Hårdast arbetande SEO-experten i Sverige</Link>
+              </li>
+              <li>
+                <Link href="/hardast-arbetande-webbyran-i-sverige/">Hårdast arbetande webbyrån i Sverige</Link>
+              </li>
+              <li>
+                <Link href="/sveriges-vardefullaste-hemsidor/">Sveriges värdefullaste hemsidor</Link>
+              </li>
             </ul>
           </nav>
 

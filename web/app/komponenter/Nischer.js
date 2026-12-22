@@ -44,10 +44,6 @@ export default function Nischer() {
           <h2>
             Kundens väg <span className="accent">till er.</span>
           </h2>
-          <p className="lede">
-            Snickare, målare, restauranger, e-handlare och alla andra som kunden googlar fram.
-            Vi vet vad era kunder skriver i rutan, och bygger sidan runt de orden.
-          </p>
         </div>
 
         {/* Vägen: ritas av CSS på dator (slingrande), lodrät på mobil */}
@@ -100,7 +96,6 @@ export default function Nischer() {
             </span>
             <p>
               <strong>… och ringer er.</strong>
-              Det är hela resan. Vi bygger sidan som gör att den slutar hos er.
             </p>
             <Link href="/kontakt/" className="btn btn-primar">
               <span className={styles.langt}>Visa hur min hemsida kan se ut</span>

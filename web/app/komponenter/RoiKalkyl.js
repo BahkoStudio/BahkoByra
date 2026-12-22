@@ -160,7 +160,6 @@ export default function RoiKalkyl({ className = '', kompakt = false, prefix = 'r
         <Link href="/kontakt/" className="btn btn-primar">
           Visa hur min hemsida kan se ut
         </Link>
-        <p className={styles.finstilt}>Siffrorna fyller ni i själva. 10 % är ett exempel.</p>
       </div>
     </div>
   );
