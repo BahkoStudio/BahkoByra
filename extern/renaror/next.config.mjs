@@ -10,11 +10,9 @@ const SAKERHETSHEADERS = [
 ];
 const GAMLA = {
   'rensa-avloppsbrunn': '/avloppsbrunn/',
-  'stopp-i-avlopp': '/avloppsspolning/',
-  'stopp-i-toaletten': '/avloppsspolning/',
-  'vanliga-avloppsproblem': '/',
-  'spolbilar': '/',
-  'prislista': '/#priser',
+  // stopp-i-toaletten, stopp-i-avlopp, vanliga-avloppsproblem och prislista är egna sidor igen sedan 2026-12-21.
+  'spolbilar': '/avloppsspolning/',
+  'rot': '/prislista/',
   'kontakta-oss': '/#kontakt',
 };
 const nextConfig = {
@@ -32,10 +30,7 @@ const nextConfig = {
       // Demoadressens prefix, om någon länkat /renaror/... på domänen. Media ligger kvar under /renaror/media/.
       { source: '/renaror', destination: '/', statusCode: 301 },
       { source: '/renaror/:slug((?!media$)[^/]+)', destination: '/:slug/', statusCode: 301 },
-      // WordPress-filer och flöden som kan vara länkade eller indexerade.
-      { source: '/wp-content/:path*', destination: '/', statusCode: 301 },
-      { source: '/wp-admin/:path*', destination: '/', statusCode: 302 },
-      { source: '/feed', destination: '/', statusCode: 301 },
+      // WordPress-filer och flöden har ingen ersättare: de svarar 404. En 301 till startsidan läser Google som mjuk 404.
     ];
   },
 };

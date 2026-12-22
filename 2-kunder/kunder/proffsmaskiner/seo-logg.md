@@ -13,3 +13,4 @@ En rad per ändring. Läs igen efter tre månader.
 | 2026-12-21 | Startsidan | Google-profilens kartlänk i schemat (sameAs och hasMap) | Kopplar sajten till profilen | matning-och-nap |
 | 2026-12-21 | llms.txt | Frågan om öppettider, som fanns på sajten men inte i llms.txt | Samma uppgifter överallt | matning-och-nap |
 | 2026-12-21 | Sitemap | Integritetssidan med, lastmod 2026-12-21 i stället för 2026-11-17 | Fel datum gör att Google och Bing väntar med att läsa om | matning-och-nap |
+| 2026-12-21 | /author/, /category/, /tag/, /feed/ | Svarar 410 i stället för 301 till startsidan | /author/aria/ visas fortfarande på firmanamnet (92 visningar) | gamla-sidor |
