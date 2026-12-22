@@ -7,8 +7,8 @@ import { BAS, TEL, TELHREF, kontakt, tema, metadataBas, ikoner } from '../_rr';
 
    VERIFIERAT (ur koden 2026-12-21):
    - Formuläret skickas via Web3Forms med demonyckeln: förfrågan landar hos Bahko Byrå, som lämnar
-     den vidare (formular i _rr.js har ingen egen nyckel än). NÄR CLAUDIOS NYCKEL LÄGGS IN: skriv om
-     stycket Formuläret till "skickas via tjänsten Web3Forms till vår e-post".
+     den vidare. På renaror.se går den till Claudio sedan 2026-12-22 (egen nyckel), och kopiera.mjs
+     byter in den texten i stycket Formuläret.
    - Fälten: kundtyp, namn, telefon, e-post, vad det gäller, hur du hittade oss (valfritt),
      meddelande och upp till fem bilder (BildUpload.js).
    - "Föreslå en tid" öppnar ett mejl till kontakt@renaror.se i besökarens eget mejlprogram.
