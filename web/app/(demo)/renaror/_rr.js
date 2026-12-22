@@ -43,8 +43,8 @@ export const kontakt = {
 
 export const cta = { txt: 'Boka tid', kort: 'Boka tid', lank: 'Boka tid' };
 
-// Formuläret: demonyckeln (förfrågan landar hos Mathias) tills Rena Rör har en egen nyckel, men
-// utan förslagstext i ämne och avsändare, eftersom sidan ska se ut som deras egen.
+// Formuläret här i demon: demonyckeln (förfrågan landar hos Mathias). På renaror.se byter
+// extern/renaror/kopiera.mjs in Claudios egen nyckel (2026-12-22). Ändras raden: ändra BYTEN där. Utan förslagstext i ämne och avsändare, eftersom sidan ska se ut som deras egen.
 export const formular = { amne: 'Rena Rör: ny förfrågan från hemsidan', fran: 'Rena Rör hemsida' };
 
 /* Tjänstesidorna. marke = 3D-märket (GPT Image 2.5, 2026-11-11). */
