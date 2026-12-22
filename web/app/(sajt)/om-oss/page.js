@@ -26,7 +26,7 @@ const PRINCIPER = [
   },
   {
     h: 'Vi lovar bara det vi styr över',
-    p: 'Vi kan bygga en sida som gör det lätt att höra av sig. Vi kan inte lova hur många som ringer. Därför pratar vi om vad sidan gör, inte om siffror vi hittat på.',
+    p: 'Vi kan bygga en sida som gör det lätt att höra av sig. Vi kan inte lova hur många som ringer. Det vi garanterar står skrivet: med Google-tillägget kommer ni till första sidan på Google inom 90 dagar, på sökorden vi skriftligt kommit överens om. Annars får ni tillbaka det ni betalat för tillägget.',
   },
   {
     h: 'En nisch, inte alla',
@@ -43,10 +43,27 @@ export default function OmOss() {
           <RubrikMedMaskot pose="vinkar" alt="Bahko-maskoten hälsar">
             Vi bygger sidor för folk som <span className="accent">jobbar med händerna.</span>
           </RubrikMedMaskot>
-          <p className="lede" style={{ marginTop: '1.1rem' }}>
-            Bahko Byrå är en liten svensk byrå med en tydlig nisch: bygg och hantverk. Vi gör
-            hemsidor som gör det lätt för kunden att höra av sig, och vi visar dem innan ni betalar.
-          </p>
+          <div className={styles.jag}>
+            <img
+              src="/img/mathias-bahko.webp"
+              alt="Mathias Bahko, Bahko Byrå"
+              width="800"
+              height="1000"
+              decoding="async"
+            />
+            <div>
+              <p className="lede">
+                Jag heter Mathias Bahko och driver Bahko Byrå i Huskvarna. Det är jag som bygger din sida
+                och svarar när du ringer.
+              </p>
+              <p className={styles.jagRad}>
+                Jag gör hemsidor åt hantverkare och lokala företag, och visar dem innan du betalar.
+              </p>
+              <a href="tel:+46762540951" className="btn btn-sekundar">
+                Ring mig, 076-254 09 51
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -70,7 +87,7 @@ export default function OmOss() {
           <div className={styles.cta}>
             <div>
               <h2>Nyfiken på hur er sida skulle se ut?</h2>
-              <p>Förslaget är kostnadsfritt och kommer inom 48 timmar.</p>
+              <p>Förslaget är kostnadsfritt och kommer inom 48 timmar, om det passar.</p>
             </div>
             <Link href="/kontakt/" className="btn btn-primar">
               Få kostnadsfritt förslag {PIL}

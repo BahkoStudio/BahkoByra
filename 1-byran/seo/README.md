@@ -12,5 +12,8 @@ offer i outreach.
 | Varje kunds underlag | `2-kunder/kunder/<kund>/seo-geo-aeo.md` |
 | Veckorapport med Google-siffror (GD Måleri) | `tools/gd-rapport/` |
 
-**Lova aldrig en placering i text.** Undantaget är ett skrivet avtal där garantin är
-formulerad och tidsatt.
+**Garantin får stå i text, inga andra löften om placering** (Mathias 2026-12-22). Garantin:
+första sidan på Google inom 90 dagar med Google-tillägget, på de lokala sökord vi skriftligt
+kommit överens om, annars får kunden tillbaka det som betalats för tillägget. Skriv alltid ut
+villkoren. Ordalydelsen ligger på ett ställe: `GARANTI_VILLKOR` i `web/app/data.js`. Lova
+aldrig "plats 1", "topp 3" eller en plats i kartan.

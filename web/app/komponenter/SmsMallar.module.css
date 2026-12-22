@@ -1,0 +1,157 @@
+.lista {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 2.6rem clamp(1.4rem, 3vw, 2.4rem);
+}
+
+.fler {
+  margin-top: 2.6rem;
+}
+
+.mall {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.mall h2 {
+  font-size: 1.2rem;
+  line-height: 1.3;
+  margin-bottom: 0.9rem;
+}
+
+/* Smsbubblan: samma form som i telefonen, svansen nere till höger */
+.bubbla {
+  background: var(--bas);
+  color: #fff;
+  border-radius: 20px 20px 5px 20px;
+  padding: 1.1rem 1.25rem;
+  width: 100%;
+}
+
+.bubbla p {
+  font-size: 1.03rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.bubbla mark {
+  background: none;
+  color: var(--em-lt);
+  font-weight: 600;
+}
+
+.kopiera {
+  min-height: 44px;
+  margin-top: 0.7rem;
+  padding: 0 1.2rem;
+  border: 2px solid var(--em-deep);
+  border-radius: var(--r);
+  background: var(--vit);
+  color: var(--em-deep);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s var(--ease), color 0.2s var(--ease);
+}
+
+.kopiera:hover {
+  background: var(--em-deep);
+  color: #fff;
+}
+
+.tips {
+  margin-top: 0.8rem;
+  font-size: 0.95rem;
+  color: var(--ink-3);
+  text-wrap: pretty;
+}
+
+.las {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(1.6rem, 5vw, 4rem);
+  align-items: start;
+  margin-top: clamp(2.8rem, 6vw, 4.5rem);
+  padding: clamp(1.4rem, 4vw, 2.6rem);
+  background: var(--vit);
+  border: 1px solid var(--linje-2);
+  border-radius: var(--r-lg);
+}
+
+.kvar {
+  margin-top: 1rem;
+  list-style: none;
+}
+
+.kvar li {
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--linje);
+  font-weight: 600;
+}
+
+.form {
+  display: grid;
+  gap: 1rem;
+}
+
+.form label {
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 600;
+}
+
+.form input[type='text'],
+.form input[type='email'] {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 0.9rem;
+  border: 1px solid var(--ink-3);
+  border-radius: var(--r);
+  background: var(--vit);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 400;
+}
+
+.form .kryss {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  font-weight: 400;
+  color: var(--ink-2);
+}
+
+.kryss input {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  margin-top: 1px;
+  accent-color: var(--em-deep);
+}
+
+.form button {
+  width: 100%;
+}
+
+.finstilt {
+  font-size: 0.88rem;
+  color: var(--ink-3);
+}
+
+.finstilt a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.fel {
+  color: var(--fel);
+  font-weight: 600;
+}
+
+@media (max-width: 780px) {
+  .las {
+    grid-template-columns: 1fr;
+  }
+}

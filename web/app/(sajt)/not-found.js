@@ -23,6 +23,9 @@ export default function SaknasSida() {
         <Link href="/" className="btn btn-primar">
           Till startsidan
         </Link>
+        <Link href="/demo/" className={styles.demo}>
+          Kom du hit för en gratis demo? Den finns här.
+        </Link>
       </div>
     </section>
   );

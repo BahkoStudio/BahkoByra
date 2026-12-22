@@ -188,3 +188,9 @@
     width: 100%;
   }
 }
+
+.prisRad {
+  margin-top: 1rem;
+  color: var(--text-lag);
+  font-size: 0.95rem;
+}

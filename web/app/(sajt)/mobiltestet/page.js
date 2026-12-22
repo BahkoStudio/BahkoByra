@@ -130,11 +130,11 @@ export default function Mobiltestet() {
       <section>
         <div className="wrap">
           <p className={styles.brodtext} style={{ marginTop: 0 }}>
-            Vill du att jag gör testet åt dig? Skriv "förslag" under något av mina inlägg så skickar
-            jag dig ett gratis förslag i DM på hur din hemsida kan ge dig fler kunder.
+            Vill du se hur din sida skulle kunna se ut i stället? Svara på fyra korta frågor. Passar
+            det bygger jag en gratis demo inom 48 timmar.
           </p>
           <p style={{ marginTop: '1.6rem' }}>
-            <Link href="/forslag/" className="btn btn-primar">Få ett gratis förslag</Link>
+            <Link href="/demo/" className="btn btn-primar">Få en gratis demo</Link>
           </p>
         </div>
       </section>

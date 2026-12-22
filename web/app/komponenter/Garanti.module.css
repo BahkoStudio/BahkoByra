@@ -1,0 +1,33 @@
+.yta {
+  background: var(--em);
+  color: var(--bas);
+  padding: clamp(2.4rem, 5vw, 3.6rem) 0;
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(1.2rem, 4vw, 3.5rem);
+  align-items: center;
+}
+
+.yta h2 {
+  color: var(--bas);
+  text-wrap: balance;
+}
+
+.yta p {
+  color: var(--bas);
+  text-wrap: pretty;
+}
+
+.yta .pris {
+  margin-top: 0.8rem;
+  font-weight: 700;
+}
+
+@media (max-width: 780px) {
+  .inner {
+    grid-template-columns: 1fr;
+  }
+}

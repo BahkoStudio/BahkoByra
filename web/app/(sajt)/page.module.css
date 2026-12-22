@@ -1273,3 +1273,43 @@
     width: 100%;
   }
 }
+
+/* Priset och löftet direkt under knappen (audit 2026-12-22) */
+.heroPris {
+  margin: 0;
+  max-width: 46ch;
+  font-size: 0.98rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--text);
+  text-wrap: pretty;
+}
+
+/* Kalkylen: i heron på dator, efter beviset på mobil */
+@media (max-width: 899px) {
+  .heroScen {
+    display: none;
+  }
+  .heroGrid {
+    grid-template-areas: 'text';
+  }
+}
+
+@media (min-width: 900px) {
+  .kalkylMobil {
+    display: none;
+  }
+}
+
+/* Två tjänstekort i stället för fem (audit 2026-12-22) */
+.tjanstNat {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 860px;
+  margin-inline: auto;
+}
+
+@media (max-width: 560px) {
+  .tjanstNat {
+    grid-template-columns: 1fr;
+  }
+}

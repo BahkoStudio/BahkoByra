@@ -50,7 +50,7 @@ function useRull(mal) {
   return visat;
 }
 
-export default function RoiKalkyl({ className = '', kompakt = false }) {
+export default function RoiKalkyl({ className = '', kompakt = false, prefix = 'roi' }) {
   const [v, setV] = useState(() => Object.fromEntries(STEG.map((s) => [s.id, s.start])));
   const [igang, setIgang] = useState(false);
   const [aktiv, setAktiv] = useState(null);
@@ -93,12 +93,12 @@ export default function RoiKalkyl({ className = '', kompakt = false }) {
             >
               <span className={styles.nod} aria-hidden="true">{i + 1}</span>
               <div className={styles.innehall}>
-                <label htmlFor={`roi-${s.id}`} className={styles.etikett}>
+                <label htmlFor={`${prefix}-${s.id}`} className={styles.etikett}>
                   <span>{s.fraga}</span>
-                  <output htmlFor={`roi-${s.id}`} className={styles.varde}>{s.visa(v[s.id])}</output>
+                  <output htmlFor={`${prefix}-${s.id}`} className={styles.varde}>{s.visa(v[s.id])}</output>
                 </label>
                 <input
-                  id={`roi-${s.id}`}
+                  id={`${prefix}-${s.id}`}
                   type="range"
                   min={s.min}
                   max={s.max}

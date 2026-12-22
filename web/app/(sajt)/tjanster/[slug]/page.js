@@ -3,6 +3,8 @@ import { notFound } from 'next/navigation';
 import Faq from '../../../komponenter/Faq';
 import { TJANSTER, FRAGOR, PRISMODELL } from '../../../data';
 import Maskot from '../../../komponenter/Maskot';
+import BevisBromma from '../../../komponenter/BevisBromma';
+import Garanti from '../../../komponenter/Garanti';
 import styles from './tjanst.module.css';
 
 const PIL = (
@@ -150,7 +152,7 @@ export default async function Tjanst({ params }) {
       </section>
 
       {t.paket && (
-        <section className={styles.paketYta}>
+        <section className={styles.paketYta} id="paket">
           <div className="wrap">
             <span className="eyebrow">Fast pris</span>
             <h2>Tre paket, ni väljer</h2>
@@ -200,6 +202,26 @@ export default async function Tjanst({ params }) {
           </div>
         </section>
       )}
+
+      {t.bevis && (
+        <section className={`mork ${styles.bevisYta}`}>
+          <div className={`wrap ${styles.bevisNat}`}>
+            <div>
+              <h2>Bromma Trädgårdsservice låg etta på Google.</h2>
+              <p className="lede" style={{ marginTop: '1rem' }}>
+                Den 30 juli 2026 låg de först i Googles platslista på &quot;trädgårdsservice i Stockholm&quot;, före en
+                firma med 117 omdömen. På två månader kom 35+ förfrågningar via hemsidan.
+              </p>
+              <Link href="/case/#bromma" className="btn btn-sekundar" style={{ marginTop: '1.4rem' }}>
+                Läs mer om dem
+              </Link>
+            </div>
+            <BevisBromma />
+          </div>
+        </section>
+      )}
+
+      {t.garanti && <Garanti />}
 
       <section>
         <div className="wrap">

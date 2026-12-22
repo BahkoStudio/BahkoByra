@@ -33,7 +33,7 @@ export default function Footer() {
           <nav aria-label="Tjänster">
             <h2 className={styles.kolrubrik}>Tjänster</h2>
             <ul>
-              {TJANSTER.map((t) => (
+              {TJANSTER.filter((t) => ['hemsidor', 'seo'].includes(t.slug)).map((t) => (
                 <li key={t.slug}>
                   <Link href={`/tjanster/${t.slug}/`}>{t.namn}</Link>
                 </li>
@@ -74,6 +74,12 @@ export default function Footer() {
                 <Link href="/kontakt/">Kontakt</Link>
               </li>
               <li>
+                <Link href="/sms/">7 färdiga sms</Link>
+              </li>
+              <li>
+                <a href="/foretag/gratis-granskning.html">Kostnadsfri analys</a>
+              </li>
+              <li>
                 <a href="/foretag/gratis-guide.html">Kostnadsfri guide</a>
               </li>
               <li>
@@ -84,9 +90,6 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/basta-webbyran-i-sverige/">Så väljer du webbyrå</Link>
-              </li>
-              <li>
-                <Link href="/sveriges-vardefullaste-hemsidor/">Sveriges värdefullaste hemsidor</Link>
               </li>
             </ul>
           </nav>

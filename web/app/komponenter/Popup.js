@@ -10,7 +10,9 @@ import Quiz from './Quiz';
 // och aldrig mitt i ett formulär. Innehållet är quizen Var läcker jobben.
 const FORDROJNING = 30;
 const NYCKEL = 'bb_popup_sedd';
-const TYST = /^[/](kontakt|tack|integritet|var-lacker-jobben|forslag)/;
+const TYST = /^[/](kontakt|tack|integritet|var-lacker-jobben|forslag|demo|sms)/;
+// Bara på dator: på telefonen täckte rutan hela skärmen (audit 2026-12-22). Quizen nås ändå via sidfoten.
+const DATOR = '(min-width: 900px)';
 
 function sedd() {
   try {
@@ -33,10 +35,11 @@ export default function Popup() {
   const timer = useRef(null);
 
   useEffect(() => {
-    if (TYST.test(sokvag) || sedd()) return;
+    if (TYST.test(sokvag) || sedd() || !window.matchMedia(DATOR).matches) return;
     const forsok = () => {
-      // Skriver besökaren i ett formulär väntar vi tio sekunder till.
-      if (document.activeElement?.closest?.('form')) {
+      // Skriver besökaren i ett formulär, eller spelar filmen, väntar vi tio sekunder till.
+      const filmen = [...document.querySelectorAll('video')].some((v) => !v.paused && !v.muted);
+      if (filmen || document.activeElement?.closest?.('form')) {
         timer.current = setTimeout(forsok, 10000);
         return;
       }

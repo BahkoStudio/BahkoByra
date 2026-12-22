@@ -1,8 +1,9 @@
 import Link from 'next/link';
+import BevisBromma from '../../komponenter/BevisBromma';
 import styles from './case.module.css';
 
 export const metadata = {
-  title: 'Case och demos',
+  title: 'Kunder och demos',
   description:
     'Riktiga sajter vi byggt åt hantverkare och lokala företag, plus demos ni kan klicka runt i.',
   alternates: { canonical: '/case/' },
@@ -19,6 +20,13 @@ const PIL = (
    texten citerbar för både sökmotorer och AI-svar. */
 const KUNDER = [
   {
+    namn: 'Rena Rör i Väst',
+    bransch: 'Avlopp · kund i Göteborg',
+    url: 'https://www.renaror.se/',
+    bild: '/img/portfolj/renaror.jpg',
+    lang: 'Rena Rör i Väst AB spolar, filmar och byter avlopp i Göteborg med omnejd, med jour dygnet runt. Bahko Byrå byggde nya renaror.se, live sedan 21 december 2026. Journumret går att trycka på i mobilen, prislistan ligger öppet på sidan och varje tjänst har en egen sida. Den som har stopp i avloppet vill veta två saker, vem som kommer och vad det kostar, och båda svaren finns där.',
+  },
+  {
     namn: 'Smålands Måleri',
     bransch: 'Måleri · Jönköping',
     url: 'https://smamaleri.se/',
@@ -33,18 +41,25 @@ const KUNDER = [
     lang: 'Smålands Måleri är en målerifirma i Jönköping som saknade en egen plats på nätet. Bahko Byrå byggde smamaleri.se med ett offertflöde som funkar i mobilen och en ROT-sektion som förklarar avdraget enligt Skatteverkets regler, med länk direkt till källan. Den som ska anlita en målare vill förstå avdraget innan de hör av sig, och det är förvånansvärt många sajter som förklarar det fel.',
   },
   {
-    namn: 'Bromma Trädgårdsservice',
-    bransch: 'Trädgårdsskötsel · kund i Stockholm',
-    url: 'https://brommatradgardsservice.se/',
-    bild: '/img/demo-bromma-tradgard.webp',
-    lang: 'Bromma Trädgårdsservice är en kund i Stockholm som sköter trädgårdar i västra Stockholm. Bahko Byrå, med kontor i Huskvarna, nära Jönköping, byggde brommatradgardsservice.se med telefonnumret synligt på varje skärm, egna sidor för häckklippning och trädgårdsskötsel för villaägare och bostadsrättsföreningar, och RUT-beskedet utskrivet per tjänst. För trädgård och hantverk är samtalet det som blir en affär, så hela sidan är byggd runt ringknappen. Den 30 juli 2026 låg Bromma Trädgårdsservice på plats 1 av 6 i Googles Platser-flik för trädgårdsservice i Stockholm, före en konkurrent med 117 omdömen, och nämndes först när ChatGPT fick samma fråga. På två månader kom 35+ offertförfrågningar in via formuläret på sajten.',
-  },
-  {
     namn: 'GD Måleri',
     bransch: 'Måleri · kund i Stockholm',
     url: 'https://gdmaleri.se/',
     bild: '/img/portfolj/gdmaleri.jpg',
     lang: 'GD Måleri Sthlm AB är en målerifirma i Stockholmsområdet. Bahko Byrå byggde gdmaleri.se i Next.js, live sedan oktober 2026, med egna sidor för fasadmålning, takmålning, invändig målning, tapetsering, golv och bostadsrättsföreningar, och ROT-avdraget dras direkt på fakturan. Bilderna på sajten är firmans egna jobb.',
+  },
+  {
+    namn: 'Proffsmaskiner',
+    bransch: 'Maskinuthyrning · kund i Sollentuna',
+    url: 'https://proffsmaskiner.se/',
+    bild: '/img/portfolj/proffsmaskiner.jpg',
+    lang: 'Proffsmaskiner Sverige AB hyr ut maskiner i Sollentuna. Bahko Byrå byggde proffsmaskiner.se så att kunden kan se maskinerna och be om offert direkt i mobilen, från arbetsplatsen.',
+  },
+  {
+    namn: 'Kakel 0413',
+    bransch: 'Kakel · kund i Eslöv',
+    url: 'https://kakel0413.se/',
+    bild: '/img/portfolj/kakel0413.jpg',
+    lang: 'Kakel 0413 AB är kakelsättare i Eslöv och arbetar i Skåne. Bahko Byrå byggde kakel0413.se, där kunden skickar sin förfrågan från mobilen och kan bifoga bilder på rummet.',
   },
   {
     namn: "Mayka's Kitchen",
@@ -76,9 +91,39 @@ export default function Case() {
         </div>
       </section>
 
+      {/* Bromma först och för sig: det enda caset med räknade förfrågningar (audit 2026-12-22). */}
+      <section className={`mork ${styles.caseYta}`} id="bromma">
+        <div className={`wrap ${styles.caseNat}`}>
+          <div>
+            <span className="eyebrow">Trädgård, kund i Stockholm</span>
+            <h2>Bromma Trädgårdsservice</h2>
+            <ul className={styles.rader}>
+              <li>1:a i Googles platslista på &quot;trädgårdsservice i Stockholm&quot;, 30 juli 2026, före en firma med 117 omdömen.</li>
+              <li>Nämndes först när ChatGPT fick samma fråga, samma dag.</li>
+              <li>35+ förfrågningar via hemsidan på två månader.</li>
+            </ul>
+            <blockquote className={styles.citat}>
+              <p>
+                &quot;Det märks att ni bryr er om både vårt företag och resultatet. Stort tack för ert engagemang och
+                för hjälpen med att göra oss mer synliga på nätet.&quot;
+              </p>
+              <footer>Jens Amnesten, Bromma Trädgårdsservice, ur omdömet på Google</footer>
+            </blockquote>
+            <p className={styles.gjort}>
+              Vi byggde sidan med numret synligt på varje skärm, egna sidor för häckklippning och trädgårdsskötsel, och
+              RUT förklarat per tjänst.
+            </p>
+            <a href="https://brommatradgardsservice.se/" target="_blank" rel="noopener" className="btn btn-sekundar">
+              Öppna sajten {PIL}
+            </a>
+          </div>
+          <BevisBromma />
+        </div>
+      </section>
+
       <section>
         <div className="wrap">
-          <span className="eyebrow">Kundleveranser</span>
+          <span className="eyebrow">Fler kunder</span>
           <h2>Sajter i drift</h2>
           <div className={styles.nat}>
             {KUNDER.map((k) => (
@@ -137,7 +182,7 @@ export default function Case() {
           <div className={styles.cta}>
             <div>
               <h3>Vill ni se er egen firma på en sådan här sida?</h3>
-              <p>Vi bygger förslaget inom 48 timmar. Kostnadsfritt.</p>
+              <p>Passar det bygger vi förslaget inom 48 timmar. Kostnadsfritt.</p>
             </div>
             <Link href="/kontakt/" className="btn btn-primar">
               Få kostnadsfritt förslag {PIL}

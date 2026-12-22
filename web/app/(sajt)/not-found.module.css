@@ -26,3 +26,11 @@
   letter-spacing: -0.05em;
   color: var(--em-lt);
 }
+
+.demo {
+  display: block;
+  margin-top: 1.2rem;
+  color: var(--em-lt);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

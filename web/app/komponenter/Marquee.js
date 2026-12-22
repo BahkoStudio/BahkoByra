@@ -27,6 +27,11 @@ const KUNDER = [
     rad: 'Etta på "trädgårdsservice i Stockholm", 30 juli 2026',
   },
   {
+    namn: 'Rena Rör i Väst AB',
+    bild: { src: '/img/kunder/renaror.webp', w: 480, h: 206 },
+    rad: 'Ny hemsida, avlopp i Göteborg',
+  },
+  {
     namn: 'Proffsmaskiner Sverige AB',
     bild: { src: '/img/kunder/proffsmaskiner.svg', w: 255, h: 142 },
     rad: 'Ny hemsida, maskinuthyrning i Sollentuna',

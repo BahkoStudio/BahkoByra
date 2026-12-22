@@ -20,6 +20,7 @@ export const STATISKA = [
   { stig: '/basta-webbyran-i-sverige/', prio: 0.7 },
   { stig: '/hardast-arbetande-webbyran-i-sverige/', prio: 0.4 },
   { stig: '/var-lacker-jobben/', prio: 0.9 },
+  { stig: '/sms/', prio: 0.8 },
   { stig: '/forslag/', prio: 0.8 },
   { stig: '/sveriges-vardefullaste-hemsidor/', prio: 0.7 },
   { stig: '/mobiltestet/', prio: 0.7 },

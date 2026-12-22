@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Faq from './Faq';
+import Garanti from './Garanti';
 import RubrikMedMaskot from './RubrikMedMaskot';
 import styles from './NischSida.module.css';
 
@@ -9,7 +10,7 @@ const PIL = (
   </svg>
 );
 
-const PROCESS = ['Kostnadsfritt förslag inom 48 timmar', 'Ni säger ja', 'Live inom 7 dagar'];
+const PROCESS = ['Passar det: gratis förslag inom 48 timmar', 'Ni säger ja', 'Live inom 7 dagar'];
 
 /**
  * Gemensam mall för nischsidorna (en per hantverksyrke, data i app/nischer.js).
@@ -38,12 +39,11 @@ export default function NischSida({ nisch }) {
             <Link href="/kontakt/" className="btn btn-primar">
               Få kostnadsfritt förslag {PIL}
             </Link>
-            {nisch.bevis.url ? (
-              <a href={nisch.bevis.url} target="_blank" rel="noopener" className="btn btn-sekundar">
-                {nisch.bevis.typ === 'demo' ? 'Se demon' : 'Se leveransen'}
-              </a>
-            ) : null}
+            <a href="#bevis" className="btn btn-sekundar">
+              Se ett exempel
+            </a>
           </div>
+          <p className={styles.prisRad}>Från 10 000 kr ex moms. Ingen bindningstid. Ni äger sidan och domänen.</p>
         </div>
       </section>
 
@@ -67,7 +67,7 @@ export default function NischSida({ nisch }) {
         </div>
       </section>
 
-      <section className={styles.bevisYta}>
+      <section className={styles.bevisYta} id="bevis">
         <div className="wrap">
           {/* Beviset är ärligt märkt: riktig kund, vår egen demo eller en Google-profil vi sköter */}
           <span className="eyebrow">
@@ -106,6 +106,8 @@ export default function NischSida({ nisch }) {
         </div>
       </section>
 
+      <Garanti />
+
       <section>
         <div className="wrap">
           <span className="eyebrow">Så går det till</span>
@@ -122,7 +124,7 @@ export default function NischSida({ nisch }) {
           <div className={styles.cta}>
             <div>
               <h3>Vill ni se er egen firma på en sådan här sida?</h3>
-              <p>Färdigt förslag inom 48 timmar. Kostar ingenting, binder er inte vid något.</p>
+              <p>Passar det får ni ett färdigt förslag inom 48 timmar. Det kostar ingenting och binder er inte.</p>
             </div>
             <Link href="/kontakt/" className="btn btn-primar">
               Få kostnadsfritt förslag {PIL}
@@ -134,7 +136,7 @@ export default function NischSida({ nisch }) {
       <section>
         <div className="wrap">
           <span className="eyebrow">Vanliga frågor</span>
-          <h2>Raka svar för {nisch.yrke}n</h2>
+          <h2>Raka svar</h2>
           <div style={{ marginTop: '2rem' }}>
             <Faq frager={nisch.fragor} />
           </div>
