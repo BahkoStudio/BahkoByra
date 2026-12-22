@@ -9,15 +9,17 @@ import styles from './Faq.module.css';
  * Byggt med knappar och aria-expanded i stället för <details> så att höjden
  * kan animeras mjukt (grid-template-rows 0fr → 1fr).
  */
-export default function Faq({ frager, mork = false }) {
+export default function Faq({ frager, mork = false, visa = 0 }) {
   const [oppen, setOppen] = useState(null);
+  // visa = antal frågor som syns från början. Resten ligger kvar i HTML:en, bakom en knapp.
+  const [alla, setAlla] = useState(!visa);
 
   return (
     <div className={`${styles.lista} ${mork ? styles.mork : ''}`}>
       {frager.map((f, i) => {
         const aktiv = oppen === i;
         return (
-          <div key={f.fraga} className={`${styles.post} ${aktiv ? styles.aktiv : ''}`}>
+          <div key={f.fraga} className={`${styles.post} ${aktiv ? styles.aktiv : ''}`} hidden={!alla && i >= visa}>
             <h3 className={styles.rubrik}>
               <button
                 type="button"
@@ -51,6 +53,11 @@ export default function Faq({ frager, mork = false }) {
           </div>
         );
       })}
+      {!alla && (
+        <button type="button" className={styles.fler} onClick={() => setAlla(true)}>
+          Visa fler frågor
+        </button>
+      )}
     </div>
   );
 }

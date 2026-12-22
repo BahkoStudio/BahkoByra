@@ -300,3 +300,24 @@
     grid-template-columns: 1fr;
   }
 }
+
+.bevisYta {
+  background: var(--sektion);
+}
+
+.bevisNat {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+}
+
+.bevisNat > * {
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .bevisNat {
+    grid-template-columns: 1fr;
+  }
+}

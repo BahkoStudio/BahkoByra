@@ -81,7 +81,7 @@ const STEG = [
   },
   {
     h: 'Ja eller nej',
-    p: 'Säger ni ja görs sidan skarp med era bilder, texter och uppgifter och går live inom sju dagar på er egen domän. Säger ni nej kostar det ingenting.',
+    p: 'Säger ni ja görs sidan skarp med era bilder och uppgifter. Vi skriver texterna, och sidan går live inom sju dagar på er egen domän. Säger ni nej kostar det ingenting.',
   },
 ];
 
@@ -96,7 +96,7 @@ const SEGMENT = [
   },
   {
     h: 'Trädgårdsfirmor',
-    p: 'Säsongens tjänster först, områdena ni kör i och en snabb väg till offert. Bromma Trädgårdsservice är caset längre ner på sidan.',
+    p: 'Säsongens tjänster först, områdena ni kör i och en snabb väg till offert. Bromma Trädgårdsservice är caset högre upp på sidan.',
     lank: { href: '/hemsida-for-tradgardsfirma/', text: 'Hemsida för trädgårdsfirma' },
   },
   {
@@ -154,10 +154,6 @@ const FRAGOR_JKPG = [
   {
     fraga: 'Vad kostar en hemsida i Jönköping hos Bahko Byrå?',
     svar: `${PRISMODELL} Vilket paket som passar ert företag ser ni i det kostnadsfria förslaget, innan ni bestämmer er.`,
-  },
-  {
-    fraga: 'Vad är baspriset för en hemsida?',
-    svar: `Baspriset är ${BAS.pris} ex moms, för paketet ${BAS.namn}: ${BAS.ingar.join(', ').toLowerCase()}. Det är ett fast pris för bygget, inte en hyra.`,
   },
   {
     fraga: 'Vad är skillnaden mellan Basic, Standard och Premium?',

@@ -37,6 +37,10 @@ const FAQSCHEMA = {
   })),
 };
 
+/* De fem vanligaste först, resten bakom en knapp (Mathias 2026-12-22: för mycket text) */
+const FORST = ['Vad kostar en ny hemsida?', 'Sitter vi fast i ett avtal?', 'Hur snabbt kan den vara klar?', 'Hur vet jag att det ger fler förfrågningar?', 'Jag har redan en hemsida, är det lönt att byta?'];
+const FRAGOR_START = [...FORST.map((q) => FRAGOR.find((f) => f.fraga === q)), ...FRAGOR.filter((f) => !FORST.includes(f.fraga))];
+
 const PIL = (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
     <path d="M5 12h14M12 5l7 7-7 7" />
@@ -45,12 +49,18 @@ const PIL = (
 
 /* Tjänsterna: en rad var, i kundens ord */
 const TJANSTTEXT = {
-  hemsidor: { text: 'Kunden ser vad ni gör och hur man når er, redan på första skärmen i mobilen.', lank: 'Så gör vi hemsidan' },
-  seo: { text: 'Ni kan komma upp när någon i er stad söker på det ni gör.', lank: 'Så syns ni i er stad' },
+  hemsidor: { text: 'Kunden ser direkt vad ni gör och hur man når er.', lank: 'Så gör vi hemsidan' },
+  seo: { text: 'Syns när någon i er stad söker.', lank: 'Så syns ni i er stad' },
   'google-ads': { text: 'Annonser som kan ligga ovanför träffarna redan första veckan.', lank: 'Så fungerar annonserna' },
   reklamfilmer: { text: 'Film på ert arbete, så att kunden ser skillnaden innan priserna jämförs.', lank: 'Se en reklamfilm' },
   appar: { text: 'Bokning direkt på sidan, så att förfrågningarna inte drunknar bland samtalen.', lank: 'Så bokar kunden själv' },
 };
+
+const GOOGLA = [
+  { href: '/hardast-arbetande-seo-experten-i-sverige/', text: 'Hårdast arbetande SEO-experten i Sverige' },
+  { href: '/hardast-arbetande-webbyran-i-sverige/', text: 'Hårdast arbetande webbyrån i Sverige' },
+  { href: '/sveriges-vardefullaste-hemsidor/', text: 'Sveriges värdefullaste hemsidor' },
+];
 
 /* Hur vi jobbar: fem steg med en ikon var, inga nummer (Mathias 2026-10-23).
    Rubrik på högst tre ord, en mening på högst tolv ord. */
@@ -63,11 +73,11 @@ const IKON = {
 };
 
 const RESAN = [
-  { ikon: 'prat', h: 'Berätta om företaget', p: 'Vad ni gör och var, det tar två minuter.' },
-  { ikon: 'skarm', h: 'Se förslaget', p: 'Inom 48 timmar har ni ett färdigt förslag att klicka i.' },
-  { ikon: 'tumme', h: 'Ja eller nej', p: 'Säger ni ja lägger vi in era bilder, nej kostar inget.' },
-  { ikon: 'raket', h: 'Sidan går live', p: 'På er egen domän, normalt inom sju dagar.' },
-  { ikon: 'telefon', h: 'Vi finns kvar', p: 'Underhåll, Google och ändringar när ni behöver dem.' },
+  { ikon: 'prat', h: 'Berätta om företaget', p: 'Tar två minuter.' },
+  { ikon: 'skarm', h: 'Se förslaget', p: 'Inom 48 timmar, om det passar.' },
+  { ikon: 'tumme', h: 'Ja eller nej', p: 'Ett nej kostar inget.' },
+  { ikon: 'raket', h: 'Sidan går live', p: 'Normalt inom sju dagar.' },
+  { ikon: 'telefon', h: 'Vi finns kvar', p: 'När ni behöver oss.' },
 ];
 
 export default function Start() {
@@ -103,26 +113,20 @@ export default function Start() {
               <span className="accent">lokala marknad.</span>
             </div>
             <p className={styles.heroLede}>
-              <strong>Byggt för lokala företag.</strong> Få mer trafik från Google, synas högre upp när
-              kunden söker och bli det självklara valet för kunden.
+              Bahko Byrå är en webbyrå i Huskvarna, nära Jönköping, som bygger hemsidor åt hantverkare och lokala
+              företag i hela Sverige.
             </p>
             <div className={styles.heroKnappar}>
               <Link href="/kontakt/" className="btn btn-primar">
                 Visa hur min hemsida kan se ut {PIL}
               </Link>
-              <Link href="/var-lacker-jobben/" className={styles.heroLank}>
-                Tappar du kunder? Gör testet på 1 minut {PIL}
-              </Link>
             </div>
-            {/* Entitetsmening (SEO-disken 2026-10-27): vem Bahko Byrå är, i en mening som
-                tål att lyftas ut. Liten rad under knapparna så att heron ser likadan ut. */}
-            <p className={styles.heroEntitet}>
-              Bahko Byrå är en webbyrå i Huskvarna, nära Jönköping, som bygger hemsidor åt hantverkare och lokala
-              företag i hela Sverige, till fast pris från 10 000 kr ex moms.
+            <p className={styles.heroPris}>
+              Gratis förslag inom 48 timmar, om det passar. Från 10 000 kr ex moms.
             </p>
           </div>
 
-          <div className={styles.heroScen} id="rakna">
+          <div className={styles.heroScen}>
             <RoiKalkyl className={styles.heroKalkyl} kompakt />
           </div>
 
@@ -143,10 +147,68 @@ export default function Start() {
         </div>
       </section>
 
+      {/* ── 5. KUNDCASE: Brommas skärmbilder från 30 juli ── */}
+      <section className={`mork ${styles.panelYta}`} id="bevis">
+        <div className={`wrap ${styles.panelInner}`} data-trapp>
+          <div>
+            <span className="eyebrow">Kundcase</span>
+            <h2>
+              Etta på Google. <span className="accent">Före företaget med 117 omdömen.</span>
+            </h2>
+            <p className="lede" style={{ marginTop: '1.1rem' }}>
+              <a href="https://brommatradgardsservice.se" target="_blank" rel="noopener" className="accent">
+                brommatradgardsservice.se ↗
+              </a>
+            </p>
+            <BevisSiffror lista={[{ tal: '1:a', text: 'på Google' }, { tal: '1:a', text: 'på ChatGPT' }]} />
+            <div className={styles.panelKnapp}>
+              <Link href="/case/#bromma" className="btn btn-sekundar">
+                Läs mer om dem {PIL}
+              </Link>
+            </div>
+            {/* Ögat sitter bakom luppen — Mathias egen render, som den är */}
+            <MaskotScen
+              className={styles.panelFigur}
+              src="/img/maskot-scener/forstoringsglas.webp"
+              alt="Bahko-maskoten granskar en mobil med ett förstoringsglas"
+              index={1}
+            />
+          </div>
+          <div className={styles.panelScen}>
+            <BevisBromma />
+          </div>
+        </div>
+      </section>
+
+      {/* Kalkylen på mobil: efter beviset i stället för mitt i första skärmen (audit 2026-12-22).
+          På dator ligger den i heron, och den här är dold. */}
+      <section className={`mork ${styles.kalkylMobil}`} id="rakna">
+        <div className="wrap">
+          <RoiKalkyl prefix="roi-m" />
+        </div>
+      </section>
+
+      {/* ── GOOGLA OSS: sidorna Mathias vill lyfta (2026-12-22). Bara rubrikerna, texten finns på sidorna. ── */}
+      <section className={styles.googlaYta} id="googla-oss">
+        <div className="wrap">
+          <h2>Googla oss.</h2>
+          <ul className={styles.googlaLista}>
+            {GOOGLA.map((g) => (
+              <li key={g.href}>
+                <Link href={g.href}>
+                  <span>{g.text}</span>
+                  {PIL}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       {/* ── 3. FÖR VEM: åtta branschkort ── */}
       <Nischer />
 
-      {/* ── VÅRA TJÄNSTER: fem kort, hemsidan först ── */}
+      {/* ── VÅRA TJÄNSTER: hemsidan och Google som kort, resten på en rad (audit 2026-12-22) ── */}
       <section id="vara-tjanster">
         <div className="wrap">
           <div className={styles.tjanstIntro} data-trapp>
@@ -155,11 +217,6 @@ export default function Start() {
               <h2>
                 Allt som får kunden <span className="accent">att ringa er.</span>
               </h2>
-              <p className="lede" style={{ marginTop: '1rem' }}>
-                Börja med hemsidan. Resten lägger vi till när det lönar sig. Söker ni en{' '}
-                <Link href="/webbyra-jonkoping/" className="textlank">webbyrå i Jönköping</Link> kan
-                vi också ses på kontoret i Huskvarna.
-              </p>
             </div>
             <div className={styles.tjanstMaskot}>
               <MaskotScen
@@ -172,7 +229,7 @@ export default function Start() {
           </div>
 
           <div className={styles.tjanstNat} data-trapp>
-            {TJANSTER.map((t) => (
+            {TJANSTER.filter((t) => ['hemsidor', 'seo'].includes(t.slug)).map((t) => (
               <Link key={t.slug} href={`/tjanster/${t.slug}/`} className={styles.tjanstKort}>
                 {/* Samma runda 3D-märken som i "För vem" (GPT Image 2.5, Mathias 2026-10-23) */}
                 <span className={styles.tjanstMarke}>
@@ -190,43 +247,12 @@ export default function Start() {
           {/* Ortssidan äger "seo jönköping" (SEO-disken 2026-11-04). Kortet går till den
               ortsneutrala tjänstesidan, den här raden till ortssidan. */}
           <p className={styles.tjanstLokal}>
-            Har du ditt företag i Jönköpingstrakten? Läs om vår{' '}
-            <Link href="/seo-jonkoping/" className="textlank">SEO-byrå i Jönköping</Link> och hur vi får dig att
-            synas när kunder i närheten söker.
+            <Link href="/webbyra-jonkoping/" className="textlank">Webbyrå i Jönköping</Link>
+            <Link href="/seo-jonkoping/" className="textlank">SEO-byrå i Jönköping</Link>
+            <Link href="/tjanster/google-ads/" className="textlank">Google Ads</Link>
+            <Link href="/tjanster/reklamfilmer/" className="textlank">Reklamfilm</Link>
+            <Link href="/tjanster/appar/" className="textlank">Appar</Link>
           </p>
-        </div>
-      </section>
-
-      {/* ── 5. KUNDCASE: Brommas skärmbilder från 30 juli ── */}
-      <section className={`mork ${styles.panelYta}`} id="bevis">
-        <div className={`wrap ${styles.panelInner}`} data-trapp>
-          <div>
-            <span className="eyebrow">Kundcase</span>
-            <h2>
-              Etta på Google. <span className="accent">Före företaget med 117 omdömen.</span>
-            </h2>
-            <p className="lede" style={{ marginTop: '1.1rem' }}>
-              <a href="https://brommatradgardsservice.se" target="_blank" rel="noopener" className="accent">
-                brommatradgardsservice.se ↗
-              </a>
-            </p>
-            <BevisSiffror lista={[{ tal: '1:a', text: 'på Google' }, { tal: '1:a', text: 'på ChatGPT' }]} />
-            <div className={styles.panelKnapp}>
-              <Link href="/case/" className="btn btn-sekundar">
-                Se sajten {PIL}
-              </Link>
-            </div>
-            {/* Ögat sitter bakom luppen — Mathias egen render, som den är */}
-            <MaskotScen
-              className={styles.panelFigur}
-              src="/img/maskot-scener/forstoringsglas.webp"
-              alt="Bahko-maskoten granskar en mobil med ett förstoringsglas"
-              index={1}
-            />
-          </div>
-          <div className={styles.panelScen}>
-            <BevisBromma />
-          </div>
         </div>
       </section>
 
@@ -244,7 +270,7 @@ export default function Start() {
 
           <div className={styles.caseMer}>
             <Link href="/case/" className="btn btn-sekundar">
-              Se alla demos
+              Se alla kunder
             </Link>
           </div>
         </div>
@@ -277,7 +303,7 @@ export default function Start() {
           <div className={styles.processCta} data-avsloja="upp">
             <div>
               <h3>Redo? Då tar vi fram förslaget.</h3>
-              <p>Sidan och domänen är era, och vi jobbar utan bindningstid.</p>
+              <p>Ingen bindningstid. Ni äger allt.</p>
             </div>
             <MaskotScen
               className={styles.processScen}
@@ -298,11 +324,10 @@ export default function Start() {
       <section className={styles.gratisYta} id="gratis">
         <div className="wrap">
           <span className="eyebrow">Inte redo för ett förslag än?</span>
-          <h2>
-            Se först var <span className="accent">jobben läcker.</span>
-          </h2>
-          <p className={styles.gratisMaskot}>
-            <span>Tre vägar om ni vill titta innan ni ber om ett förslag.</span>
+          <div className={styles.gratisMaskot}>
+            <h2>
+              Ta med något <span className="accent">ni har nytta av i dag.</span>
+            </h2>
             <MaskotScen
               className={styles.gratisScen}
               src="/img/maskot-scener/fikar.webp"
@@ -310,43 +335,26 @@ export default function Start() {
               oga={{ x: 72.7, y: 40.1, rx: 3.85, ry: 3.5, gron: 'rgb(28,147,96)' }}
               index={4}
             />
-          </p>
+          </div>
 
           <div className={styles.gratisNat} data-trapp>
-            <Link href="/var-lacker-jobben/" className={`${styles.gratisKort} ${styles.gratisQuiz}`}>
-              <span className={styles.gratisTagg}>Fem frågor, inget att skriva</span>
+            {/* Leadmagneten först och mörk (Mathias 2026-12-22) */}
+            <Link href="/sms/" className={`${styles.gratisKort} ${styles.gratisQuiz}`}>
+              <h3>7 färdiga sms till era kunder</h3>
+              <p>Kopiera och skicka.</p>
+              <span className={styles.gratisLank}>Hämta sms:en {PIL}</span>
+            </Link>
+            <Link href="/var-lacker-jobben/" className={styles.gratisKort}>
               <h3>Var läcker jobben?</h3>
-              <p>Ett tryck per fråga. Ni får svaret i klartext direkt, och ett förslag om ni vill.</p>
+              <p>Fem frågor. Svar direkt.</p>
               <span className={styles.gratisLank}>Starta {PIL}</span>
             </Link>
             <a href="/foretag/gratis-granskning.html" className={styles.gratisKort}>
-              <span className={styles.gratisTagg}>Kostnadsfri analys</span>
               <h3>10-punktsanalys av er hemsida</h3>
-              <p>
-                Ni får svaret på mejl, med det som kostar er flest kunder överst.
-              </p>
+              <p>Svaret kommer på mejl.</p>
               <span className={styles.gratisLank}>Få kostnadsfri analys {PIL}</span>
             </a>
-
-            <a href="/foretag/gratis-guide.html" className={styles.gratisKort}>
-              <span className={styles.gratisTagg}>Kostnadsfri guide</span>
-              <h3>3 saker som avgör vem kunden hittar på Google</h3>
-              <p>
-                Kort video och guide, gjord för den som inte jobbar med webb.
-              </p>
-              <span className={styles.gratisLank}>Hämta guiden {PIL}</span>
-            </a>
           </div>
-          {/* Interna länkar till sidor Google inte indexerat än (SEO-disken 2026-11-04) */}
-          <p style={{ marginTop: '1.6rem', color: 'var(--ink-3)' }}>
-            Fler sätt att titta själv: läs{' '}
-            <Link href="/vad-kostar-en-hemsida/" className="textlank">vad en hemsida kostar</Link>, gör{' '}
-            <Link href="/mobiltestet/" className="textlank">mobiltestet</Link> på din nuvarande sida eller se{' '}
-            <Link href="/basta-webbyran-i-sverige/" className="textlank">hur du väljer webbyrå</Link>.
-            Vill du veta vad vi själva har gjort: här är siffrorna bakom{' '}
-            <Link href="/hardast-arbetande-webbyran-i-sverige/" className="textlank">hårdast arbetande webbyrån i Sverige</Link> och{' '}
-            <Link href="/hardast-arbetande-seo-experten-i-sverige/" className="textlank">hårdast arbetande SEO-experten i Sverige</Link>.
-          </p>
         </div>
       </section>
 
@@ -358,10 +366,9 @@ export default function Start() {
             <Maskot pose="undersoker" stil="liten" alt="Bahko-maskoten undersöker frågorna" />{' '}
             Frågorna säljaren <span className="accent">slingrade sig runt.</span>
           </h2>
-          <p className="lede" style={{ margin: '1rem 0 2.4rem' }}>
-            Ställ dem till oss också.
-          </p>
-          <Faq frager={FRAGOR} />
+          <div className={styles.faqLista}>
+            <Faq frager={FRAGOR_START} visa={5} />
+          </div>
         </div>
       </section>
     </>

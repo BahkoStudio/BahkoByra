@@ -33,7 +33,7 @@ export default function Integritet() {
         <p>
           När ni skickar ett formulär får vi det ni fyllt i: namn, företag, e-post och, om ni
           skriver dem, telefon, webbadress och meddelande. Vi använder uppgifterna för att svara,
-          bygga förslaget eller skicka analysen och guiden ni bett om. Det är grunden för
+          bygga förslaget eller ge er analysen, guiden eller sms-mallarna ni bett om. Det är grunden för
           behandlingen: ni har bett oss om något, och vi behöver uppgifterna för att göra det.
         </p>
         <p>
@@ -41,6 +41,11 @@ export default function Integritet() {
           till vår e-post. Uppgifterna sparas i vår e-post så länge vi har kontakt. Blir det inget
           samarbete raderar vi dem senast tolv månader efter sista kontakten, eller tidigare om ni ber om
           det.
+        </p>
+
+        <p>
+          Öppnar ni sms-mallarna skickar ni firmans namn och e-post. Vi hör bara av oss om en demo om ni själva
+          kryssat i rutan. Webbläsaren minns att mallarna är öppnade, så att ni slipper fylla i igen.
         </p>
 
         <h2>Cookies och statistik</h2>
@@ -67,7 +72,7 @@ export default function Integritet() {
         </p>
 
         <p className={styles.fot}>
-          Senast uppdaterad 21 december 2026. <Link href="/kontakt/">Till kontaktsidan</Link>
+          Senast uppdaterad 22 december 2026. <Link href="/kontakt/">Till kontaktsidan</Link>
         </p>
       </div>
     </section>

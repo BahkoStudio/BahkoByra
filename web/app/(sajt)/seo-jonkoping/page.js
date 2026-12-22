@@ -205,7 +205,7 @@ export default function SeoJonkoping() {
           <h2>Vad lokal SEO i Jönköping betyder för ditt företag</h2>
           <div className={styles.brodtext}>
             <p>
-              Din kund skriver inte "målning". Hen skriver "målare Jönköping" eller "elektriker Huskvarna".
+              Din kund skriver inte "målning". Kunden skriver "målare Jönköping" eller "elektriker Huskvarna".
               Då visar Google först en karta med tre företag, och under den de vanliga träffarna. Lokal SEO
               handlar om att du finns i båda, med rätt uppgifter, när någon i närheten behöver dig. Så här
               jobbar vi med det. Vill du läsa mer om metoden i stort, se{' '}

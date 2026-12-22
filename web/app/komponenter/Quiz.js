@@ -90,6 +90,13 @@ function diagnos(svar) {
       steg: ['Egna sidor per tjänst, så rätt kund landar rätt', 'Riktiga bilder och omdömen där de syns', 'Offert med en tumme i mobilen'],
     };
   }
+  if (svar.google === 'kollat') {
+    return {
+      rubrik: 'Ni vet inte om kunden hittar er.',
+      text: 'Sidan är bra, men ingen har kollat vad som händer när kunden googlar er bransch och er stad. Gör det nu i mobilen. Kommer någon annan först är det dit samtalet går.',
+      steg: ['Googla er bransch och er stad i mobilen', 'Se om er Google-profil har rätt kategori och område', 'Be de senaste kunderna om ett omdöme'],
+    };
+  }
   return {
     rubrik: 'Ni ligger bra. Nu gäller det att hålla platsen.',
     text: 'Sidan ger jobb och ni syns. Det som avgör framåt är att Google-profilen sköts varje månad och att sidan växer med nya jobb och omdömen, så att ingen tar platsen.',
@@ -136,9 +143,9 @@ export default function Quiz() {
   const skicka = async (e) => {
     e.preventDefault();
     setFel('');
-    setSkickar(true);
     const f = new FormData(e.currentTarget);
     if (f.get('botcheck')) return;
+    setSkickar(true);
     const bransch = BRANSCHER.find((b) => b.id === svar.bransch)?.namn || svar.bransch || '';
     const lasbart = FRAGOR.slice(1)
       .map((q) => `${q.fraga} ${q.val.find((v) => v.id === svar[q.id])?.text || '-'}`)
@@ -154,7 +161,8 @@ export default function Quiz() {
           from_name: 'bahkobyra.se, quiz',
           namn: f.get('namn'),
           telefon: f.get('telefon'),
-          epost: f.get('epost') || '',
+          // Fältet måste heta email: autosvaret går dit.
+          email: f.get('epost') || '',
           bransch,
           diagnos: d.rubrik,
           svar: lasbart,
@@ -162,6 +170,7 @@ export default function Quiz() {
       });
       const j = await r.json();
       if (!j.success) throw new Error(j.message || 'Kunde inte skicka');
+      window.dispatchEvent(new CustomEvent('bb:skickat', { detail: 'quiz' }));
       setSkickat(true);
     } catch (err) {
       setFel('Det gick inte att skicka. Ring oss i stället på 076-254 09 51.');
@@ -252,7 +261,7 @@ export default function Quiz() {
 
           <form className={styles.form} onSubmit={skicka}>
             <p className={styles.formRubrik}>
-              Vill ni se hur det skulle se ut för er? Ni får ett färdigt förslag inom 48 timmar, kostnadsfritt.
+              Vill ni se hur det skulle se ut för er? Passar det får ni ett färdigt förslag inom 48 timmar, kostnadsfritt.
             </p>
             <div className={styles.falt}>
               <label>

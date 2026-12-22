@@ -9,13 +9,11 @@ import styles from './Header.module.css';
 // Kunderna ligger i menyn: den som inte känner oss vill se riktiga sajter först.
 const LANKAR = [
   { href: '/tjanster/hemsidor/', text: 'Hemsidor' },
+  { href: '/tjanster/hemsidor/#paket', text: 'Priser' },
   { href: '/case/', text: 'Kunder' },
   { href: '/om-oss/', text: 'Om oss' },
-];
-
-const EXTERNA = [
-  { href: '/foretag/gratis-granskning.html', text: 'Kostnadsfri analys' },
-  { href: '/foretag/gratis-guide.html', text: 'Kostnadsfri guide' },
+  // Leadmagneten, en enda (Mathias 2026-12-22). Analysen och guiden ligger kvar i sidfoten.
+  { href: '/sms/', text: '7 färdiga sms' },
 ];
 
 export default function Header() {
@@ -64,11 +62,6 @@ export default function Header() {
               {l.text}
             </Link>
           ))}
-          {EXTERNA.map((l) => (
-            <a key={l.href} href={l.href}>
-              {l.text}
-            </a>
-          ))}
         </nav>
 
         <div className={styles.hoger}>
@@ -103,11 +96,6 @@ export default function Header() {
           <Link key={l.href} href={l.href}>
             {l.text}
           </Link>
-        ))}
-        {EXTERNA.map((l) => (
-          <a key={l.href} href={l.href}>
-            {l.text}
-          </a>
         ))}
         <a href="tel:+46762540951">Ring 076-254 09 51</a>
         <Link href="/kontakt/" className="btn btn-primar">

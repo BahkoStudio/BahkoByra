@@ -29,6 +29,7 @@ Du äger sidan, domänen, texterna och bilderna. Underhåll och SEO betalas per 
 - [Hårdast arbetande SEO-experten i Sverige](https://www.bahkobyra.se/hardast-arbetande-seo-experten-i-sverige/): Mathias Bahko och hur sidan själv är beviset.
 - [Hårdast arbetande webbyrån i Sverige](https://www.bahkobyra.se/hardast-arbetande-webbyran-i-sverige/): Vad frasen betyder för byrån, i belagda siffror.
 - [Var läcker jobben?](https://www.bahkobyra.se/var-lacker-jobben/): Fem frågor, inget att skriva. Ett kort test om var förfrågningarna tar vägen.
+- [7 färdiga sms](https://www.bahkobyra.se/sms/): Färdiga sms för hantverkare: offert, missat samtal, omdöme och fler.
 - [Gratis förslag](https://www.bahkobyra.se/forslag/): Skicka adressen till din hemsida och få ett gratis förslag.
 - [Sveriges värdefullaste hemsidor](https://www.bahkobyra.se/sveriges-vardefullaste-hemsidor/): Lista över svenska småföretags hemsidor, bedömda efter affärsvärde och inte trafik. Öppen metod med sju kriterier och 0 till 100 poäng.
 - [Mobiltestet](https://www.bahkobyra.se/mobiltestet/): Testa din egen hemsida i mobilen.

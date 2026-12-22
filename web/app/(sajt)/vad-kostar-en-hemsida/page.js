@@ -7,7 +7,7 @@ import { PRISMODELL } from '../../data.js';
 export const metadata = {
   title: 'Vad kostar en hemsida?',
   description:
-    'Vad en hemsida kostar för ett företag: vad som avgör priset, fällorna att se upp med och hur ni får ett exakt fast pris utan att betala något.',
+    'En hemsida hos Bahko Byrå kostar 10 000, 13 000 eller 25 000 kr ex moms. Vad som skiljer paketen åt, och fällorna att se upp med.',
   alternates: { canonical: '/vad-kostar-en-hemsida/' },
 };
 
@@ -95,13 +95,15 @@ export default function Prisguide() {
             Vad kostar en hemsida?
           </RubrikMedMaskot>
           <p className="lede" style={{ marginTop: '1.1rem' }}>
-            Ärligt svar: det beror på fyra saker, och den som säger en siffra innan de sett er
-            firma gissar. Här är vad som avgör priset, vilka fällor ni ska se upp med, och hur
-            ni får ett exakt fast pris utan att betala något.
+            Hos oss kostar en hemsida 10 000, 13 000 eller 25 000 kr ex moms. Fast pris, ingen
+            bindningstid. Här är vad som skiljer paketen åt, och fällorna att se upp med.
           </p>
           <div className={styles.toppKnappar}>
             <Link href="/kontakt/" className="btn btn-primar">
               Få exakt pris i kostnadsfritt förslag {PIL}
+            </Link>
+            <Link href="/tjanster/hemsidor/#paket" className="btn btn-sekundar">
+              Se vad som ingår
             </Link>
           </div>
         </div>
@@ -139,11 +141,13 @@ export default function Prisguide() {
             <div>
               <h3>Så får ni ert pris, svart på vitt</h3>
               <p>
-                Bahko Byrå bygger ett färdigt förslag på er nya sida inom 48 timmar, med exakt
+                Bahko Byrå bygger ett färdigt förslag på er nya sida inom 48 timmar, om det passar, med exakt
                 fast pris för bygget och priserna för de valfria tilläggen utskrivna. Ingen
                 bindningstid. Kostar ingenting att se, och ni bestämmer sen. Har ni ert företag i
                 Jönköpingstrakten? Se{' '}
                 <Link href="/webbyra-jonkoping/#pris" className="textlank">vad en hemsida kostar i Jönköping</Link>.
+                Undrar ni vad en sida kan vara värd? Se{' '}
+                <Link href="/sveriges-vardefullaste-hemsidor/" className="textlank">Sveriges värdefullaste hemsidor</Link>.
               </p>
             </div>
             <Link href="/kontakt/" className="btn btn-primar">

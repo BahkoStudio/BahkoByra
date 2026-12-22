@@ -40,7 +40,7 @@ export const NISCHER = [
       },
       {
         h: 'Omdömen där de syns',
-        p: 'Era Google-omdömen inlyfta på sidan med namn, ort och vad jobbet gällde. Det är det första folk letar efter, och det går inte att fejka.',
+        p: 'Era Google-omdömen inlyfta på sidan med namn, ort och vad jobbet gällde. Det är det första folk letar efter, och en länk till Google visar att de är riktiga.',
       },
     ],
     brodtext: [
@@ -73,7 +73,7 @@ export const NISCHER = [
       {
         fraga: 'Vad kostar en hemsida för en målerifirma?',
         svar:
-          'Ni får ett exakt fast pris i det kostnadsfria förslaget, innan ni bestämmer er. Underhåll och grundläggande SEO och ranking på Google är valfria tillägg med ett pris i månaden, som också står i förslaget, och det finns ingen bindningstid. Vad som avgör priset förklarar vi öppet på sidan om vad en hemsida kostar.',
+          'Bygget har ett fast pris ex moms: 10 000, 13 000 eller 25 000 kronor beroende på paket. Underhåll och grundläggande SEO (500 kronor i månaden) och Google-ranking (2 470 kronor i månaden) är valfria tillägg, båda utan bindningstid. Ni får ett exakt pris i det kostnadsfria förslaget innan ni bestämmer er.',
       },
     ],
   },
@@ -135,7 +135,7 @@ export const NISCHER = [
       {
         fraga: 'Vad kostar en hemsida för en trädgårdsfirma?',
         svar:
-          'Ni får ett exakt fast pris i det kostnadsfria förslaget, innan ni bestämmer er. Underhåll och grundläggande SEO och ranking på Google är valfria tillägg med ett pris i månaden, som också står i förslaget, och det finns ingen bindningstid. Vad som avgör priset förklarar vi öppet på sidan om vad en hemsida kostar.',
+          'Bygget har ett fast pris ex moms: 10 000, 13 000 eller 25 000 kronor beroende på paket. Underhåll och grundläggande SEO (500 kronor i månaden) och Google-ranking (2 470 kronor i månaden) är valfria tillägg, båda utan bindningstid. Ni får ett exakt pris i det kostnadsfria förslaget innan ni bestämmer er.',
       },
     ],
   },
@@ -156,7 +156,7 @@ export const NISCHER = [
     brodtext: [
       'Snickare söks lokalt och med ett konkret jobb i tankarna: "snickare Huskvarna altan", inte "snickeri". Sidan ska därför nämna orterna ni jobbar i och jobbtyperna ni gör, i rubriker och text, inte i en kommunlista längst ned.',
       'Bilderna gör jobbet. Före och efter från en riktig altan i rätt kvarter slår varje adjektiv om kvalitet. Vi lägger dem så att de syns på första skärmen i mobilen, där kunden faktiskt bestämmer sig.',
-      'Google-profilen gör halva jobbet. En snickare med rätt kategori, riktiga bilder från jobb och tio färska omdömen hamnar i platslistan när någon i er stad söker, och det är dit sidan ska länka tillbaka. Vi sätter upp profilen rätt om den saknas, och sköter den varje månad om ni vill. Omdömen ber vi om efter varje avslutat jobb, med en länk som kunden kan trycka på i mobilen, för det är volymen och färskheten som Google väger.',
+      'Google-profilen gör halva jobbet. Rätt kategori, riktiga bilder från jobb och färska omdömen gör det lätt för både Google och kunden att välja er. Med Google-tillägget har ni vår garanti: första sidan på Google inom 90 dagar på sökorden vi skriftligt kommit överens om, annars får ni tillbaka det ni betalat för tillägget. Vi sätter upp profilen rätt om den saknas, och sköter den varje månad om ni vill. Omdömen ber vi om efter varje avslutat jobb, med en länk som kunden kan trycka på i mobilen, för det är volymen och färskheten som Google väger.',
     ],
     bevis: {
       typ: 'demo',
@@ -190,7 +190,7 @@ export const NISCHER = [
     brodtext: [
       'Elfirmor söks i två lägen: akut och planerat. Den akuta kunden vill ha ett nummer på en sekund, den planerade vill veta om ni gör elbilsladdare och vad det kostar ungefär. Sidan ska klara båda utan att den ena stör den andra.',
       'Förtroende avgör. Elsäkerhetsverkets registrering, era omdömen från Google och bilder från riktiga installationer med orten utskriven är det kunden letar efter. Vi lägger det där det syns, inte längst ned.',
-      'Google-profilen är lika viktig som sidan. Kategorin ska vara elektriker, tjänsteområdet ska vara de orter ni faktiskt åker till och bilderna ska komma från riktiga installationer. När profilen och sidan säger samma sak hamnar ni i platslistan, och det är därifrån de flesta akutsamtal kommer. Vi sätter upp profilen rätt om den saknas och sköter den varje månad om ni vill, med svar på varje omdöme.',
+      'Google-profilen är lika viktig som sidan. Kategorin ska vara elektriker, tjänsteområdet ska vara de orter ni faktiskt åker till och bilderna ska komma från riktiga installationer. Profilen och sidan ska säga samma sak, för den som blivit utan ström ringer den som syns. Med Google-tillägget har ni vår garanti: första sidan på Google inom 90 dagar på sökorden vi skriftligt kommit överens om, annars får ni tillbaka det ni betalat för tillägget. Vi sätter upp profilen rätt om den saknas och sköter den varje månad om ni vill, med svar på varje omdöme.',
     ],
     bevis: {
       typ: 'kund',
@@ -212,7 +212,7 @@ export const NISCHER = [
     yrke: 'VVS-firma',
     namn: 'Rörmokare',
     title: 'Hemsida för rörmokare och VVS-firma',
-    beskrivning: 'Vad en VVS-firmas hemsida måste klara: akutnumret först, Säker Vatten-auktorisationen synlig och ROT rätt. Se en demo och få ett förslag inom 48 timmar.',
+    beskrivning: 'Vad en VVS-firmas hemsida måste klara: akutnumret först, Säker Vatten-auktorisationen synlig och ROT rätt. Se en riktig kund och få ett förslag inom 48 timmar.',
     h1: 'Hemsida för rörmokare',
     ingress: 'En hemsida för en rörmokare har två kunder: den med vatten på golvet och den som planerar ett badrum. Sidan ska ge den första ett nummer på en sekund och den andra skäl att välja just er. Så här bygger Bahko Byrå den.',
     punkter: [
@@ -224,15 +224,15 @@ export const NISCHER = [
     brodtext: [
       'Rörmokare söks i stunden, ofta med ordet akut: "rörmokare akut Växjö". Sidan ska därför laddas snabbt i mobilen och visa numret innan något annat. Den som tvingas leta efter kontaktuppgifter ringer nästa firma i listan.',
       'Den planerade kunden vill se auktorisation, omdömen och bilder på badrum ni gjort. Egna sidor för badrum, värmepump och relining gör att ni hittas på rätt sökning och kan svara på frågan "vad kostar det" innan kunden ställer den.',
-      'Google-profilen avgör akutjobben. Kategorin ska vara rörmokare eller VVS-firma, öppettiderna ska visa om ni har jour och bilderna ska komma från riktiga jobb. När profilen och sidan stämmer överens hamnar ni i platslistan, och det är därifrån samtalet om vattenläckan kommer. Vi sätter upp profilen rätt om den saknas, och sköter den varje månad om ni vill, med svar på varje omdöme.',
+      'Google-profilen avgör akutjobben. Kategorin ska vara rörmokare eller VVS-firma, öppettiderna ska visa om ni har jour och bilderna ska komma från riktiga jobb. Profilen och sidan ska säga samma sak, för den som har en vattenläcka ringer den som syns. Med Google-tillägget har ni vår garanti: första sidan på Google inom 90 dagar på sökorden vi skriftligt kommit överens om, annars får ni tillbaka det ni betalat för tillägget. Vi sätter upp profilen rätt om den saknas, och sköter den varje månad om ni vill, med svar på varje omdöme.',
     ],
     bevis: {
-      typ: 'demo',
-      namn: 'Asmar Relining',
-      ort: 'Demo, relining och VVS',
-      url: 'https://www.bahkobyra.se/asmar/',
-      bild: '/img/portfolj/asmar.jpg',
-      text: 'Asmar Relining är en demo vi byggt för att visa hur en VVS-sida kan se ut: ett rör inifrån, före och efter, utan att gräva, med offertknappen synlig hela vägen. Ingen riktig kund står bakom den, det står utskrivet. Ert förslag byggs på samma sätt, med era jobb, er auktorisation och er ort.',
+      typ: 'kund',
+      namn: 'Rena Rör i Väst',
+      ort: 'Avlopp · kund i Göteborg',
+      url: 'https://www.renaror.se/',
+      bild: '/img/portfolj/renaror.jpg',
+      text: 'Rena Rör i Väst spolar, filmar och byter avlopp i Göteborg med omnejd. Bahko Byrå byggde nya renaror.se, live sedan 21 december 2026. Journumret går att trycka på i mobilen, prislistan ligger öppet på sidan och varje tjänst har en egen sida. Ert förslag byggs på samma sätt, med era jobb och er ort.',
     },
     fragor: [
       { fraga: 'Vi får akutjobben via Google redan. Vad tillför sidan?', svar: 'De planerade jobben, som betalar bättre. Badrum, värmepump och stambyte söks i lugn och ro, och då jämför kunden sidor. Den som visar auktorisation, omdömen och riktiga bilder får samtalet.' },
@@ -258,7 +258,7 @@ export const NISCHER = [
     brodtext: [
       'Byggprojekt söks med ort och projekttyp: "byggfirma Nässjö tillbyggnad". Sidan ska nämna orterna ni jobbar i och projekttyperna ni gör, i rubriker och text. En kommunlista längst ned räknas inte.',
       'Före och efter är byggfirmans starkaste säljare. Ett förfallet hus som blir ett drömhus medan man bläddrar säger mer än någon text om kvalitet och kundfokus, och det går att visa utan att lova något ni inte kan hålla.',
-      'Google-profilen ska stämma med sidan. Kategorin byggfirma, tjänsteområdet de orter ni faktiskt bygger i, bilder från riktiga projekt och omdömen med namn. En byggfirma med tjugo färska omdömen och tydliga projektbilder vinner platslistan före den med flest år i branschen. Vi sätter upp profilen rätt om den saknas och sköter den varje månad om ni vill, så att nya projekt och omdömen kommer upp löpande.',
+      'Google-profilen ska stämma med sidan. Kategorin byggfirma, tjänsteområdet de orter ni faktiskt bygger i, bilder från riktiga projekt och omdömen med namn. Med Google-tillägget har ni vår garanti: första sidan på Google inom 90 dagar på sökorden vi skriftligt kommit överens om, annars får ni tillbaka det ni betalat för tillägget. Vi sätter upp profilen rätt om den saknas och sköter den varje månad om ni vill, så att nya projekt och omdömen kommer upp löpande.',
     ],
     bevis: {
       typ: 'demo',
@@ -285,14 +285,14 @@ export const NISCHER = [
     ingress: 'En restaurang hittas i Google Maps innan någon ser hemsidan. Sidan och Google-profilen ska därför säga samma sak: meny, öppettider, bokning och var ni ligger. Så här bygger Bahko Byrå den, och så här sköter vi profilen.',
     punkter: [
       { h: 'Menyn som text, inte bild', p: 'En meny som bara finns som bild eller PDF kan varken Google eller AI-tjänster läsa. Vi lägger menyn som riktig text på sidan, med priser och allergener, så att "lunch Huskvarna" kan leda till er rätt.' },
-      { h: 'Google-profilen som sköts', p: 'De flesta gäster bestämmer sig i Google Maps: betyg, foton, öppettider och om det är öppet nu. Vi sköter profilen varje månad, svarar på omdömen och håller tiderna rätt, det är det som avgör platslistan.' },
+      { h: 'Google-profilen som sköts', p: 'De flesta gäster bestämmer sig i Google Maps: betyg, foton, öppettider och om det är öppet nu. Vi sköter profilen varje månad, svarar på omdömen och håller tiderna rätt, så att gästen kan lita på det som står.' },
       { h: 'Boka och hitta på första skärmen', p: 'Bokningslänk, ringknapp och vägbeskrivning ska ligga överst i mobilen. Gästen som letar efter numret i en meny längst ned har redan öppnat nästa restaurang.' },
       { h: 'Bilder på maten, inte på logotypen', p: 'Riktiga bilder på rätterna och lokalen, tagna i dagsljus, är det gästen scrollar efter. Vi lägger dem så att de syns utan att klicka.' },
     ],
     brodtext: [
       'Restauranger söks "nära mig" och med ett behov: lunch, buffé, fest, catering. Sidan ska ha en egen del för varje sådant behov, med menyn som text, så att den kan hittas på just den sökningen.',
       'Öppettiderna är den vanligaste orsaken till en missnöjd gäst som aldrig kom in. Sidan och Google-profilen ska uppdateras samtidigt, och det är ett jobb vi tar på oss varje månad så att ni slipper.',
-      'Vad kostar det att bli hittad? Hemsidan har ett fast pris i tre paket, och Google-profilen kan skötas som ett valfritt tillägg med ett pris i månaden, utan bindningstid. Det ni får är att meny, tider och bilder stämmer överallt, att varje omdöme får ett svar och att ni ligger där gästen letar när hungern slår till. Priset står i det kostnadsfria förslaget, och ni ser förslaget innan ni bestämmer er.',
+      'Vad kostar det att bli hittad? Hemsidan har ett fast pris i tre paket, och Google-profilen kan skötas som ett valfritt tillägg med ett pris i månaden, utan bindningstid. Det ni får är att meny, tider och bilder stämmer överallt och att varje omdöme får ett svar. Med Google-tillägget har ni vår garanti: första sidan på Google inom 90 dagar på sökorden vi skriftligt kommit överens om, annars får ni tillbaka det ni betalat för tillägget. Priset står i det kostnadsfria förslaget, och ni ser förslaget innan ni bestämmer er.',
     ],
     bevis: {
       typ: 'google',
@@ -300,7 +300,7 @@ export const NISCHER = [
       ort: 'Huskvarna',
       url: '',
       bild: '',
-      text: 'Matboden i Huskvarna är en restaurang vars Google-profil Bahko Byrå sköter. Den 23 oktober 2026 låg Matboden etta i Googles platslista på sökningen "buffé i Huskvarna", före övriga restauranger i stan. Hemsidan är inte vår, men det är profilen som avgör platslistan, och det är den vi sköter varje månad.',
+      text: 'Matboden i Huskvarna är en restaurang vars Google-profil Bahko Byrå sköter. Den 23 oktober 2026 låg Matboden etta i Googles platslista på sökningen "buffé i Huskvarna", före övriga restauranger i stan. Hemsidan är inte vår, men det var Google-profilen som låg etta, och den sköter vi varje månad.',
     },
     fragor: [
       { fraga: 'Räcker inte Google Maps och Instagram?', svar: 'Google Maps är där gästen hittar er, men profilen länkar vidare till en sida, och saknas den eller visar den fel tider tappar ni gästen där. Instagram når de som redan följer er. Sidan är det som fångar den som söker "lunch" i er stad för första gången.' },

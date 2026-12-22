@@ -89,7 +89,7 @@ export const TJANSTER = [
       },
       {
         fraga: 'Hur snabbt kan jag se hur min hemsida blir?',
-        svar: 'Ni får ett färdigt förslag inom 48 timmar, kostnadsfritt och utan förpliktelse.',
+        svar: 'Passar det får ni ett färdigt förslag inom 48 timmar, kostnadsfritt och utan förpliktelse.',
       },
       {
         fraga: 'Gör ni hemsidor för hantverkare?',
@@ -97,6 +97,7 @@ export const TJANSTER = [
           'Ja, hantverkare och lokala företag är vår huvudsakliga målgrupp. Hemsidan byggs för att ge fler förfrågningar och jobb.',
       },
     ],
+    bevis: true,
     schema: { typ: 'Webbdesign', namn: 'Hemsida för hantverkare och lokala företag' },
     // Lokal länk till ortssidan för SEO, renderas under "Det som gör skillnaden" (SEO-disken 2026-11-04).
     seoLank: {
@@ -105,49 +106,15 @@ export const TJANSTER = [
       href: '/seo-jonkoping/',
       efter: ' och hur hemsidan och Google-profilen jobbar ihop.',
     },
-    // De tio granskningspunkterna, ordagrant desamma som pa gratis-granskning.html
-    // sa att sidorna sager samma sak. Beslutat av Mathias 2026-08-09.
+    // Sex saker som ingår i bygget. Ersatte de tio granskningsfrågorna 2026-12-22: de handlade om
+    // kundens gamla sida, inte om vad kunden får. Frågorna står kvar på gratis-granskning.html.
     punkter: [
-      {
-        h: 'Mobilanpassning',
-        p: 'De flesta lokala sökningar sker på telefon. Fungerar er sajt perfekt på mobil?',
-      },
-      {
-        h: 'Laddningshastighet',
-        p: 'En sida som laddar långsamt tappar besökare innan de ser numret. Hur snabbt laddar er?',
-      },
-      {
-        h: 'Lokal SEO & Google Maps',
-        p: 'Syns ni när folk söker "[tjänst] [stad]"? Är er Google Företagsprofil komplett?',
-      },
-      {
-        h: 'Boknings- & kontaktflöde',
-        p: 'Hur många klick krävs för att boka eller begära offert? Varje extra steg kostar kunder.',
-      },
-      {
-        h: 'Trustsignaler',
-        p: 'Certifikat, betyg och riktiga bilder på ert arbete. Syns de tydligt? Förtroende avgör valet.',
-      },
-      {
-        h: 'Sociala bevis',
-        p: 'Recensioner, genomförda uppdrag, nöjda kunder. Visas det på er sajt?',
-      },
-      {
-        h: 'SEO-grundstruktur',
-        p: 'Titlar, meta-beskrivningar och URL-struktur. Är de optimerade för Google?',
-      },
-      {
-        h: 'Prissättning & erbjudanden',
-        p: 'Är priserna lätta att förstå? Otydliga priser får kunden att ringa någon annan.',
-      },
-      {
-        h: 'Design & varumärke',
-        p: 'Speglar designen det ert företag faktiskt erbjuder? Professionellt = förtroende.',
-      },
-      {
-        h: 'Konverteringspotential',
-        p: 'Är CTA-knappar tydliga? Fångar ni leads som inte bokar direkt?',
-      },
+      { h: 'Numret syns direkt', p: 'Kunden trycker på det i mobilen och ringer, utan att öppna någon meny.' },
+      { h: 'Vi skriver texterna', p: 'Ni berättar vad ni gör. Vi skriver det så att kunden förstår på en gång.' },
+      { h: 'Era egna jobb i bild', p: 'Riktiga bilder från jobb ni gjort, inte bilder från en bildbank.' },
+      { h: 'Offert i mobilen', p: 'Ett kort formulär som går rakt till er mejl.' },
+      { h: 'Omdömen där de syns', p: 'Det era kunder skrivit ligger på sidan, där nästa kund bestämmer sig.' },
+      { h: 'Sidan är er', p: 'Er egen domän, ingen bindningstid. Slutar ni hos oss tar ni med er allt.' },
     ],
     // Interna länkar till nischsidorna och prisguiden, renderas bara när fältet finns.
     relaterat: [
@@ -199,7 +166,23 @@ export const TJANSTER = [
         p: 'Indexering, laddtid, struktur och schema. Det som gör att sidan alls kan ranka.',
       },
     ],
-    process: ['Granskning av nuläget', 'Åtgärder i prioritetsordning', 'Uppföljning mot baslinje'],
+    process: ['Vi kollar hur ni syns i dag', 'Vi rättar det som gör störst skillnad först', 'Ni får en rapport varje månad'],
+    bevis: true,
+    garanti: true,
+    fragor: [
+      {
+        fraga: 'Vad kostar lokal SEO hos er?',
+        svar: `${TILLAGG_HEMSIDOR[1].pris} ex moms. Då ingår Google-profilen, arbetet med sökorden och underhållet av hemsidan. Ingen bindningstid.`,
+      },
+      {
+        fraga: 'Vad händer om vi inte kommer till första sidan?',
+        svar: `Då får ni tillbaka pengarna. Garantin gäller ${GARANTI_VILLKOR}`,
+      },
+      {
+        fraga: 'Vilka sökord gäller garantin?',
+        svar: 'De lokala sökord vi skriver ner tillsammans innan vi börjar, till exempel er tjänst och er stad.',
+      },
+    ],
   },
   {
     slug: 'google-ads',
@@ -339,6 +322,6 @@ export const FRAGOR = [
   {
     fraga: 'Vilka jobbar ni med?',
     svar:
-      'Lokala företag som vill ha fler kunder från sin egen stad. Ute i dag: måleri, trädgård och en säljsida för en kokbok. Demos finns för bygg och VVS.',
+      'Lokala företag som vill ha fler kunder från sin egen stad. Ute i dag: måleri, trädgård, kakel, avlopp, maskinuthyrning och en säljsida för en kokbok. Det finns också en demo för bygg.',
   },
 ];

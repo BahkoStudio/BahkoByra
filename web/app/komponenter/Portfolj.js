@@ -4,9 +4,9 @@ import styles from './Portfolj.module.css';
 /* Kundsektionen (siterabbits-mönstret): kolumner med riktiga sidtoppar som
    rullar av sig själva, varje kort en liten webbläsare.
 
-   Två kolumner: kunder till vänster, demos till höger. Varje kort säger
-   om det är en kund eller en demo, och vad sidan gör (k.rad).
-   åt varsitt håll. Referensen har tre kolumner, men sex sajter räcker inte
+   Två lika långa kolumner: kunderna först, demona sist i den högra (2026-12-22,
+   sju kunder och två demos gav en halvtom högerkolumn). Varje kort säger
+   om det är en kund eller en demo. De rullar åt varsitt håll. Referensen har tre kolumner, men sex sajter räcker inte
    till tre utan att samma firma står i bild två gånger samtidigt (design-
    loopen, runda 2). Tillbaka till tre när det finns tolv sajter.
 
@@ -15,9 +15,12 @@ import styles from './Portfolj.module.css';
    pausar rullningen (CSS). Reduced motion: kolumnerna står still och bara
    originalen visas. */
 
+const KUNDER = PORTFOLJ.filter((k) => k.typ === 'kund');
+const DEMOS = PORTFOLJ.filter((k) => k.typ === 'demo');
+const HALVA = Math.ceil((KUNDER.length + DEMOS.length) / 2);
 const KOLUMNER = [
-  { id: 'kunder', lista: PORTFOLJ.filter((k) => k.typ === 'kund'), riktning: 'upp' },
-  { id: 'demos', lista: PORTFOLJ.filter((k) => k.typ === 'demo'), riktning: 'ner' },
+  { id: 'vanster', lista: KUNDER.slice(0, HALVA), riktning: 'upp' },
+  { id: 'hoger', lista: [...KUNDER.slice(HALVA), ...DEMOS], riktning: 'ner' },
 ];
 
 function Kort({ k, dubblett }) {
@@ -44,7 +47,6 @@ function Kort({ k, dubblett }) {
             <span className={styles.kortTagg}>{k.kort}</span>
           </span>
           <strong>{k.namn}</strong>
-          <span className={styles.rad}>{k.rad}</span>
           <span className={k.typ === 'kund' ? styles.markKund : styles.markDemo}>
             {k.typ === 'kund' ? 'Kund' : 'Demo'}
           </span>

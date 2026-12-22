@@ -143,3 +143,63 @@
     width: 100%;
   }
 }
+
+/* Bromma: caset med räknat resultat, överst på sidan */
+.caseYta {
+  background: var(--sektion);
+}
+
+.caseNat {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+}
+
+.caseNat > * {
+  min-width: 0;
+}
+
+.rader {
+  list-style: none;
+  margin-top: 1.4rem;
+}
+
+.rader li {
+  padding: 0.85rem 0;
+  border-top: 1px solid var(--linje-mork);
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+
+.citat {
+  margin: 0.6rem 0 1.2rem;
+  padding: 1.1rem 1.3rem;
+  background: var(--yta);
+  border-radius: var(--r-lg);
+}
+
+.citat p {
+  color: var(--text);
+  text-wrap: pretty;
+}
+
+.citat footer,
+.gjort {
+  margin-top: 0.6rem;
+  font-size: 0.9rem;
+  color: var(--text-lag);
+}
+
+.gjort {
+  margin: 0 0 1.4rem;
+  max-width: 52ch;
+}
+
+@media (max-width: 900px) {
+  .caseNat {
+    grid-template-columns: 1fr;
+  }
+}
