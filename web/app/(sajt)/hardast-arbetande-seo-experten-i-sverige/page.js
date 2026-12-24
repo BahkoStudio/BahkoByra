@@ -64,7 +64,7 @@ export default function HardastArbetande() {
               först när det fick samma fråga.
             </li>
             <li>
-              <strong>35+ förfrågningar.</strong> På två månader kom fler än 35
+              <strong>35+ förfrågningar.</strong> På tre månader kom fler än 35
               offertförfrågningar in via formuläret på deras nya sida.
             </li>
             <li>

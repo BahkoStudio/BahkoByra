@@ -65,7 +65,7 @@ export default function HardastWebbyran() {
               Stockholm och nämndes först när ChatGPT fick samma fråga.
             </li>
             <li>
-              <strong>35+ förfrågningar.</strong> På två månader kom fler än 35
+              <strong>35+ förfrågningar.</strong> På tre månader kom fler än 35
               offertförfrågningar in via formuläret på Bromma Trädgårdsservices nya sida.
             </li>
           </ul>

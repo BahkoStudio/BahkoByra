@@ -292,7 +292,7 @@ export const FRAGOR = [
   },
   {
     fraga: 'Hur vet jag att det ger fler förfrågningar?',
-    svar: `Med tillägget ${TILLAGG_HEMSIDOR[1].namn} får ni en garanti, på villkor som står i förslaget: ${GARANTI_VILLKOR} Titta också på Bromma Trädgårdsservice: etta i platslistan och först i ChatGPT den 30 juli, och 35+ förfrågningar via hemsidan på 2 månader.`,
+    svar: `Med tillägget ${TILLAGG_HEMSIDOR[1].namn} får ni en garanti, på villkor som står i förslaget: ${GARANTI_VILLKOR} Titta också på Bromma Trädgårdsservice: etta i platslistan och först i ChatGPT den 30 juli, och 35+ förfrågningar via hemsidan på 3 månader.`,
   },
   {
     fraga: 'Är det inte enklare att köpa förfrågningar från en offertsajt?',

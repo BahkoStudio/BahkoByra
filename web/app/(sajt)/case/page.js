@@ -100,7 +100,7 @@ export default function Case() {
             <ul className={styles.rader}>
               <li>1:a i Googles platslista på &quot;trädgårdsservice i Stockholm&quot;, 30 juli 2026, före en firma med 117 omdömen.</li>
               <li>Nämndes först när ChatGPT fick samma fråga, samma dag.</li>
-              <li>35+ förfrågningar via hemsidan på två månader.</li>
+              <li>35+ förfrågningar via hemsidan på tre månader.</li>
             </ul>
             <blockquote className={styles.citat}>
               <p>

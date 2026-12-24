@@ -156,7 +156,7 @@ export default function BastaWebbyran() {
                 Passar det får du ett färdigt förslag på din nya hemsida inom 48 timmar, innan du
                 betalar något. Vår kund Bromma Trädgårdsservice låg på plats 1 i Googles kartresultat
                 för trädgårdsservice i Stockholm den 30 juli 2026, och fick 35+ offertförfrågningar via
-                hemsidan på två månader.
+                hemsidan på tre månader.
               </p>
             </div>
             <Link href="/case/" className="btn btn-primar">
