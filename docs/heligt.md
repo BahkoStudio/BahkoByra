@@ -49,7 +49,7 @@ vad. Kundsajternas egna varning bor i `bahkobyra/LASMIG.md`.
 - **`.github/workflows/deploy.yml` + `bahkobyra/cloud/maykaskitchen/`.** Deployen är LIVE —
   en push till main som rör `bahkobyra/cloud/maykaskitchen/` synkar filerna till
   `BahkoStudio/MaykaKitchen` (gren `main`, mappen `.claude/skills/video-to-website/maykas/site`),
-  och Vercel-projektet `mayka` bygger om maykaskitchen.se därifrån. Faktumet står kvar med ⚡
+  och Vercel-projektet `mayka` bygger om maykagulo.se (maykaskitchen.se skickar vidare dit) därifrån. Faktumet står kvar med ⚡
   i trädet i `CLAUDE.md`, men det krävs inget ja längre innan man rör filerna.
   **Rättat 2026-08-28:** tidigare stod här att deployen skriver till `gh-pages`. Det gjorde den,
   men ingenting serverar den grenen — DNS pekar på Vercel, inte GitHub Pages. Sajten stod därför
