@@ -220,7 +220,7 @@ läget ändras." Logga i CRM och gå vidare.
 
 | Kanal | Bahko Byrå |
 |---|---|
-| Reels och karuseller | 2 maskotreels + 2 karuseller + 1 bildkort + 1 ansiktspost per vecka (@bahkobyra1) |
+| Reels och karuseller | 7 reels i veckan, karusell ibland (@jm.bahko, sedan 2026-12-14). Reglerna: `REGLER.md` i OneDrive, se `CLAUDE.md` |
 | Cold email | 20 per dag |
 | Cold call | 10 till 20 per dag |
 | IG-DM | enligt skriven-cadence, se `1-byran/content/dm/system-prompt-dm.md` och `oppnare.md` |

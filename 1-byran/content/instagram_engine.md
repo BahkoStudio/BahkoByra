@@ -1,5 +1,8 @@
 # Workflow: Instagram-motor (bygg & hantverk)
 
+> **`REGLER.md` i OneDrive vinner över den här filen** (Mathias 2026-12-14, se "Regelkällor" i `CLAUDE.md`):
+> kontot heter @jm.bahko, takten är 7 reels i veckan, Google får vara ämne i reels.
+
 Top-of-funnel-motorn för bygg/hantverk-nischen. Postar från **@bahkobyra**. Säljer hemsidor
 (engångsköp) med kostnadsfri demo (utkast) som front-offer. Drivs av skillen `instagram-engine`.
 **OBS:** offerten = hemsidor. "Växa på Google"-copy hör ENDAST hemma på bahkobyra.se, aldrig i reels/DM.
