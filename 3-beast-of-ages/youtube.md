@@ -1,5 +1,30 @@
 # Beast of Ages
 
+> **`Kanalregler.md` går före den här filen** (Mathias 2026-12-19), sedan `Manusregler.md` för manus. De ligger på
+> Mathias dator i `OneDrive/2 Beast of Ages/Regler och guider/`. En molnsession når dem inte och följer det
+> här sammandraget (2026-12-24). Säger något längre ner i filen, eller i kvistarnas README:er, annat gäller sammandraget:
+>
+> 1. **Paketet först.** Ämne, titel och miniatyr godkänns av Mathias innan manus skrivs och innan credits används.
+> 2. **Ett känt djur i titel och miniatyr**, ett som tittarna redan söker (varg, mammut, sabeltandad katt, lejon,
+>    pungvarg, val, dodo, moa, björn). Ett okänt djur får vara överraskningen, aldrig kroken.
+> 3. **Tre miniatyrer per video** till Test & Compare, en egen bildidé var: mörkröd och svart suddig bakgrund, ljust
+>    belyst djur, vita lysande ögon, inget blod, typsnittet Anton. Texten avslöjar inte svaret på titeln.
+>    Är videon animerad ska miniatyrerna vara tecknade i samma stil (2026-12-24).
+> 4. **Samma ord i bild, titel och röst:** det som står på bilden, och djuret på den, ska höras i videon. Titel och
+>    miniatyr görs som tre par, och titeln upprepar inte ord som står på miniatyren (2026-12-21).
+> 5. **Minst fem dagar mellan långa videor**, och bara en sak ändras mot förra videon.
+> 6. **Mät efter 48 timmar i Studio.** Över 5 % klick: gör en till i samma form direkt. Under 4 %: byt miniatyr eller
+>    titel innan nästa video. Det som inte slår upprepas inte en tredje gång.
+> 7. **Målet är 100 000 visningar per video.** Regeln "bara färsk nyhet eller utliggare" är hjälp, inte grind.
+>    Serien "15 Facts" är pausad.
+> 8. **Bara belagda fakta**, lästa i originalkällan. Tidskritiska fakta slås upp samma dag manuset låses.
+> 9. **Manus:** öppna med en verklig händelse med datum och namn, cirka 1 800 till 2 000 ord, slutet pekar på kanalens
+>    senaste video.
+> 10. **Verktyg och längd** (Mathias 2026-12-18 till 12-24): röst Lumenon v4, film Muse Video 2, bild Nano Banana 3,
+>     samma bild eller klipp högst tre gånger, videon över 8 minuter.
+>
+> Ämnet: wildlife är nischen, en subnisch i taget (Mathias 2026-12-20, bekräftat 2026-12-24). Står i `Kanalregler.md`.
+
 YouTube-kanal. **Inte** en Bahko Byrå-kund — eget projekt, egen publik, egna regler.
 Ligger här för att materialet annars hamnar i en temporär sessionsmapp och försvinner.
 

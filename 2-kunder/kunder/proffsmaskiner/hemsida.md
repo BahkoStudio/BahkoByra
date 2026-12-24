@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Live-URL | https://proffsmaskiner.se (**efter DNS-bytet**, se nedan). Tills dess: https://www.bahkobyra.se/proffsmaskiner/ |
+| Live-URL | https://proffsmaskiner.se (live, kontrollerat 2026-12-24) |
 | Gamla sajten | WordPress/Elementor byggd av Weblab, på 142.93.225.191 (nginx) |
 | Källkod (i detta repo) | `web/app/(demo)/proffsmaskiner/` (en sida) och `web/public/proffsmaskiner/media/` |
 | Kunddomänen | serveras av **samma Vercel-projekt** (`bahko-byra`) via `web/middleware.js`, som kakel0413.se |
@@ -11,7 +11,7 @@
 | Telefon / e-post | 08-545 899 90 · info@proffsmaskiner.se |
 | Kontaktperson | Peter |
 | Kund sedan | 2026-10-28 (avtal 2026-10-06) |
-| Pris | 15 000 kr ex moms i två delar (7 500 vid start, 7 500 + första månaden 3 500 när sidan är live) + 3 500 kr/mån SEO och underhåll, utan bindningstid. Fakturor via Stripe, 7 dagar. |
+| Pris | Står i avtalet: OneDrive, 1 Bahko Byrå, Kunder, Proffsmaskiner, Avtal |
 | E-post hos kunden | Microsoft 365 (MX `proffsmaskiner-se.mail.protection.outlook.com`) — **får inte brytas vid DNS-bytet** |
 | Formulär | `DemoFormular` med `KUND_NYCKEL` i page.js. TOM tills Peter verifierat en egen Web3Forms-nyckel för info@proffsmaskiner.se; tills dess landar förfrågningarna hos mathias@bahkobyra.se (demonyckeln) |
 
@@ -23,7 +23,10 @@ webbhotell). Domänen är med stor sannolikhet registrerad hos Crossnet; bekräf
 på hans domänfaktura) eller via Internetstiftelsens domänsök. Webbplatsen ligger på en annan
 server (142.93.225.191, nginx), troligen Weblabs. Mejlen går via Microsoft 365.
 
-## Så går sidan live (Mathias i Vercel, Peter eller Crossnet i DNS)
+## Så gick sidan live (Mathias i Vercel, Peter eller Crossnet i DNS)
+
+Domänen visar den nya sajten (kontrollerat 2026-12-24). Stegen står kvar som facit.
+
 1. Vercel → projektet `bahko-byra` → Settings → Domains → lägg till `proffsmaskiner.se` och
    `www.proffsmaskiner.se` (www → redirect 308 till apex). Vercel visar vilka DNS-poster som krävs.
 2. DNS hos Crossnet (Peter loggar in, eller ger Mathias inloggning):
@@ -34,7 +37,7 @@ server (142.93.225.191, nginx), troligen Weblabs. Mejlen går via Microsoft 365.
 4. Kontrollera https://proffsmaskiner.se/ i mobilen: sidan, formuläret, robots.txt och sitemap.xml.
    Gamla adresser (`/om-oss/`, `/maskiner/`, `/kontakt/`, `/hyra-snoskoter/`) ska ge 301 till startsidan.
 5. Byt `url` i `web/app/portfolj.js` till `https://proffsmaskiner.se/` och skicka faktura 2
-   (7 500 + 3 500 kr ex moms) samma dag.
+   (beloppen står i avtalet) samma dag.
 6. Google Search Console: lägg till proffsmaskiner.se (DNS- eller fil-verifiering), skicka in sitemap.
 
 ## Snöskotrarna

@@ -3,8 +3,8 @@
 | | |
 |---|---|
 | Mapp | "Bromma Trädgårdsservice" i den delade Bahko-mappen |
-| Monterad som | `H:\Min enhet\BahkoByrå\Bromma Trädgårdsservice\` |
-| Delbar Google Drive-länk | **TODO — ingen delningslänk (https://drive.google.com/...) dokumenterad ännu.** Fråga Mathias om en behövs utöver den monterade H:-enheten. |
+| Monterad som | `G:\Min enhet\BahkoByrå\Bromma Trädgårdsservice\` (Mathias dator, hette H: på den gamla) |
+| Delbar Google Drive-länk | **TODO — ingen delningslänk (https://drive.google.com/...) dokumenterad ännu.** Fråga Mathias om en behövs utöver den monterade enheten. |
 
 ## Struktur i mappen
 1. `01 Råmaterial från Jens` — klipp/bilder Jens skickar i WhatsApp, sparas per vecka

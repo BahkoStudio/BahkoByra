@@ -1,79 +1,58 @@
 # Skills-översikt
 
-Alla Claude Code-skills som använts i det här systemet, samlade på ett ställe.
-Detta är en **lista**, inte en mapp med kopior — skillsen måste ligga kvar där
-Claude Code faktiskt letar efter dem (`C:\Users\mathi\.claude\skills\` på
-användarnivå, `.claude\skills\` i respektive repo) annars slutar de fungera.
-Flytta eller kopiera aldrig en skill-mapp för att "samla" den här.
+Vilka skills som finns, var de bor och när de används. Kontrollerad mot disken 2026-12-24.
+Aktuell lista: `ls ~/.claude/skills` (globala) och `ls .claude/skills` (repots). Hittar du en skill som
+saknas här: lägg till en rad.
 
-**Känd förlegad dubblett:** `C:\Users\mathi\OneDrive\Skrivbord\test\.claude\skills\`
-är en gammal kopia av samma repo, 12 skills, saknar alla `higgsfield-*`-skills
-och `instagram-engine`. Ignorera den — uppdatera aldrig skills där.
+## Var de bor
 
-Uppdatera den här listan när en ny skill börjar användas eller en befintlig
-pensioneras.
+- **Repots skills** ligger i `.claude/skills/` och fungerar även i molnsessioner.
+- **Globala skills** ligger i `~/.claude/skills/` på Mathias dator och når inte molnet.
+- **Samma skill på båda ställena är två skilda kopior.** En ändring i den ena ändrar inte den andra.
+  Jämför alltid fil för fil innan du kopierar, åt rätt håll. Läget på morgonen 2026-12-24: `hemsidor` var nyast i
+  repot, medan `optimering-general`, `optimering-local`, `optimering-ai`, `bahko-reel` och `ig-karusell`
+  var nyast globalt.
+- **De åtta `higgsfield-*`** i repot är länkar till `.agents/skills/`. På Windows blir de små textfiler.
+  Kör aldrig `git add -A`, då kan länkarna skrivas över.
+- Repot är publikt: läs igenom en global skill efter kunduppgifter innan den läggs in här.
+- Flytta aldrig en skill-mapp för att "samla" den. Claude Code letar bara på de två ställena ovan.
 
-## Design-loop-familjen
-Sju loopar delar samma motor (`design-loop`): en byggare + tre kritiker med
-färsk kontext, runda efter runda tills alla tre godkänner.
+## I repot
 
-| Skill | Vad den gör |
+Alla utom `instagram-engine` finns också globalt.
+
+| Skill | När |
 |---|---|
-| `design-loop` | Den delade motorn bakom de sex loopar nedan — intervju → förhandsgranskning → nedmontering → loop. |
-| `animeringsloop` | Rörelseloop: entré, scrollkoreografi, interaktion, utgång. |
-| `copyloop` | Copyloop: rubrik/brödtext/erbjudande/bevis/CTA, noll påhittade fakta. |
-| `kundloop` | Loopar en hantverkarsajt tills den vinner kunden över konkurrenten. |
-| `kvalitetsloop` | Tillgänglighet, robusthet utan JS, noll påhittade påståenden. |
-| `manusloop` | Långa narrationsmanus för YouTube-kanalen Beast of Ages, se `3-beast-of-ages/youtube.md`. |
-| `strukturloop` | Navigation, sektionsordning, rubrikhierarki. |
+| `hemsidor` | Bygga kunddemo eller kundhemsida på mallen v3. Har återbruksläge (0 credits) |
+| `video-to-website` | Göra en video till en scroll-sajt |
+| `design-loop` | Granska och förbättra en sida mot ribban: en byggare och tre kritiker |
+| `optimering-general` | SEO för en sajt: audit, pengasidor, interna länkar, quick win, trafiktapp |
+| `optimering-local` | Google Företagsprofil, heatmap, kartan, citeringar, Cowork-uppdrag |
+| `optimering-ai` | Synas i ChatGPT, AI Mode, Perplexity |
+| `rapport` | Konkurrensanalys, kundrapport, lead-profil |
+| `bahko-reel` | Göra en färdig reel av Mathias råfilm |
+| `ig-karusell` | Instagram-karusell i Bahkos stil |
+| `instagram-engine` | Den gamla veckomotorn för Instagram. `REGLER.md` vinner (se `CLAUDE.md`) |
+| `famous-reel-editor` | Reel i grön glasstil med delad ram |
+| `motion-design` | Animera loggan, reklamfilm |
+| `higgsfield-*` (åtta) | Bild, video, ljud, produktfoto, sajter och miniatyrer via Higgsfield. 💰 |
+| `excalidraw-diagram` · `grill-me` | Rita diagram · stress-testa en plan |
+| `skill` · `rensa` | Bygga och granska skills · spara läget före `/clear` |
+| `demo-recopy` · `scroll-cinematic` | **Avvecklade 2026-08-21**, pekar på `hemsidor` |
 
-## Higgsfield-familjen
-Bild/video/3D/ljud-generering via Higgsfield AI.
+## Bara globalt (Mathias dator)
 
-| Skill | Vad den gör |
+| Skill | När |
 |---|---|
-| `higgsfield-generate` | Allmän router — väljer rätt modell för bild/video/3D/ljud/Marketing Studio. |
-| `higgsfield-brandkit` | Fullständiga varumärkessystem: palett, SVG-logga, typografi, brandbook, förpackning, skyltar. |
-| `higgsfield-marketplace-cards` | Marketplace-produktbilder (huvudbild, sekundära bilder, A+-moduler). |
-| `higgsfield-product-photoshoot` | Produktfoto i varumärkeskvalitet, 10 lägen (studio, livsstil, hero, ad-pack, try-on). |
-| `higgsfield-soul-id` | Tränar en ansiktstrogen identitetsmodell för återanvändning. |
-| `higgsfield-video-explainer` | Hel narrerad förklarande video ur 10-sekundersblock. |
-| `higgsfield-websites` | Bygger/deployar fullstacksajter, appar och spel. |
-| `higgsfield-youtube-thumbnail` | YouTube-thumbnails/Shorts-omslag med hög klickfrekvens. |
-| `motion-design` | Logotypanimationer/reklamfilm (brief → storyboard → Seedance-video). |
-
-## Sajtbygge
-| Skill | Vad den gör |
-|---|---|
-| `hemsidor` | Bygger Bahko Byrås kunddemosajter på bahkomallen, Next.js, noll klient-JS, sanningsregler. Sedan 2026-09-06 fyra obligatoriska moduler: lager-hero (logotyp + två tjänster + ort, film vid skroll), Varför oss som 5 s film, Google-recensioner (bara riktiga, annars tomt läge), Sociala. |
-| `video-to-website` | Gör om en video till en premium scroll-driven animerad sajt. |
-| `excalidraw-diagram` | Redigerbara Excalidraw-diagram. |
-| `demo-recopy` | **Pensionerad 2026-08-21** — pekar nu till `hemsidor`s återbruksläge. |
-| `scroll-cinematic` | **Pensionerad 2026-08-21** — pekar nu till `hemsidor`. |
-
-## Content för @bahkobyra1
-| Skill | Vad den gör |
-|---|---|
-| `ig-karusell` | 6-slides Instagram-karuseller för @bahkobyra1 (Brand- eller Cinematiskt läge). |
-| `reel` | Reels/TikTok-manus för hantverkare, barton-ton, dunder hook, dubbel CTA. |
-| `bahko-reel` | Gör om ett rått 9:16-klipp till en färdig Bahko-reel med grafik och maskot. |
-| `famous-reel-editor` | Grön-glas "Ambra"-stil reel-redigering, delad ram + AI-b-roll. |
-| `instagram-engine` *(projektlokal, bara i bahko-crm)* | Planerar/genererar hela veckans IG-batch (reels + karuseller + stories). |
-| `rapport` | Konkurrensanalyser, kundrapporter, lead-profiler. |
-| `rtf` | YouTube-URL → ordnivå-transkript + förslag på var grafik hör hemma. |
-
-## Granskning och verktyg
-| Skill | Vad den gör |
-|---|---|
-| `kolla-over` | Femperspektivspanel (analytiskt/kreativt/operativt/kommersiellt/skeptiskt) + en beslutsfattare. |
-| `grill-me` | Grillar en plan/design med frågor tills varje beslutsgren är löst. |
-| `os-audit` | Skrivskyddad granskning av ett projekts uppsättning — inaktuell data, trasig routing, dubbletter. |
-| `skill` *(intern namn `skill-builder`)* | Skapar/granskar Claude Code-skills enligt best practice. |
-| `rensa` | Destillerar aktiv uppgift + låsta beslut till `.tmp/session-context.md` före `/clear`. |
-| `optimering-general` *(projektlokal)* | Allmän SEO för en sajt enligt General SEO SOP: audit med visuell rapport, pengasidor, interna länkar, quick win, trafiktapp. |
-| `optimering-ai` *(projektlokal)* | AI-SEO enligt AI SEO SOP: crawlers, baslinje i AI-svar, källor, sidor och omnämnanden. |
-| `optimering-local` *(projektlokal)* | Lokal SEO enligt lokala SOP:en: Google Företagsprofil, heatmap, kartan, citeringar, Cowork-uppdrag. |
-
-Källa: `C:\Users\mathi\.claude\skills\` (33 skills, användarnivå) +
-`.claude\skills\` i `bahko-crm` (20 skills, mest junctions till samma filer,
-plus `instagram-engine` som bara finns här).
+| `animeringsloop` `copyloop` `kundloop` `kvalitetsloop` `strukturloop` | Genvägar till `design-loop` med en viss inriktning |
+| `manusloop` | Långa manus för Beast of Ages |
+| `youtube-roast` · `bahkobyra-roast` | Rådet för Beast of Ages · rådet för byrån. `roast-room` skickar bara vidare till dem |
+| `yt-package` `yt-chapters` `yt-edit` `yt-retention` | Titel och miniatyr, kapitel, klipplista, tittarkurva på YouTube |
+| `reel` · `video-script` · `video-edit` | Reelmanus · kort manus med hooks · klippa en råfilm |
+| `kallaway-karusell` | Mörk karusell med rörligt omslag |
+| `bahko-reklamfilm` · `product-launch-video` · `general-video` · `talking-head-recut` | Reklamfilm och annan video |
+| `hyperframes` och `hyperframes-*` · `media-use` | Motorn som renderar video, och media till den |
+| `higgsfield-faceless-video` | Berättad video utan ansikte. 💰 |
+| `ecome-hemsida` | Sida för en enda produkt |
+| `kolla-over` · `os-audit` | Bred granskning med fem perspektiv · kontrollera att systemet är aktuellt |
+| `watch` · `rtf` | Titta på en video · ord för ord med tidsstämplar |

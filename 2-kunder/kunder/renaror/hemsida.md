@@ -6,11 +6,13 @@ Kontaktperson: Claudio Congiu. Bakgrund och verifierade uppgifter: `1-byran/inte
 - **Bygge för domänen:** `extern/renaror/` (kopierar ur `web/`, samma upplägg som `extern/bromma`). Testbyggt 2026-12-21: 15 sidor, canonical på `https://www.renaror.se`, sitemap och robots.
 - **Gammal sajt:** WordPress hos One.com (cPanel). Domän och DNS i One.coms kontrollpanel.
 
-## Kvar innan bytet (2026-12-21, Claudio: "lägg upp sidan")
+## Bytet: GJORT, live 2026-12-21 (Claudio: "lägg upp sidan")
 
-1. **Vercel (Mathias):** nytt projekt `renaror` på repot BahkoByra, Root Directory `extern/renaror`, framework Next.js. Lägg till domänerna `www.renaror.se` och `renaror.se` (den utan www skickas vidare till www).
+Domänen svarar från Vercel (kontrollerat 2026-12-24). Stegen 1 till 3 är klara. Om allt i steg 4 är gjort är inte kontrollerat.
+
+1. **Vercel (Mathias): klart.** Projekt `renaror` på repot BahkoByra, Root Directory `extern/renaror`, framework Next.js. Lägg till domänerna `www.renaror.se` och `renaror.se` (den utan www skickas vidare till www).
 2. **Web3Forms: klart 2026-12-22.** Formuläret "Rena Rör" i Bahkos Pro-konto, mottagare kontakt@renaror.se (verifierad), låst till renaror.se och www. Nyckeln byts in av `extern/renaror/kopiera.mjs`, bara på domänen. Demon på bahkobyra.se/renaror/ har kvar demonyckeln.
-3. **DNS i One.com:** bara webbposterna ändras, till de värden Vercel visar för domänen. **MX och övriga mejlposter rörs inte** (kontakt@renaror.se).
+3. **DNS i One.com: klart.** Bara webbposterna ändras, till de värden Vercel visar för domänen. **MX och övriga mejlposter rörs inte** (kontakt@renaror.se).
 4. **Efter bytet:** kolla startsidan, en tjänstesida, en gammal adress (`/prislista/`) och skicka ett testformulär. Lägg till sajten i Search Console och skicka in `sitemap.xml`.
 
 ## Gamla adresser

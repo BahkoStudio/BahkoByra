@@ -1,5 +1,8 @@
 # Veckorapport till GD Måleri Sthlm AB
 
+> **Används inte längre som veckorapport.** Sedan 2026-11-30 får kunderna bara månadsrapport, se
+> `2-kunder/rapporter/SOP.md`. Skripten finns kvar och hämtar siffrorna en vecka i taget.
+
 Varje söndag får GD en PDF på en sida med tre saker: besök på gdmaleri.se, förfrågningar
 (formulär, telefonklick, bokningsklick, mejlklick) och Google-statistik (klick, visningar,
 sökord från Search Console). Allt jämförs med veckan före.

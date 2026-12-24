@@ -9,8 +9,8 @@ det bara:
 | `extern/hg/` | `hg-maskinentreprenad` | `web/app/(demo)/hg/` + `web/public/hg/` |
 | `extern/rolssons/` | `rolssons-maleri` | `web/app/(demo)/rolssons/` + `web/public/rolssons/` |
 | `extern/gdmaleri/` | `gdmaleri` | `web/app/(demo)/gdmaleri/` (alla sex sidorna) + `web/public/gdmaleri/` — **kundsajt på gdmaleri.se** |
-| `extern/bromma/` | `bromma` (skapas av Mathias) | `web/app/(demo)/bromma/` (fem sidor) + `web/public/bromma/` + ikoner och `llms.txt` ur den gamla sajten: **kundsajt på brommatradgardsservice.se** |
-| `extern/renaror/` | `renaror` (skapas av Mathias) | `web/app/(demo)/renaror/` (startsidan + `[sida]`) + `web/public/renaror/`: **kundsajt på renaror.se**, se `2-kunder/kunder/renaror/hemsida.md` |
+| `extern/bromma/` | `bromma` | `web/app/(demo)/bromma/` (fem sidor) + `web/public/bromma/` + ikoner och `llms.txt` ur den gamla sajten: **kundsajt på brommatradgardsservice.se** |
+| `extern/renaror/` | `renaror` | `web/app/(demo)/renaror/` (startsidan + `[sida]`) + `web/public/renaror/`: **kundsajt på renaror.se**, se `2-kunder/kunder/renaror/hemsida.md` |
 
 **Här finns ingen egen kopia av sidan.** `kopiera.mjs` körs före varje bygge och
 hämtar demomallen (`web/app/(demo)/_mall/`), kundens `page.js` och kundens media
