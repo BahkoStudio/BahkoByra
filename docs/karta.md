@@ -68,7 +68,7 @@ web/ ...................... 🔒 Vercel-projektet bahko-byra bygger HÄRIFRÅN
 │   ├── (sajt)/ ........... marknadssajten www.bahkobyra.se: startsidan, tjänster, case, nischsidor,
 │   │                        /demo, maskotens 404 ([...saknas] → not-found.js)
 │   ├── (demo)/ ........... 🔒⭐ ALLA kunddemos — mallen v3 i _mall/DemoSida.js, en mapp per kund
-│   ├── komponenter/ ...... delat: Maskot.js (gesterna), MaskotScen.js (ögat), Portfolj.js,
+│   ├── komponenter/ ...... ⚠⚡ delat, går även till kundsajterna: Maskot.js (gesterna), MaskotScen.js (ögat), Portfolj.js,
 │   │                        StickyBokning.js, Rorelse.js (avslöjningarna), DemoFormular.js, DemoFragor.js
 │   └── data.js ........... priser, garantitext, vanliga frågor
 ├── public/

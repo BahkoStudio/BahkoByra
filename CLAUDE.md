@@ -16,7 +16,7 @@ stödja det.**
 
 | Innan du | Varför |
 |---|---|
-| **pushar, mergear eller deployar** | Vercel-taket delas av åtta projekt på det här repot (fem av dem bygger bara när deras egna filer ändrats). Varje push+merge kostar flera deploys, och när taket är nått kan kundsajterna inte uppdateras på ett dygn. Batcha allt i EN pull request. |
+| **pushar, mergear eller deployar** | Vercel-taket delas av åtta projekt på det här repot (de fem i `extern/` hoppar oftast över bygget när varken deras egna eller de delade filerna ändrats, men en ny gren bygger ändå gdmaleri, bromma och renaror). Varje push+merge kostar flera deploys, och när taket är nått kan kundsajterna inte uppdateras på ett dygn. Batcha allt i EN pull request. |
 | **kör något som drar över 100 credits** | Under 100 kör jag på — en AI-bakgrund kostar 2–5. Över 100 frågar jag: en reel ligger på ~150. |
 | **raderar, flyttar eller döper om** | Läs 🔒 först. Radering loggas i `DELETIONS.md` samma session. |
 | **rör något med 🔒** | Kräver Mathias uttryckliga ja i den aktuella sessionen. |
@@ -82,7 +82,7 @@ Skrivbord/test/                     github.com/BahkoStudio/BahkoByra
 ├── web/ ...................... 🔒⚡ Vercel-projektet bahko-byra bygger HÄRIFRÅN
 │   ├── app/(sajt)/ ........... marknadssajten www.bahkobyra.se
 │   ├── app/(demo)/ ........... 🔒 ALLA kunddemos, mallen v3 i _mall/. ⚠ Även KÄLLAN till fem kundsajter
-│   ├── app/komponenter/ ...... delade delar (maskoten, formulären, portföljen)
+│   ├── app/komponenter/ ...... ⚠⚡ delade delar (maskoten, formulären, portföljen), går även till kundsajterna
 │   ├── public/cloud/ ......... 🔒 statiska demos, varje mapp = en länk i någons inkorg
 │   │   └── os-4337c997e7/ .... kommandocentralen (Bahko OS), se docs/bahko_os.md
 │   ├── public/crm-f2822a6f3a/  dashboarden + atagande.json
@@ -128,6 +128,8 @@ Den vanligaste fällan. Åtta projekt bygger DET HÄR repot och delar bara **rot
 
 ⚠ **Fem kundsajter hämtas ur `web/app/(demo)/`:** gdmaleri, bromma, renaror, kakel0413 och
 proffsmaskiner. En ändring där, eller i mallen `_mall/`, går live på kundens domän vid push till main.
+Detsamma gäller den delade koden: `web/app/komponenter/`, `web/app/formular.js`, `web/app/typsnitt/` och
+`(demo)/gdmaleri/_gd.js` (den sista går även till Bromma och Rena Rör).
 
 ⚠ **Mayka's Kitchen byggs INTE ur det här repot.** Vercel-projektet `mayka` bygger
 `BahkoStudio/MaykaKitchen` (gren `main`, mappen `.claude/skills/video-to-website/maykas/site`).
@@ -195,8 +197,8 @@ aldrig ta ner en kundsajt. Engelskspråkig publik: **manus skrivs på engelska**
 - **Kanalregler.md går före allt annat om kanalen**, sedan Manusregler.md, sedan `youtube.md`.
 - **Paketet först:** ämne, titel och miniatyr godkänns av Mathias innan manus skrivs eller credits används.
 - **Påhittade djurfakta är oacceptabla**, i text och i bild. Osäker: skriv om så siffran inte behövs.
-- **Modellera aldrig genom att kopiera.** Kontrollen av en vald idé (Grinden) står i
-  `3-beast-of-ages/ideer/README.md`.
+- **En vald idé går ALLTID genom Grinden innan manus skrivs** (`3-beast-of-ages/ideer/README.md`).
+  Modellera aldrig genom att kopiera.
 
 ## Regler som gäller alltid
 

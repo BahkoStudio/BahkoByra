@@ -23,10 +23,12 @@ redan tagit ner bahkobyra.se en gång var — det är därför de står här.
 - **`web/public/cloud/` + `web/app/(demo)/`** — varje mapp är en länk som ligger i någons inkorg.
   De 8 frysta (`alfredallservice`, `asmar`, `bygg`, `kmctransport`, `osterlunds`,
   `pizzeriamatstugan`, `tryggbyggservice`, `vajjebygg`) rörs inte alls; övriga får förbättras på
-  beställning men aldrig raderas eller brytas. (`asmar` flyttade 2026-10-29 till `web/app/(demo)/asmar/`,
-  den gamla länken pekas om i `next.config.mjs`.)
+  beställning men aldrig raderas eller brytas. (`osterlunds` (2026-08-31) och `asmar` (2026-10-29) visas nu
+  från `web/app/(demo)/`, de gamla länkarna pekas om i `next.config.mjs`.)
   ⚠ Mapparna `gdmaleri`, `bromma`, `renaror`, `kakel0413` och `proffsmaskiner` i `web/app/(demo)/`,
   och mallen `_mall/`, är också KÄLLAN till de kundsajterna. En ändring där går live på kundens domän.
+  ⚠ Samma sak gäller den delade koden: `web/app/komponenter/`, `web/app/formular.js`, `web/app/typsnitt/`
+  och `(demo)/gdmaleri/_gd.js`. `extern/<kund>/kopiera.mjs` hämtar den till kundsajterna vid bygget.
 - **localStorage-nycklarna `bb_crm_v2` + `bahko_sop_dagslogg_v1`** — bryts kontraktet tappar
   Mathias sin CRM-data och sina dagsloggar.
 - **`web/next.config.mjs` + `web/vercel.json`** — styr vad bahkobyra.se OCH bahkobyra.cloud

@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Live-URL | https://proffsmaskiner.se (**efter DNS-bytet**, se nedan). Tills dess: https://www.bahkobyra.se/proffsmaskiner/ |
+| Live-URL | https://proffsmaskiner.se (live, kontrollerat 2026-12-24) |
 | Gamla sajten | WordPress/Elementor byggd av Weblab, på 142.93.225.191 (nginx) |
 | Källkod (i detta repo) | `web/app/(demo)/proffsmaskiner/` (en sida) och `web/public/proffsmaskiner/media/` |
 | Kunddomänen | serveras av **samma Vercel-projekt** (`bahko-byra`) via `web/middleware.js`, som kakel0413.se |
@@ -23,7 +23,10 @@ webbhotell). Domänen är med stor sannolikhet registrerad hos Crossnet; bekräf
 på hans domänfaktura) eller via Internetstiftelsens domänsök. Webbplatsen ligger på en annan
 server (142.93.225.191, nginx), troligen Weblabs. Mejlen går via Microsoft 365.
 
-## Så går sidan live (Mathias i Vercel, Peter eller Crossnet i DNS)
+## Så gick sidan live (Mathias i Vercel, Peter eller Crossnet i DNS)
+
+Domänen visar den nya sajten (kontrollerat 2026-12-24). Stegen står kvar som facit.
+
 1. Vercel → projektet `bahko-byra` → Settings → Domains → lägg till `proffsmaskiner.se` och
    `www.proffsmaskiner.se` (www → redirect 308 till apex). Vercel visar vilka DNS-poster som krävs.
 2. DNS hos Crossnet (Peter loggar in, eller ger Mathias inloggning):

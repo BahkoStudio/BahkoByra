@@ -12,5 +12,5 @@ Byråns egen säljmotor: hitta leads, nå dem, boka samtal, skicka demo.
 | `competitor_analysis.md` | Konkurrensanalys inför ett samtal |
 | `leads/` | En fil per lead + `demolankar.md`, index över ALLA demosajter |
 
-**Pipelinen** (vem som ska ringas när) bor i Notion-CRM:et och i dashboarden
-`web/public/crm-f2822a6f3a/`, inte i markdown här.
+**Pipelinen** (vem som ska ringas när) bor i Notion-CRM:et, inte i markdown här. Dashboarden
+`web/public/crm-f2822a6f3a/` är ett arbetsverktyg med egen sparad data (`bb_crm_v2`, låst, se `docs/heligt.md`).

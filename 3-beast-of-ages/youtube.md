@@ -9,7 +9,9 @@
 >    pungvarg, val, dodo, moa, björn). Ett okänt djur får vara överraskningen, aldrig kroken.
 > 3. **Tre miniatyrer per video** till Test & Compare, en egen bildidé var: mörkröd och svart suddig bakgrund, ljust
 >    belyst djur, vita lysande ögon, inget blod, typsnittet Anton. Texten avslöjar inte svaret på titeln.
-> 4. **Samma ord i bild, titel och röst.**
+>    Är videon animerad ska miniatyrerna vara tecknade i samma stil (2026-12-24).
+> 4. **Samma ord i bild, titel och röst:** det som står på bilden, och djuret på den, ska höras i videon. Titel och
+>    miniatyr görs som tre par, och titeln upprepar inte ord som står på miniatyren (2026-12-21).
 > 5. **Minst fem dagar mellan långa videor**, och bara en sak ändras mot förra videon.
 > 6. **Mät efter 48 timmar i Studio.** Över 5 % klick: gör en till i samma form direkt. Under 4 %: byt miniatyr eller
 >    titel innan nästa video. Det som inte slår upprepas inte en tredje gång.

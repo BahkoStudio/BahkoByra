@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Live-URL | https://maykaskitchen.se |
+| Live-URL | https://maykagulo.se (maykaskitchen.se skickar vidare dit, kontrollerat 2026-12-24) |
 | Redigeringskälla (detta repo) | `bahkobyra/cloud/maykaskitchen/` — **ändra alltid här** |
 | Serveras av | Vercel-projektet `mayka`, ur repot `BahkoStudio/MaykaKitchen` (gren `main`) |
 | Sökväg i det repot | `.claude/skills/video-to-website/maykas/site/` (satt via dess `vercel.json` → outputDirectory) |
