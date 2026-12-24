@@ -23,8 +23,7 @@
 > 10. **Verktyg och längd** (Mathias 2026-12-18 till 12-24): röst Lumenon v4, film Muse Video 2, bild Nano Banana 3,
 >     samma bild eller klipp högst tre gånger, videon över 8 minuter.
 >
-> Ämnet: Mathias beslutade 2026-12-20 att wildlife är nischen. Det ska bekräftas och föras in i `Kanalregler.md`,
-> fråga honom vid tvekan.
+> Ämnet: wildlife är nischen, en subnisch i taget (Mathias 2026-12-20, bekräftat 2026-12-24). Står i `Kanalregler.md`.
 
 YouTube-kanal. **Inte** en Bahko Byrå-kund — eget projekt, egen publik, egna regler.
 Ligger här för att materialet annars hamnar i en temporär sessionsmapp och försvinner.

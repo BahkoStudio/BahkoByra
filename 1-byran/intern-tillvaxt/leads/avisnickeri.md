@@ -63,7 +63,7 @@ Palett ur logotypen: svart `mork #0B0B0C`, röd `accent #D0121E` (vit text 5,5:1
 >
 > Jag har byggt ett kostnadsfritt förslag på hemsida åt Avisnickeri.ab med era egna bilder på bastun, köket och altanen: bahkobyra.se/avisnickeri/
 >
-> En trädgårdsfirma i Bromma som vi byggt åt blev nummer ett på Google och hos ChatGPT och har fått 35+ förfrågningar via hemsidan på två månader, och vi bygger även åt en målare i Jönköping och en restaurang. Vill ni se den skarpt?
+> En trädgårdsfirma i Bromma som vi byggt åt blev nummer ett på Google och hos ChatGPT och har fått 40+ förfrågningar via hemsidan inom 3 månader, och vi bygger även åt en målare i Jönköping och en restaurang. Vill ni se den skarpt?
 >
 > Vänliga hälsningar
 > Mathias Bahko

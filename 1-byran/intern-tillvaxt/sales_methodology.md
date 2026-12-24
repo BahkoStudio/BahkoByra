@@ -45,7 +45,7 @@ Fullständig mening (så här sägs den i samtalet):
 > synligheten på Google, bygga trovärdighet, göra kontaktvägen enkel och direkt, och följa upp
 > automatiskt.
 
-Lova aldrig ett procenttal eller en siffra. Brommas belagda bevis är plats 1 på Google och först i ChatGPT (rapport 1, 30 juli 2026) och 35+ förfrågningar via hemsidan på två månader. Hitta aldrig på andra siffror.
+Lova aldrig ett procenttal eller en siffra. Brommas belagda bevis är plats 1 på Google och först i ChatGPT (rapport 1, 30 juli 2026) och 40+ förfrågningar via hemsidan inom 3 månader. Hitta aldrig på andra siffror.
 
 ---
 
@@ -83,7 +83,7 @@ som helst, och kunden äger sidan och domänen. Har avtalet en garanti gäller a
 
 **Google-regeln:** Google-ranking nämns i **säljsamtalet** (mekanismen i värderamen) och på
 `www.bahkobyra.se`. **Undantag (Mathias 2026-09-11): i Instagram-DM får lösningen beskrivas som
-"toppar Google" och Bromma-beviset (nummer ett på Google och först hos ChatGPT, 35+ förfrågningar via hemsidan på två månader) användas**, se `1-byran/content/dm/oppnare.md`. Kalla samtal, mejl-outreach
+"toppar Google" och Bromma-beviset (nummer ett på Google och först hos ChatGPT, 40+ förfrågningar via hemsidan inom 3 månader) användas**, se `1-byran/content/dm/oppnare.md`. Kalla samtal, mejl-outreach
 och reels säljer fortfarande hemsidor och fler kundförfrågningar utan SEO-ord.
 
 Varje bra offer är fortfarande:
@@ -290,7 +290,7 @@ städfirma. Klinik-nischen avvecklad 2026-07-28.
 | Kund | Bransch, ort | Vad vi säger |
 |---|---|---|
 | Smålands Måleri | måleri, Jönköping | "en målare i Jönköping" |
-| Bromma Trädgårdsservice | trädgård och mark, Stockholm | "en trädgårdsfirma i Stockholm: nummer ett på Google och först hos ChatGPT, och 35+ förfrågningar via hemsidan på två månader" (Google/ChatGPT: skärmbilder i rapport 1, 30 juli 2026; förfrågningarna: 35+ på två månader, bekräftat av Mathias 2026-10-17.) |
+| Bromma Trädgårdsservice | trädgård och mark, Stockholm | "en trädgårdsfirma i Stockholm: nummer ett på Google och först hos ChatGPT, och 40+ förfrågningar via hemsidan inom 3 månader" (Google/ChatGPT: skärmbilder i rapport 1, 30 juli 2026; förfrågningarna: 40+ inom 3 månader, bekräftat av Mathias 2026-12-24, ersätter 35+.) |
 | Mayka's Kitchen | restaurang och catering | "en restaurang" |
 
 Inga andra siffror. Inga påhittade kunder. Demos (GRANIT, Vajje, Asmar, Österlunds) kallas demos.

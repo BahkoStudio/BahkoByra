@@ -11,7 +11,7 @@
 | Telefon / e-post | 08-545 899 90 · info@proffsmaskiner.se |
 | Kontaktperson | Peter |
 | Kund sedan | 2026-10-28 (avtal 2026-10-06) |
-| Pris | 15 000 kr ex moms i två delar (7 500 vid start, 7 500 + första månaden 3 500 när sidan är live) + 3 500 kr/mån SEO och underhåll, utan bindningstid. Fakturor via Stripe, 7 dagar. |
+| Pris | Står i avtalet: OneDrive, 1 Bahko Byrå, Kunder, Proffsmaskiner, Avtal |
 | E-post hos kunden | Microsoft 365 (MX `proffsmaskiner-se.mail.protection.outlook.com`) — **får inte brytas vid DNS-bytet** |
 | Formulär | `DemoFormular` med `KUND_NYCKEL` i page.js. TOM tills Peter verifierat en egen Web3Forms-nyckel för info@proffsmaskiner.se; tills dess landar förfrågningarna hos mathias@bahkobyra.se (demonyckeln) |
 
@@ -37,7 +37,7 @@ Domänen visar den nya sajten (kontrollerat 2026-12-24). Stegen står kvar som f
 4. Kontrollera https://proffsmaskiner.se/ i mobilen: sidan, formuläret, robots.txt och sitemap.xml.
    Gamla adresser (`/om-oss/`, `/maskiner/`, `/kontakt/`, `/hyra-snoskoter/`) ska ge 301 till startsidan.
 5. Byt `url` i `web/app/portfolj.js` till `https://proffsmaskiner.se/` och skicka faktura 2
-   (7 500 + 3 500 kr ex moms) samma dag.
+   (beloppen står i avtalet) samma dag.
 6. Google Search Console: lägg till proffsmaskiner.se (DNS- eller fil-verifiering), skicka in sitemap.
 
 ## Snöskotrarna

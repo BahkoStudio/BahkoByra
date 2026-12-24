@@ -59,7 +59,7 @@ Färgerna ur logotypen: svart-vitt med logotypens röda `#D80E22` som accent (vi
 >
 > Jag har byggt ett kostnadsfritt förslag på ny hemsida åt ROOS BYGG med era egna bilder från takbytet och ishallsförrådet åt Kvarnsveden Hockey: bahkobyra.se/roosbygg/
 >
-> En trädgårdsfirma i Stockholm som vi byggt åt blev nummer ett på Google och hos ChatGPT och har fått 35+ förfrågningar via hemsidan på två månader, och vi bygger även åt en målare i Jönköping och en restaurang. Vill ni se den skarpt?
+> En trädgårdsfirma i Stockholm som vi byggt åt blev nummer ett på Google och hos ChatGPT och har fått 40+ förfrågningar via hemsidan inom 3 månader, och vi bygger även åt en målare i Jönköping och en restaurang. Vill ni se den skarpt?
 >
 > Vänliga hälsningar
 > Mathias Bahko
