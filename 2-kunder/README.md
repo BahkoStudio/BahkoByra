@@ -8,7 +8,7 @@ vad den betalar för.
 
 ```
  JA ──► 1 Onboarding & avtal ──► 2 Bygge ──► 3 Löpande leverans ──► 4 Rapport ──► 5 Retention & uppsälj
-        (dag 0–2)                (7 dagar    (varje månad)          (vecka/månad)  (dag 30, månad 3, 6, 12)
+        (dag 0–2)                (7 dagar    (varje månad)          (varje månad)  (dag 30, månad 3, 6, 12)
                                  från betalning)
                                                     ▲                                    │
                                                     └────────────────────────────────────┘

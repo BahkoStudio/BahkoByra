@@ -10,7 +10,8 @@ offer i outreach.
 | Kontrollera om en SEO-åtgärd fungerar eller är en myt | skillen `/optimering-general` (sajten) och `/optimering-local` (Google-profilen) |
 | Lokal SEO-metoden (källdokument) | `reference/Local_SEO_Workflow.pdf` |
 | Varje kunds underlag | `2-kunder/kunder/<kund>/seo-geo-aeo.md` |
-| Veckorapport med Google-siffror (GD Måleri) | `tools/gd-rapport/` |
+| Kundernas månadsrapport | `2-kunder/rapporter/SOP.md` |
+| Google-siffror till GD Måleri, en vecka i taget | `tools/gd-rapport/` |
 
 **Garantin får stå i text, inga andra löften om placering** (Mathias 2026-12-22). Garantin:
 första sidan på Google inom 90 dagar med Google-tillägget, på de lokala sökord vi skriftligt

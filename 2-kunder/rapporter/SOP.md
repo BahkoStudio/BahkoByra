@@ -8,11 +8,12 @@
 | Kund | Rapport | Dag | Hur |
 |---|---|---|---|
 | Bromma Trädgårdsservice | Veckorapport, 2 sidor PDF. **Sista rapporten 2026-10-18** (rapport 12, täcker v41–v42), samarbetet slutar efter vecka 42 | Söndag | Mallen är `rapport10-bromma.html` i `OneDrive/1 Bahko Byrå/Kunder/Bromma Trädgårdsservice/Rapporter/HTML-källor/` (med teaserbilderna bredvid). Edge till PDF, till Drive "05 Rapporter och planer" |
-| GD Måleri | Veckorapport, 1 sida PDF | Söndag | `node tools/gd-rapport/hamta.mjs` och `bygg.mjs`, se `tools/gd-rapport/README.md` |
+| Proffsmaskiner, GD Måleri, Bromma, Kakel 0413, Rena Rör | **Månadsrapport**, varje månad, utan undantag (Mathias 2026-11-30: bara månadsrapporter, och 2026-12-21). Bromma får månadsrapport sedan veckorapporterna slutade | Slutet av månaden | Mallar och skript ligger i `OneDrive/1 Bahko Byrå/Kunder/GD Måleri/Rapporter/_verktyg manadsrapport/`. `tools/gd-rapport/` hämtar GD:s siffror en vecka i taget och är byggt för den gamla veckorapporten |
 | Ny kund med månadsavgift | Månadsrapport, 1 sida PDF | Första vardagen i månaden | GD-verktyget är byggt bara för GD. Det måste först göras generellt (kunden som parameter), annars görs månadsrapporten för hand |
 
-Varje rapportdag ligger i `web/public/crm-f2822a6f3a/atagande.json`, så dashboarden varnar
-när en rapport förfaller.
+Varje rapportdag ska ligga i `web/public/crm-f2822a6f3a/atagande.json`, så dashboarden varnar
+när en rapport förfaller. ⚠ Läget 2026-12-24: där står fortfarande GD Måleris gamla veckorapport, och
+månadsrapporterna saknas.
 
 ## Vad en rapport alltid innehåller
 
