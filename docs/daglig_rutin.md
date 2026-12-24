@@ -8,19 +8,22 @@ taket: sväller den, ryker den — precis som reels-kravet gjorde v34.
 
 1. **Kommentarer (2 min):** svara ALLA kommentarer på gårdagens inlägg.
    Alltid med en motfråga — det dubblar tråden och signalen.
-2. **DEMO-DM (5 min):** sök "DEMO" i DM-inkorgen. Kör förstasvaret
-   (mall i `.claude/skills/instagram-engine/templates.md`): tacka + EN binär
-   kvalificeringsfråga + "demo inom 48 timmar". Logga leadet i CRM:et
-   med källa = post.
+2. **DEMO (5 min):** sök "DEMO" i kommentarerna och DM-inkorgen. Tacka och skicka
+   länken till bahkobyra.se/demo (sedan 2026-12-16, formuläret ställer frågorna).
+   Logga leadet i CRM:et med källa = post.
 3. **Story (3 min):** posta dagens story ur veckans förproducerade pack.
 4. **Pipeline-touch (5 min):** öppna CRM:ets "Dagens uppföljningar"
    (nextAction <= idag) och gör EN touch.
 
 ## Fästad kommentar (görs vid publicering, inte i rutinen)
 
-Varje nytt inlägg får en fäst kommentar från @bahkobyra1:
+Varje nytt inlägg får en fäst kommentar från @jm.bahko:
 "Vill du se hur det här skulle se ut för din firma? DM:a DEMO."
 Säljet bor i kommentarsfältet — 8-av-10-regeln i flödet bryts inte.
+
+Reglerna för reels och uppmaningen i slutet står i `REGLER.md` (OneDrive, se `CLAUDE.md`) och
+vinner över den här filen. Från 4 till 17 januari 2027 pågår ett prov där DEMO bara står i
+bildtexten på kundreels.
 
 ## Kraschvecka (sjuk, stor kundleverans, livet)
 

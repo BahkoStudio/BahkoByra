@@ -53,7 +53,9 @@ från bahkobyra.cloud (samma /cloud/-rewrite serverar båda värdarna).
   Instagram, YouTube, LinkedIn. Detta ersätter IG-loggen i Google Sheet V1
   (Mathias beslut 2026-08-27). Målet är 3 inkommande DEMO per vecka,
   **summerat över de tre kanalerna**, inte bara Instagrams DM-fält.
-- **IG-veckocadence (beslut 2026-08-27):** 2 maskotreels (/bahko-reel) +
+- **IG-takten är ersatt 2026-12-14:** 7 reels i veckan, karusell ibland, enligt `REGLER.md` (OneDrive,
+  se `CLAUDE.md`). OS:ets veckoschema visar fortfarande den gamla takten.
+  Den gamla (beslut 2026-08-27): 2 maskotreels (/bahko-reel) +
   2 karuseller (/ig-karusell — `/instagram-engine` är projektlokal och syns
   bara i den här sessionen, /ig-karusell är den globala som alltid går att
   köra) + 1 bildkort + 1 ansiktspost (/famous-reel-editor) + dagliga stories.
@@ -70,7 +72,10 @@ från bahkobyra.cloud (samma /cloud/-rewrite serverar båda värdarna).
 ## Regler för agenter
 
 1. Spelvärldens **kanalmatris är copy-lag**: Google-löften ENDAST på
-   bahkobyra.se/offert, garantin aldrig i IG-poster, pris endast i offert.
+   bahkobyra.se/offert, pris endast i offert.
+   **Ändrat 2026-12-22:** garantin får sägas även i IG-poster, alltid med villkoren
+   (se `CLAUDE.md`). Inga andra löften om placering. Matrisen i OS:et är inte uppdaterad än, och
+   priset där är gammalt: priserna står i `web/app/data.js`.
 2. Manus-modulen äger all kopierbar text — dubbleras aldrig i andra moduler
    eller dokument; ändras texten, ändras den där.
 3. Nya moduler byggs i samma fil, samma BLAD-mönster, och kvalitetssäkras
