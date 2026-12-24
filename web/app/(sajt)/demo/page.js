@@ -40,7 +40,7 @@ export default function Demo() {
             ))}
           </ol>
           <p className={styles.bevis}>
-            En trädgårdsfirma i Stockholm fick 40+ förfrågningar via sin nya hemsida inom 3 månader.
+            En trädgårdsfirma i Stockholm fick 35+ förfrågningar via sin nya hemsida på tre månader.
           </p>
           <p className={kontaktStil.direkt}>
             Hellre prata direkt? Ring <a href="tel:+46762540951">076-254 09 51</a>.

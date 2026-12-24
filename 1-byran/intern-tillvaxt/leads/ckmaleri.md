@@ -50,6 +50,6 @@ Liggande 1920×1080 och stående 720×1280 beskurna ur samma 1:1-klipp. Varför-
 
 ## DM-utkast (skickas inte utan Mathias)
 
-> Hejsan! Jag gjorde ett kostnadsfritt förslag på hemsida åt er med era egna golvjobb och era omdömen från Servicefinder: [länk]. Vi bygger hemsidor åt lokala företag från Jönköping/Huskvarna, och för Bromma Trädgårdsservice gav sidan 40+ förfrågningar inom 3 månader, vill du att jag visar hur den kan bli er?
+> Hejsan! Jag gjorde ett kostnadsfritt förslag på hemsida åt er med era egna golvjobb och era omdömen från Servicefinder: [länk]. Vi bygger hemsidor åt lokala företag från Jönköping/Huskvarna, och för Bromma Trädgårdsservice gav sidan 35+ förfrågningar på tre månader, vill du att jag visar hur den kan bli er?
 >
 > Vänliga hälsningar / Mathias Bahko

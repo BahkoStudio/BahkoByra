@@ -210,7 +210,7 @@ export default async function Tjanst({ params }) {
               <h2>Bromma Trädgårdsservice låg etta på Google.</h2>
               <p className="lede" style={{ marginTop: '1rem' }}>
                 Den 30 juli 2026 låg de först i Googles platslista på &quot;trädgårdsservice i Stockholm&quot;, före en
-                firma med 117 omdömen. På två månader kom 35+ förfrågningar via hemsidan.
+                firma med 117 omdömen. På tre månader kom 35+ förfrågningar via hemsidan.
               </p>
               <Link href="/case/#bromma" className="btn btn-sekundar" style={{ marginTop: '1.4rem' }}>
                 Läs mer om dem
