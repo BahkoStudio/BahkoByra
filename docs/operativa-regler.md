@@ -45,10 +45,10 @@ Cadence: `1-byran/intern-tillvaxt/outreach_cadence.md`. IG: `1-byran/content/ins
 
 ### Offer-stegen (lokala företag, kärnan bygg & hantverk, alla kanaler)
 
-| | Lokala företag (Instagram @bahkobyra1, cold email/call/LinkedIn/IRL) |
+| | Lokala företag (Instagram @jm.bahko, cold email/call/LinkedIn/IRL) |
 |--|----------------------------------------------------------------|
 | Front (gratis) | Gratis hemsideförslag (utkast, ev. 2-min Loom) |
-| Core (betalt) | Hemsida engångs (12 000 kr ex moms) |
+| Core (betalt) | Hemsida engångs (priserna står i `web/app/data.js`) |
 | Uppsell | Löpande optimering / motion design efter levererad sajt |
 
 - **Offer-regel (struktur v2, 2026-09-11):** Outcome (fler kundförfrågningar via hemsidan,
@@ -113,14 +113,36 @@ en sammanfattning, inte en andra sanning.
   popup och content — animerad i lager med gesterna master / vinkar / pekar / undersoker / dansar
   (`web/app/komponenter/Maskot.js`), källa `tools/assets/mascot-sheet.png`.
 - **Allt genererat** (märke, lockups, favicon, apple-ikon, maskotlager) byggs med
-  `python3 tools/assets/build_mascot.py`. Rör aldrig de genererade filerna för hand.
+  `python tools/assets/build_mascot.py` (`python3` i molnet). Rör aldrig de genererade filerna för hand.
 - **Palett:** bas `#0A1628`, yta `#13233F`, text vit / `#94A7BF`, accent `#10B981` / `#34D399`.
   Ljusa ytor `#F8FAFC` med accent-text `#047857`.
 - **Knappar:** smaragd yta med marinblå text. ALDRIG vit text på smaragd (2,54:1, underkänd
   kontrast).
 - **Typografi:** Outfit rakt igenom.
 - **Utfasat:** guld, cream och Cormorant Garamond finns bara kvar i frysta historiska byggen
-  (se Heligt-listan i `CLAUDE.md`). Använd dem aldrig i nytt material.
+  (se `docs/heligt.md`). Använd dem aldrig i nytt material.
+
+---
+
+## ⚠ Fällor i sajtkoden
+
+Flyttade hit ur `CLAUDE.md` 2026-12-24.
+
+- **`scroll-cinematic`** — AVVECKLAD 2026-08-21; skillen är bara ett stubbkort som pekar på
+  `hemsidor`. De statiska demoerna i `web/public/cloud/` lever kvar (🔒). Rör du en av dem:
+  inline `<script>` får aldrig ha `defer`, och biblioteksflaggor måste mätas efter att de
+  deferrade CDN-scripten körts, annars dör animationslagret tyst. `cloud/bygg` = GAMLA varumärket.
+- **`hemsidor`** — noll egen klient-JS, mallen v3 (ljus) i `_mall/`. Ändra ALDRIG mallen inne i
+  en kunds fil — ändras den, ändras den i `_mall/` och QA:n körs om. Video `seedance_2_5`.
+- **Marknadssajtens första skärm** — får aldrig byta markup eller höjd mellan server och klient, det
+  var hoppet Mathias såg 2026-09-02. Hero-texten ska synas direkt utan JavaScript (2026-11-17). Heron är sedan
+  2026-10-23 text och kalkyl. Den gamla film-heron (`HeroBygge.js`: servern renderar första
+  bildrutan, klienten väljer canvas, video eller stillbild efter laddning) ligger kvar men används inte.
+- **`demo-recopy`** — avvecklad 2026-08-21, `hemsidor` har ett återbruksläge. Ersätts en gammal
+  `/cloud/`-demo läggs redirect i `next.config.mjs` (🔒) så skickade länkar aldrig bryts.
+- **`motion-design`** — eget varumärke och uppsell, ALDRIG som front offer.
+
+Fällor som bara gäller Mathias dator bor i `CLAUDE.local.md`.
 
 ---
 
