@@ -23,6 +23,7 @@ Detaljer, schema-mallar och full evidenstabell: [reference.md](../optimering-gen
 2. **Ange evidensgrad.** Dokumenterat (Google/schema.org säger det), Sannolikt (flera oberoende mätningar), Rapporterat (SOP:en eller branschen har sett det, ingen dokumentation), Spekulation, Fel. Säg aldrig "ger 30 % mer trafik" utan mätning.
 3. **Blockerare före finlir.** Fel domän, noindex, fel canonical eller innehåll som bara finns i JavaScript gör allt annat preliminärt. Kolla först.
 4. **Vi ändrar aldrig något i kundens konton utan att Mathias sett listan.** Ändringar i Google-profilen görs av Cowork med ett skrivet uppdrag (se Del B, "Cowork-uppdrag").
+5. **All text som en kund eller besökare ska läsa** (sidor, title och meta, Google-profilen, rapporter, mejl) skrivs efter [skriv-som-en-manniska.md](../design-loop/references/skriv-som-en-manniska.md). Läs avsnitt 1, 2 och rätt format i 4 innan du skriver, och gå igenom checklistan i 7 innan du lämnar över. Sökorden, sidans delar och vad som får påstås styrs av den här skillen.
 
 ---
 
@@ -125,7 +126,7 @@ Lista:
 Prompt för beskrivningarna:
 
 ```
-Skriv en tjänstebeskrivning på svenska för varje tjänst i den här topp 20-listan. Varje beskrivning högst 300 tecken. Hitta inte på priser, år, siffror eller garantier som inte står här: [FAKTA OM KUNDEN].
+Skriv en tjänstebeskrivning på svenska för varje tjänst i den här topp 20-listan. Varje beskrivning högst 300 tecken: vad firman gör, var, och en sak som bara den här firman säger. Korta raka meningar, olika långa, så som ägaren skulle säga det. Inga tankstreck. Hitta inte på priser, år, siffror eller garantier som inte står här: [FAKTA OM KUNDEN].
 [KLISTRA IN TOPP 20]
 ```
 

@@ -29,6 +29,7 @@ Evidenstabell och källor: [reference.md](../optimering-general/reference.md) i 
 2. **Ange evidensgrad.** Dokumenterat, Sannolikt, Rapporterat, Spekulation, Fel. AI-mätning är svag: säg det.
 3. **Sälj att bli rekommenderad, inte trafik.** AI-sökning är liten för trafik och större för beslut.
 4. **Där Del B säger något annat än Del A gäller Del B.**
+5. **All text som en kund eller besökare ska läsa** (sidor, title och meta, Google-profilen, rapporter, mejl) skrivs efter [skriv-som-en-manniska.md](../design-loop/references/skriv-som-en-manniska.md). Läs avsnitt 1, 2 och rätt format i 4 innan du skriver, och gå igenom checklistan i 7 innan du lämnar över. Sökorden, sidans delar och vad som får påstås styrs av den här skillen.
 
 ---
 

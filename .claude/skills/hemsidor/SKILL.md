@@ -114,18 +114,20 @@ Svartvit logotyp: en mättad färg ur yrket. Aldrig pastell, aldrig två accente
 
 Kopiera `$S/references/sida.js` till `web/app/(demo)/<kund>/page.js` och fyll i allt.
 
+**Läs först** [skriv-som-en-manniska.md](../design-loop/references/skriv-som-en-manniska.md): avsnitt 1, 2 och "Kundens hemsida" i 4. All text på sidan, i leadfilens meddelande och till kunden skrivs så.
+
 - **Börja med den bärande idén:** en mening som är sann för firman, skiljer den från andra och syns i Varför-filmen. Den blir `varfor.lead`. En sida utan idé har underkänts med "hela copyn är värdelös".
 - **Heron har ingen text** utöver logotyp, ort och två tjänster med ett ord var.
 - **En handling på hela sidan**, samma verb överallt. Välj det lättaste steget som firman själv erbjuder: hembesök före mätning, offert och köp. Skriver de inget om hembesök blir det "Begär offert".
 - **En Varför-punkt avstår försäljning** ("Räcker det att måla om sockeln säger vi det").
 - **Om oss** är deras historia med deras ord. `om.bevis` är tre ord, aldrig räknare.
 - Bildtexter säger vad som gjordes, 2 till 4 ord. `alt` beskriver bilden.
-- Vanlig svenska, du-tilltal, olika långa meningar, inga klyschor och inga rubriker som passar vilken firma som helst. Kolon hellre än tankstreck. Aldrig "Läs mer" eller "Skicka" på en knapp. Personligt varumärke: jag-form.
+- Inga rubriker som passar vilken firma som helst. Aldrig "Läs mer" eller "Skicka" på en knapp. Personligt varumärke: jag-form.
 - Formuläret sköter mallen. Skriv inget `formAction` och inget `mailto`. Testa det aldrig med ett riktigt inskick.
 
 ## 6. Kontrollera
 
-**Läs igenom alla texter mot VERIFIERAT först**, så att kontrollen bara behövs en gång. Kör den i bakgrunden och skriv leadfilen (steg 7) under tiden.
+**Läs igenom alla texter mot VERIFIERAT och checklistan i stilguiden (avsnitt 7) först**, så att kontrollen bara behövs en gång. Kör den i bakgrunden och skriv leadfilen (steg 7) under tiden.
 
 ```bash
 cd web && node $S/scripts/kolla.mjs <kund> <ja|nej|sajt> ["förbjudna|ord"]
