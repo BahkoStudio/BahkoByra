@@ -152,7 +152,7 @@ const data = {
       { q: 'Vilka tapeter sätter ni upp?', a: 'Papperstapet, non-woven och vinyltapet. Vi hjälper gärna till med valet, oavsett om du vill ha en enfärgad tapet eller ett mönster, och sätter upp den med mönsterpassning.' },
       { q: 'Kan ni måla resten av rummet i samma jobb?', a: <>Ja. Tak, lister, dörrar och de väggar som ska målas i stället för tapetseras tas med i samma offert. Läs mer om <a href="/gdmaleri/invandig-malning/">invändig målning i Stockholm</a>.</> },
       { q: 'När betalar jag?', a: 'Du får fakturan från GD Måleri Sthlm AB när arbetet är klart och vi har gått igenom resultatet tillsammans, ingen förskottsbetalning.' },
-      { q: 'Var arbetar ni?', a: 'I hela Stockholm. Senast målade GD Måleri Sthlm AB tak och väggar på 180 kvm i Södertälje, och innan dess rum i Nacka och Tyresö.' },
+      { q: 'Var arbetar ni?', a: <>I hela Stockholm. Senast målade GD Måleri Sthlm AB <a href="/gdmaleri/malare-sodertalje/">tak och väggar på 180 kvm i Södertälje</a>, och innan dess rum i Nacka och Tyresö.</> },
     ],
   },
 

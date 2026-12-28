@@ -64,7 +64,7 @@ const data = {
   tjanster: {
     eyebrow: 'Fasad i Bromma',
     rubrik: ['Bromma-fasaden,', 'från gavel till takfot'],
-    lead: 'Årets sista fasad blev ett hus i Bromma: 234 kvm väggar, vindskivor, takfot och fönsterkarmar. Samma genomgång gör vi på din villa, vare sig fasaden är av trä, puts, tegel eller plåt.',
+    lead: 'Sista fasaden 2026 blev ett hus i Bromma: 234 kvm väggar, vindskivor, takfot och fönsterkarmar. Samma genomgång gör vi på din villa, vare sig fasaden är av trä, puts, tegel eller plåt.',
     lattKort: true,
     kolumner: 3,
     kort: [

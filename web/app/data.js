@@ -120,7 +120,7 @@ export const TJANSTER = [
     relaterat: [
       { href: '/hemsida-for-malerifirma/', namn: 'Hemsida för målerifirma', kort: 'ROT rätt, era jobb som bevis och offert i mobilen.' },
       { href: '/hemsida-for-tradgardsfirma/', namn: 'Hemsida för trädgårdsfirma', kort: 'RUT per tjänst, egna tjänstesidor och ringknapp överallt.' },
-      { href: '/hemsida-for-snickare/', namn: 'Hemsida för snickare', kort: 'ROT 2026 rätt, jobben sorterade som kunden söker.' },
+      { href: '/hemsida-for-snickare/', namn: 'Hemsida för snickare', kort: 'ROT rätt, jobben sorterade som kunden söker.' },
       { href: '/hemsida-for-elektriker/', namn: 'Hemsida för elektriker', kort: 'Registreringen hos Elsäkerhetsverket synlig, akutnummer överst.' },
       { href: '/hemsida-for-rormokare/', namn: 'Hemsida för rörmokare', kort: 'Akutnumret först, Säker Vatten synligt, ROT rätt.' },
       { href: '/hemsida-for-byggfirma/', namn: 'Hemsida för byggfirma', kort: 'Projekten som egna sidor, ROT och fast pris i klartext.' },

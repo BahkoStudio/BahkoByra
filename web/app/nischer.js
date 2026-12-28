@@ -4,7 +4,8 @@
  * /hemsida-for-<yrke>/. Beviset är ärligt märkt: typ 'kund' (riktig leverans),
  * 'demo' (vår egen demo, ingen kund bakom) eller 'google' (vi sköter profilen,
  * inte sajten). Saknas en kund i branschen står det utskrivet i texten.
- * Fakta 2026: ROT 30 % av arbetskostnaden, max 50 000 kr per person och år
+ * Fakta, kollade 2026-12-28 (Skatteverkets sida anger inget årtal, kolla igen efter
+ * nyår): ROT 30 % av arbetskostnaden, max 50 000 kr per person och år
  * (Skatteverket); elinstallationsföretag ska vara registrerade hos
  * Elsäkerhetsverket (elsäkerhetslagen 2016:732); 14 dagars ångerrätt vid
  * distansköp (distansavtalslagen); Säker Vatten enligt branschorganisationen.
@@ -168,7 +169,7 @@ export const NISCHER = [
     },
     fragor: [
       { fraga: 'Vi har fullt med jobb via kontakter. Varför en hemsida?', svar: 'För att välja jobben i stället för att ta dem som kommer. Den som googlar "snickare" plus er ort och hittar en sida med riktiga altaner och tydligt ROT-besked ringer med ett konkret jobb, inte för att pruta.' },
-      { fraga: 'Hur mycket är rotavdraget 2026?', svar: '30 procent av arbetskostnaden, högst 50 000 kronor per person och år. Material och resor ingår inte, och bostaden ska vara äldre än fem år. Under 2025 var avdraget tillfälligt höjt, och många sajter har inte uppdaterat sin text. Vi skriver er mot Skatteverkets aktuella regler.' },
+      { fraga: 'Hur mycket är rotavdraget?', svar: 'Enligt Skatteverket den 28 december 2026: 30 procent av arbetskostnaden, högst 50 000 kronor per person och år. Material och resor ingår inte, och bostaden ska vara äldre än fem år. Under 2025 var avdraget tillfälligt höjt, och många sajter har inte uppdaterat sin text. Vi skriver er mot Skatteverkets aktuella regler.' },
       { fraga: 'Vad behöver ni från oss?', svar: 'Bilder från jobb ni gjort, vilka orter ni jobbar i och hur ni tar betalt. Texterna skriver vi. Ni äger sidan och domänen när den är klar.' },
       { fraga: 'Vad kostar en hemsida för en snickare?', svar: 'Bygget har ett fast pris ex moms: 10 000, 13 000 eller 25 000 kronor beroende på paket. Underhåll och grundläggande SEO (500 kronor i månaden) och Google-ranking (2 470 kronor i månaden) är valfria tillägg, båda utan bindningstid. Ni får ett exakt pris i det kostnadsfria förslaget innan ni bestämmer er.' },
     ],

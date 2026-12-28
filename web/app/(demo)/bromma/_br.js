@@ -57,6 +57,7 @@ export const navUndersida = {
 };
 
 export const GOOGLE = 'https://maps.google.com/?cid=3748114357443815533';
+const OMDOME = 'https://g.page/r/CW3o-lQm-gM0EBM/review';
 const G = (namn, kalla, text) => ({ namn, kalla, google: true, text });
 const E = (namn, kalla, text) => ({ namn, kalla, text });
 
@@ -109,24 +110,27 @@ export const bas = {
     ],
   },
 
+  /* 2026-12-28: raden påstod att bilderna var från egna jobb. Ursprunget är inte belagt,
+     så rubrik, lead, bildtexter och alt beskriver nu tjänsten och vad som syns, inte ett visst jobb.
+     Skriv inte "våra jobb", "före" eller "efter" här igen förrän Jens egna foton ligger i raden. */
   jobb: {
-    eyebrow: 'Våra jobb',
-    rubrik: ['Före och efter', 'på våra jobb'],
-    lead: 'Bilderna är från våra egna jobb i Storstockholm.',
+    eyebrow: 'Trädgård',
+    rubrik: ['Röjning, klippning', 'och löpande skötsel'],
+    lead: 'Röjning, gräsklippning, häckklippning och rabatter.',
     tid: '60s',
     rad1: [
-      { src: `${M}/fore-igenvuxen-tradgard.webp`, alt: 'Igenvuxen trädgård före arbetet', txt: 'Före: igenvuxen trädgård' },
-      { src: `${M}/f-fore-1.webp`, alt: 'Igenvuxen tomt sedd från ena hörnet', txt: 'Före röjningen' },
-      { src: `${M}/f-fore-4.webp`, alt: 'Högt gräs och sly på tomten', txt: 'Sly och högt gräs' },
-      { src: `${M}/f-fore-7.webp`, alt: 'Tomten innan arbetet börjar', txt: 'Innan vi börjar' },
+      { src: `${M}/fore-igenvuxen-tradgard.webp`, alt: 'Igenvuxen trädgård med högt gräs och vildvuxen häck', txt: 'Röjning av igenvuxen tomt' },
+      { src: `${M}/f-fore-1.webp`, alt: 'Högt gräs och ogräs kring pallkragar och gångplattor', txt: 'Ogräsrensning' },
+      { src: `${M}/f-fore-4.webp`, alt: 'Klippt gräsmatta med pallkragar och utemöbler', txt: 'Gräsklippning' },
+      { src: `${M}/f-fore-7.webp`, alt: 'Klippt häck, gräsmatta och blommor i pallkragar', txt: 'Häckklippning' },
       { src: `${M}/anlagd-tradgard-planteringar.webp`, alt: 'Färdiganlagd trädgård med planteringar', txt: 'Anlagd trädgård' },
     ],
     rad2: [
-      { src: `${M}/f-efter-1.webp`, alt: 'Samma tomt efter klippning', txt: 'Efter: klippt och rensat' },
+      { src: `${M}/f-efter-1.webp`, alt: 'Klippt gräsmatta, formklippt häck och blommor i pallkragar', txt: 'Klippt och rensat' },
       { src: `${M}/f-efter-4.webp`, alt: 'Klippt gräsmatta och raka kanter', txt: 'Raka kanter' },
-      { src: `${M}/f-efter-7.webp`, alt: 'Tomten färdig och städad', txt: 'Klart och bortkört' },
-      { src: `${M}/poster-varfor.jpg`, alt: 'Klippt trädgård efter arbetet', txt: 'Efter skötsel' },
-      { src: `${M}/jobb-fore-ovan.jpg`, alt: 'Igenvuxen trädgård från ovan', txt: 'Före, från ovan' },
+      { src: `${M}/f-efter-7.webp`, alt: 'Trädgård med klippt häck, gräsmatta och blommor', txt: 'Bortforsling ingår' },
+      { src: `${M}/poster-varfor.jpg`, alt: 'Klippt gräsmatta och häck en sommarkväll', txt: 'Löpande skötsel' },
+      { src: `${M}/jobb-fore-ovan.jpg`, alt: 'Igenvuxen trädgård med högt gräs och sly', txt: 'Sly och högt gräs' },
     ],
   },
 
@@ -187,7 +191,9 @@ export const bas = {
       E('Martin', 'Gräsmatta 100 kvm, Lidingö', 'Snabba, duktiga och klart inom budget. Satte in ny gräsmatta på en besvärlig tomt med mycket manuellt arbete. De satte även in sprinklers vi hade köpt på ett bra sätt.'),
       E('Thomas', 'Trädgårdsskötsel, Ekerö', 'Mycket professionellt utfört arbete. Kom i tid och höll utlovad plan. Rekommenderas starkt!'),
     ],
-    not: 'Omdömen märkta med Google kommer från företagets Google-profil och återges i original.',
+    // "Lämna ett omdöme" tillbaka 2026-12-28. Länken är profilens egen omdömeslänk, samma som på gamla sajten
+    // (bahkobyra/cloud/brommatradgardsservice/index.html) och i 2-kunder/kunder/bromma/seo-geo-aeo.md.
+    not: (<>Omdömen märkta med Google kommer från företagets Google-profil och återges i original. <a href={OMDOME} target="_blank" rel="noopener" style={{ color: 'var(--accent-text)', fontWeight: 600, textDecoration: 'underline', textUnderlineOffset: '3px' }}>Lämna ett omdöme</a></>),
     lank: { href: GOOGLE, txt: 'Läs alla på Google' },
   },
 
@@ -198,7 +204,7 @@ export const bas = {
   instagram: {
     eyebrow: 'Instagram',
     rubrik: ['Följ oss', 'på Instagram'],
-    lead: 'Tips inför vintern och glimtar från jobben, några gånger i veckan.',
+    lead: 'Tips inför vintern och glimtar från jobben.',
     bio: 'Trädgårdsskötsel & underhåll · Stockholm',
     koder: ['DdjgpN0MVLL', 'De6idNLM3A9', 'Dej2dQDsmle'],
   },
