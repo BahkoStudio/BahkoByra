@@ -2417,3 +2417,167 @@ a.kontaktRad b {
   height: clamp(260px, 32vw, 380px);
   border: 0;
 }
+
+/* ===========================================================================
+   Maskinsidorna (2026-12-28): /hyra-golvsag/, /hyra-karnborr/, /hyra-bilningshammare/
+   och /hyra-stoftavskiljare/, se Maskinsida.js. Bara nya klasser med prefixet ms,
+   plus länkraden på startsidan. Inget ovan är ändrat.
+   =========================================================================== */
+.msTopp {
+  /* Headern (73 px) ligger ovanpå sidans topp, som på startsidan: luften räknas under den. */
+  padding: calc(73px + clamp(2.2rem, 5vw, 4.5rem)) 0 clamp(3rem, 6vw, 5rem);
+  background:
+    radial-gradient(90% 90% at 85% 0%, rgba(146, 189, 196, 0.12), transparent 60%),
+    var(--ink);
+  border-bottom: 1px solid var(--linje);
+}
+.msRubrik {
+  font-family: var(--disp);
+  font-weight: 400;
+  font-size: clamp(2.2rem, 6vw, 4.2rem);
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+  margin-top: 0.9rem;
+  max-width: 18ch;
+}
+.msIngress {
+  margin-top: 1.3rem;
+  max-width: 58ch;
+  font-size: var(--tx-xl);
+  color: var(--ljus);
+}
+.msTopp .heroCta {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+.msDelad {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+}
+.msText p {
+  margin-top: 1.15rem;
+  max-width: 62ch;
+  font-size: var(--tx-l);
+  color: var(--ink-mjuk);
+}
+.msText .h2 {
+  margin-top: 0;
+  margin-bottom: 0.4rem;
+}
+.msBild img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.msBild figcaption {
+  margin-top: 0.6rem;
+  font-size: var(--tx-s);
+  color: var(--ink-mjuk);
+}
+.msSteg {
+  list-style: none;
+  counter-reset: steg;
+  border-top: 1px solid var(--linje);
+}
+.msSteg li {
+  counter-increment: steg;
+  display: grid;
+  grid-template-columns: 2.6rem minmax(0, 16rem) minmax(0, 1fr);
+  gap: 0.4rem 1.5rem;
+  align-items: baseline;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--linje);
+}
+.msSteg li::before {
+  content: counter(steg);
+  font-family: var(--disp);
+  font-size: 1.3rem;
+  color: var(--stal);
+}
+.msSteg b {
+  font-family: var(--disp);
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+.msSteg span {
+  color: var(--ljus-70);
+  font-size: var(--tx-m);
+}
+.msFler {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+.msFler a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  height: 100%;
+  min-height: 48px;
+  padding: 1.2rem 1.25rem;
+  background: var(--yta);
+  border: 1px solid var(--linje);
+  transition: border-color 0.3s var(--ease);
+}
+.msFler b {
+  font-family: var(--disp);
+  font-size: 1.15rem;
+  font-weight: 400;
+  color: var(--stal);
+}
+.msFler span {
+  font-size: var(--tx-s);
+  color: var(--ljus-70);
+}
+@media (hover: hover) and (pointer: fine) {
+  .msFler a:hover {
+    border-color: var(--stal);
+  }
+}
+/* Startsidan: länkraden till maskinsidorna under tjänstekorten (bara på kunddomänen). */
+.msLankrad {
+  margin-top: clamp(1.6rem, 3vw, 2.4rem);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2rem 1.6rem;
+  font-size: var(--tx-m);
+  color: var(--ljus-70);
+}
+.msLankrad a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--stal);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 900px) {
+  .msDelad {
+    grid-template-columns: 1fr;
+  }
+  .msFler {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .msSteg li {
+    grid-template-columns: 2rem minmax(0, 1fr);
+  }
+  .msSteg span {
+    grid-column: 2;
+  }
+}
+@media (max-width: 520px) {
+  .msFler {
+    grid-template-columns: 1fr;
+  }
+  .msTopp .btn {
+    width: 100%;
+  }
+}

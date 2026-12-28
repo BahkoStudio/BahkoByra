@@ -24,14 +24,14 @@ const KUNDER = {
     bas: '/proffsmaskiner',
     stangd: false,
     // integritet sedan 2026-12-14. lastmod = när startsidans innehåll senast ändrades: uppdatera vid varje ändring.
-    sidor: ['https://proffsmaskiner.se/', 'https://proffsmaskiner.se/integritet/'],
+    sidor: ['https://proffsmaskiner.se/', 'https://proffsmaskiner.se/hyra-golvsag/', 'https://proffsmaskiner.se/hyra-karnborr/', 'https://proffsmaskiner.se/hyra-bilningshammare/', 'https://proffsmaskiner.se/hyra-stoftavskiljare/', 'https://proffsmaskiner.se/integritet/'],
     lastmod: '2026-12-21',
     rotfiler: true,
     // Enkelsida: gamla WordPress-adresser (/om-oss/, /maskiner/, /kontakt/, /hyra-snoskoter/)
     // och allt annat utan filändelse går med 301 till startsidan.
     enkelsida: true,
-    // Integritetssidan (2026-12-14) är enda undersidan: den matchas före enkelsida-regeln nedan.
-    kundsidor: ['/integritet'],
+    // Undersidorna (integritet 2026-12-14, fyra maskinsidor 2026-12-28) matchas före enkelsida-regeln nedan.
+    kundsidor: ['/integritet', '/hyra-golvsag', '/hyra-karnborr', '/hyra-bilningshammare', '/hyra-stoftavskiljare'],
   },
 };
 
