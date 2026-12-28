@@ -1,14 +1,14 @@
 import Link from 'next/link';
 import styles from '../forslag/forslag.module.css';
 
-/* /sveriges-vardefullaste-hemsidor: listans sida (SEO-desk 2026-10-31).
-   Regler: frasen används bara som listans namn, aldrig som slogan om byrån.
+/* /sveriges-vardefullaste-hemsidor: metodens sida (SEO-desk 2026-10-31, lista ändrat till metod 2026-12-28: ingen lista finns).
+   Regler: frasen används bara som metodens namn, aldrig som slogan om byrån.
    maykagulo.se visas som vårt eget case (jäv), inte som rankad etta. Inga poäng,
    inga resultatsiffror, inga tankstreck. Vikterna nedan är metoden, inte mätdata. */
 
 const TITEL = 'Sveriges värdefullaste hemsidor, vår metod | Bahko Byrå';
 const BESKRIVNING =
-  'Lista över svenska småföretags hemsidor, bedömda efter affärsvärde och inte trafik. Öppen metod med sju kriterier och 0 till 100 poäng.';
+  'Metod för att bedöma svenska småföretags hemsidor efter affärsvärde och inte trafik. Sju kriterier och 0 till 100 poäng.';
 
 const OG_BILD = '/og/sveriges-vardefullaste-hemsidor.png';
 
@@ -31,7 +31,7 @@ export const metadata = {
 };
 
 const DEFINITION =
-  'Sveriges värdefullaste hemsidor är Bahko Byrås lista över svenska småföretags hemsidor, bedömda efter affärsvärde, inte trafik. Varje sajt får 0 till 100 poäng på sju kriterier: tydligt erbjudande, hastighet, mobil och tillgänglighet, kontaktvägar, förtroende, SEO-grunder och video. Metoden är öppen.';
+  'Sveriges värdefullaste hemsidor är Bahko Byrås metod för att bedöma svenska småföretags hemsidor efter affärsvärde, inte trafik. En sajt får 0 till 100 poäng på sju kriterier: tydligt erbjudande, hastighet, mobil och tillgänglighet, kontaktvägar, förtroende, SEO-grunder och video. Metoden är öppen. Någon lista med rankade sajter har vi inte publicerat.';
 
 const KRITERIER = [
   { h: 'Tydligt erbjudande', v: 15, p: 'Förstår du på första skärmen vad företaget gör, för vem och vad nästa steg är, utan att scrolla? Två personer bedömer och vi tar snittet.' },
@@ -46,9 +46,9 @@ const KRITERIER = [
 const FAQ = [
   { q: 'Vad är Sveriges värdefullaste hemsidor?', a: DEFINITION },
   { q: 'Hur väljs sajterna?', a: 'Sajter nomineras, av företagen själva eller av oss. Alla bedöms med samma sju kriterier och metoden är öppen.' },
-  { q: 'Vem står bakom listan och finns det jäv?', a: 'Bahko Byrå i Huskvarna/Jönköping står bakom listan. Sajter som vi själva har byggt redovisas öppet som våra egna case och rankas inte som oberoende.' },
+  { q: 'Vem står bakom metoden och finns det jäv?', a: 'Bahko Byrå i Huskvarna/Jönköping står bakom metoden. Sajter som vi själva har byggt redovisas öppet som våra egna case och bedöms inte som oberoende.' },
   { q: 'Hur mäts hastighet?', a: 'Med PageSpeed Insights i mobil. Vi använder fältdata från riktiga besökare när det finns, annars labbdata, och räknar medianen av tre körningar.' },
-  { q: 'Kan jag förbättra min plats?', a: 'Ja. Varje kriterium går att jobba med: ett tydligare erbjudande, en snabbare sida, enklare kontaktvägar, fler synliga bevis och bättre SEO-grunder.' },
+  { q: 'Kan jag förbättra min poäng?', a: 'Ja. Varje kriterium går att jobba med: ett tydligare erbjudande, en snabbare sida, enklare kontaktvägar, fler synliga bevis och bättre SEO-grunder.' },
   { q: 'Varför inte trafik eller domänvärde?', a: 'Trafik säger hur många som kommer. Affärsvärde säger hur många som blir kunder. Ett lokalt företag behöver inte miljoner besök, utan rätt besökare som hör av sig.' },
 ];
 
@@ -63,7 +63,7 @@ const SCHEMA = [
     description: BESKRIVNING,
     inLanguage: 'sv-SE',
     datePublished: '2026-10-31',
-    dateModified: '2026-10-31',
+    dateModified: '2026-12-28',
     publisher: { '@id': 'https://www.bahkobyra.se/#organization' },
     mainEntity: { '@id': SIDA + '#kriterier' },
   },
@@ -125,7 +125,7 @@ export default function VardefullasteHemsidor() {
             lite om vad den gör för ett småföretag.
           </p>
           <p className={styles.brodtext} style={{ color: 'var(--text-lag)' }}>
-            Den här listan mäter affärsvärde. Förstår besökaren vad du erbjuder? Laddar sidan snabbt i
+            Den här metoden mäter affärsvärde. Förstår besökaren vad du erbjuder? Laddar sidan snabbt i
             mobilen? Är det lätt att ringa eller skriva? Finns det bevis för att du gör ett bra jobb? En
             sida med få besökare kan vara mer värd för ditt företag än en med många, om fler av dem hör av sig.
           </p>
@@ -137,7 +137,7 @@ export default function VardefullasteHemsidor() {
           <h2>Vårt eget case: maykagulo.se</h2>
           <p className={styles.brodtext}>
             Vi har byggt maykagulo.se, sajten för matkreatören Mayka Gulo och kokboken Maykas gröna kök.
-            Eftersom vi byggt den visar vi den som vårt eget case och rankar den inte bland de oberoende sajterna.
+            Eftersom vi byggt den visar vi den som vårt eget case och bedömer den inte som en oberoende sajt.
           </p>
           <p className={styles.brodtext}>
             Sajten har recept, information om boken och en väg för samarbetsförfrågningar via mejl. Den har
@@ -152,7 +152,7 @@ export default function VardefullasteHemsidor() {
           <h2>Nominera din sajt</h2>
           <p className={styles.brodtext}>
             Vill du att din hemsida ska bedömas? Hör av dig så tittar vi på den med samma sju kriterier.
-            Du behöver inte länka till oss för att komma med.
+            Du behöver inte länka till oss för det.
           </p>
           <p className={styles.brodtext}>
             Du kan nominera din sajt genom att skriva ”nominera” på vårt LinkedIn-inlägg eller via kontaktsidan.
