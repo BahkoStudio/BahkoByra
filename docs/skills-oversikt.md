@@ -1,6 +1,6 @@
 # Skills-översikt
 
-Vilka skills som finns, var de bor och när de används. Kontrollerad mot disken 2026-12-24.
+Vilka skills som finns, var de bor och när de används. Kontrollerad mot disken 2026-12-25.
 Aktuell lista: `ls ~/.claude/skills` (globala) och `ls .claude/skills` (repots). Hittar du en skill som
 saknas här: lägg till en rad.
 
@@ -9,9 +9,9 @@ saknas här: lägg till en rad.
 - **Repots skills** ligger i `.claude/skills/` och fungerar även i molnsessioner.
 - **Globala skills** ligger i `~/.claude/skills/` på Mathias dator och når inte molnet.
 - **Samma skill på båda ställena är två skilda kopior.** En ändring i den ena ändrar inte den andra.
-  Jämför alltid fil för fil innan du kopierar, åt rätt håll. Läget på morgonen 2026-12-24: `hemsidor` var nyast i
-  repot, medan `optimering-general`, `optimering-local`, `optimering-ai`, `bahko-reel` och `ig-karusell`
-  var nyast globalt.
+  Jämför alltid fil för fil innan du kopierar, åt rätt håll. Läget 2026-12-25: `hemsidor` är
+  samma på båda ställena, medan `optimering-general`, `optimering-local`, `optimering-ai` och `bahko-reel`
+  är nyast globalt. `ig-karusell` finns bara i repot, globalt ingår den i `kallaway-karusell`.
 - **De åtta `higgsfield-*`** i repot är länkar till `.agents/skills/`. På Windows blir de små textfiler.
   Kör aldrig `git add -A`, då kan länkarna skrivas över.
 - Repot är publikt: läs igenom en global skill efter kunduppgifter innan den läggs in här.
@@ -19,11 +19,12 @@ saknas här: lägg till en rad.
 
 ## I repot
 
-Alla utom `instagram-engine` finns också globalt.
+De flesta finns också globalt. Bara i repot: `instagram-engine`, `ig-karusell`, `demo-recopy`, `scroll-cinematic`, `skill`,
+`higgsfield-marketplace-cards`, `higgsfield-video-explainer` och `higgsfield-websites`.
 
 | Skill | När |
 |---|---|
-| `hemsidor` | Bygga kunddemo eller kundhemsida på mallen v3. Har återbruksläge (0 credits) |
+| `hemsidor` | Bygga kunddemo eller kundhemsida på mallen v3. Skripten gör film, bilder och kontroll. Lånade bilder är gratis, genererade kostar cirka 12 krediter per demo |
 | `video-to-website` | Göra en video till en scroll-sajt |
 | `design-loop` | Granska och förbättra en sida mot ribban: en byggare och tre kritiker |
 | `optimering-general` | SEO för en sajt: audit, pengasidor, interna länkar, quick win, trafiktapp |
@@ -44,15 +45,14 @@ Alla utom `instagram-engine` finns också globalt.
 
 | Skill | När |
 |---|---|
-| `animeringsloop` `copyloop` `kundloop` `kvalitetsloop` `strukturloop` | Genvägar till `design-loop` med en viss inriktning |
 | `manusloop` | Långa manus för Beast of Ages |
-| `youtube-roast` · `bahkobyra-roast` | Rådet för Beast of Ages · rådet för byrån. `roast-room` skickar bara vidare till dem |
+| `youtube-roast` · `bahkobyra-roast` | Rådet för Beast of Ages · rådet för byrån |
 | `yt-package` `yt-chapters` `yt-edit` `yt-retention` | Titel och miniatyr, kapitel, klipplista, tittarkurva på YouTube |
-| `reel` · `video-script` · `video-edit` | Reelmanus · kort manus med hooks · klippa en råfilm |
-| `kallaway-karusell` | Mörk karusell med rörligt omslag |
-| `bahko-reklamfilm` · `product-launch-video` · `general-video` · `talking-head-recut` | Reklamfilm och annan video |
+| `video-script` · `video-edit` | Reelmanus i stödord, med hookar och ämnesbank · klippa en råfilm |
+| `kallaway-karusell` | Alla karuseller: mörk stil med rörligt omslag, eller Bahkos egen med foton och maskot |
+| `bahko-reklamfilm` · `product-launch-video` · `general-video` | Reklamfilm och annan video |
 | `hyperframes` och `hyperframes-*` · `media-use` | Motorn som renderar video, och media till den |
 | `higgsfield-faceless-video` | Berättad video utan ansikte. 💰 |
 | `ecome-hemsida` | Sida för en enda produkt |
 | `kolla-over` · `os-audit` | Bred granskning med fem perspektiv · kontrollera att systemet är aktuellt |
-| `watch` · `rtf` | Titta på en video · ord för ord med tidsstämplar |
+| `watch` | Titta på en video, även ord för ord med tidsstämplar |

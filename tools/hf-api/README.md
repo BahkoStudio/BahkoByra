@@ -65,4 +65,4 @@ node tools/hf-api/hf.mjs bild --modell grok --prompt-fil $T/p-B.txt --ref $T/A.p
 Varje film döms mot `film-raw.mp4` med samma bildrutenät (`select` + `tile`):
 rummet och kameran ska hålla hela vägen, arbetet ska synas och inget får morfa
 fram. Vinnaren skrivs in i `.claude/skills/hemsidor/SKILL.md` under
-"Var pengarna läggs".
+"2. Bilder" (Generera det som saknas).

@@ -29,6 +29,7 @@ Detaljer, schema-mallar och full evidenstabell: [reference.md](reference.md).
 2. **Ange evidensgrad.** Dokumenterat (Google eller schema.org säger det), Sannolikt (flera oberoende mätningar), Rapporterat (SOP:en eller branschen har sett det, ingen dokumentation), Spekulation, Fel. Rapporterade resultat ur tester och kundcase är exempel, inga löften. Säg aldrig "ger 30 % mer trafik" utan mätning.
 3. **Blockerare före finlir.** Fel domän, noindex, fel canonical eller innehåll som bara finns i JavaScript gör allt annat preliminärt. Kolla först.
 4. **Där Del B säger något annat än Del A gäller Del B.** Se "Där vi avviker från SOP:en".
+5. **All text som en kund eller besökare ska läsa** (sidor, title och meta, Google-profilen, rapporter, mejl) skrivs efter [skriv-som-en-manniska.md](../design-loop/references/skriv-som-en-manniska.md). Läs avsnitt 1, 2 och rätt format i 4 innan du skriver, och gå igenom checklistan i 7 innan du lämnar över. Sökorden, sidans delar och vad som får påstås styrs av den här skillen.
 
 ---
 

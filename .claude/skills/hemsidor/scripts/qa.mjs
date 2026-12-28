@@ -1,16 +1,17 @@
-// QA för demomallen v3.1 (ljus design, delad mall i web/app/(demo)/_mall/; hero = logotyp + ort + två tjänster, tjänsteband, resan).
-// Playwright hittas bara inifrån web/, så: kopiera hit filen till web/qa.mjs, kör, ta bort före commit.
-//   cp .claude/skills/hemsidor/qa.mjs web/qa.mjs && cd web
-//   node qa.mjs <route> <port> "<början på firmanamnet i h1>" "<förbjudet regex>" <betyg: ja|nej|sajt> <instagram: inbaddat|kort|ingen> [layout: standard|styrelse]
-// betyg: ja = verifierat Google-betyg · nej = exempelomdömen · sajt = riktiga omdömen från kundens sajt, utan betyg
-// layout: styrelse = mallens andra sidstruktur (data.layout, GD Måleri BRF 2026-10-09): ljus hero utan film med text-h1,
-//   numrerad process, tjänster som rader, ljust Därför-block; inget band, inga jobbband, inget Om oss, ingen Instagram.
-//   Då är h1-argumentet början på rubriken, och betyg "ja" gäller även en verifierad Reco-bricka.
-// Exempel: node qa.mjs swedcro 3457 "Swedcro" "golvvision|rskompakt|lorem" ja inbaddat
-//          node qa.mjs gdmaleri/brf 3041 "Målning för" "lorem" ja ingen styrelse
-import { chromium, devices } from 'playwright';
+// Kontrollen av en demo på mallen. Körs av kolla.mjs, som bygger, startar servern och städar. Från web/:
+//   node <skillen>/scripts/qa.mjs <route> <port> "<början på h1>" "<förbjudet regex>" <betyg: ja|nej|sajt> <instagram: inbaddat|kort|ingen> [standard|styrelse]
+// betyg: ja = verifierat betyg · nej = exempelomdömen · sajt = riktiga omdömen från kundens sajt, utan betyg
+// Alla skärmstorlekar mäts samtidigt. Varje väntan har en tidsgräns, så att kontrollen aldrig hänger.
+import { AsyncLocalStorage } from 'node:async_hooks';
+import { createHash } from 'node:crypto';
+import { createRequire } from 'node:module';
 import fs from 'node:fs';
-import { execSync } from 'node:child_process';
+import path from 'node:path';
+
+// Playwright och sharp bor i web/node_modules, därför hämtas de därifrån.
+const kravs = createRequire(path.join(process.cwd(), 'package.json'));
+const { chromium, devices } = kravs('playwright');
+const sharp = kravs('sharp');
 
 const [route, port, h1start, forbjudet, betyg = 'nej', instagram = 'inbaddat', layout = 'standard'] = process.argv.slice(2);
 const st = layout === 'styrelse';
@@ -20,43 +21,68 @@ const UT = `../.tmp/${route}/qa`;
 fs.mkdirSync(UT, { recursive: true });
 
 const fel = [];
-const ok = (v, t) => (v ? console.log('  OK  ', t) : (fel.push(t), console.log('  FEL ', t)));
+// Varje del skriver i sin egen lista, så att raderna inte blandas när allt körs samtidigt.
+const del = new AsyncLocalStorage();
+const rader = [];
+const skriv = (t) => (del.getStore() || rader).push(t);
+let antalOk = 0;
+const ok = (v, t) => (v ? (antalOk++, skriv('  OK   ' + t)) : (fel.push(t), skriv('  FEL  ' + t)));
+const vakt = setTimeout(() => { console.log('Kontrollen tog över 4 minuter och avbröts. Kör den igen.'); process.exit(2); }, 240000);
 const lum = (r, g, b) => { const c = [r, g, b].map((v) => v / 255).map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4)); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; };
 const kontrast = (fg, bg) => { const a = lum(...fg), b = lum(...bg); return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05); };
 const tal = (s) => (s.match(/[\d.]+/g) || []).map(Number);
 // color-mix() ger svar som "color(srgb 1 1 1)" (0–1), inte rgb(255 …). Läses det som rgb blir vitt svart.
 const farg = (s) => (/^color\(srgb/.test(s) ? tal(s.replace('srgb', '')).slice(0, 3).map((v) => Math.round(v * 255)) : tal(s).slice(0, 3));
-const medel = (f) => { const o = execSync(`ffmpeg -v error -i "${f}" -vf scale=1:1 -f rawvideo -pix_fmt rgb24 -`); return [o[0], o[1], o[2]]; };
+const medel = async (bild, ruta) => {
+  // stats() räknar alltid på originalet, därför skärs rutan ut till en egen bild först.
+  const bit = ruta ? await sharp(bild).extract(ruta).png().toBuffer() : bild;
+  const { channels } = await sharp(bit).stats();
+  return channels.slice(0, 3).map((c) => c.mean);
+};
 
-// Text över film eller bild går inte att räkna ur CSS. Mät i stället: göm texten, ta en bild av
-// rutan bakom, räkna mot medelfärgen. Görs på flera ställen i filmen — sämsta värdet gäller.
-async function overFilm(page, sel, etikett, namn, tider) {
-  const el = page.locator(sel).first();
-  if (!(await el.count()) || !(await el.isVisible())) return;
-  await el.scrollIntoViewIfNeeded();
-  let samst = 99;
-  for (const t of tider) {
-    await page.evaluate((t) => document.querySelectorAll('video').forEach((v) => { v.pause(); v.currentTime = Math.min(t, (v.duration || 1) - 0.1); }), t);
-    await page.waitForTimeout(350);
-    const box = await el.boundingBox();
-    const fg = farg(await el.evaluate((e) => getComputedStyle(e).color));
-    var grans = await el.evaluate((e) => { const c = getComputedStyle(e); return parseFloat(c.fontSize) >= 24 || (parseFloat(c.fontSize) >= 18.66 && +c.fontWeight >= 700) ? 3 : 4.5; });
-    // Bara texten görs osynlig — elementets egen bakgrund (glas, bricka) ska räknas med.
-    await el.evaluate((e) => { e.dataset.qaFarg = e.style.color; e.style.setProperty('color', 'transparent', 'important'); e.querySelectorAll('*').forEach((b) => b.style.setProperty('color', 'transparent', 'important')); e.style.setProperty('text-shadow', 'none', 'important'); });
-    const f = `${UT}/px-${namn}-${etikett}-${t}.png`;
-    fs.writeFileSync(f, await page.screenshot({ clip: box }));
-    await el.evaluate((e) => { e.style.color = e.dataset.qaFarg; e.style.removeProperty('text-shadow'); e.querySelectorAll('*').forEach((b) => b.style.removeProperty('color')); });
-    samst = Math.min(samst, kontrast(fg, medel(f)));
+// Text över film eller bild går inte att räkna ur CSS. Göm texterna, ta EN bild per tidpunkt i filmen och
+// räkna varje text mot medelfärgen bakom den. Sämsta värdet gäller. Elementets egen bakgrund räknas med.
+async function overFilm(page, texter, tider) {
+  const lista = [];
+  for (const [sel, etikett] of texter) {
+    const el = page.locator(sel).first();
+    if (!(await el.count()) || !(await el.isVisible())) continue;
+    if (!lista.length) await el.scrollIntoViewIfNeeded();
+    const m = await el.evaluate((e) => { const c = getComputedStyle(e); const st = parseFloat(c.fontSize); return { farg: c.color, grans: st >= 24 || (st >= 18.66 && +c.fontWeight >= 700) ? 3 : 4.5 }; });
+    lista.push({ el, etikett, fg: farg(m.farg), grans: m.grans, samst: 99 });
   }
-  ok(samst >= grans, `${etikett} över film: sämst ${samst.toFixed(2)}:1 (krav ${grans}:1)`);
+  if (!lista.length) return;
+  await page.waitForTimeout(250);
+  for (const x of lista) await x.el.evaluate((e) => [e, ...e.querySelectorAll('*')].forEach((b) => { b.style.setProperty('color', 'transparent', 'important'); b.style.setProperty('text-shadow', 'none', 'important'); }));
+  await page.waitForTimeout(350); // färgen kan ha en övergång
+  for (const t of tider) {
+    await page.evaluate((t) => Promise.all([...document.querySelectorAll('video')].filter((v) => v.offsetParent && v.readyState > 0).map((v) => new Promise((r) => {
+      v.pause(); const till = Math.min(t, (v.duration || 1) - 0.1); if (Math.abs(v.currentTime - till) < 0.01) return r();
+      v.addEventListener('seeked', () => requestAnimationFrame(() => requestAnimationFrame(r)), { once: true }); v.currentTime = till; setTimeout(r, 1500);
+    }))), t);
+    const bild = await page.screenshot(); const mt = await sharp(bild).metadata(); const k = mt.width / page.viewportSize().width;
+    for (const x of lista) {
+      const b = await x.el.boundingBox();
+      const left = Math.max(0, Math.round(b.x * k)), top = Math.max(0, Math.round(b.y * k));
+      const width = Math.min(mt.width - left, Math.round(b.width * k)), height = Math.min(mt.height - top, Math.round(b.height * k));
+      if (width < 1 || height < 1) { x.utanfor = true; continue; }
+      x.samst = Math.min(x.samst, kontrast(x.fg, await medel(bild, { left, top, width, height })));
+    }
+  }
+  for (const x of lista) {
+    await x.el.evaluate((e) => [e, ...e.querySelectorAll('*')].forEach((b) => { b.style.removeProperty('color'); b.style.removeProperty('text-shadow'); }));
+    ok(!x.utanfor && x.samst >= x.grans, `${x.etikett} över film: ${x.utanfor ? 'gick inte att mäta' : `sämst ${x.samst.toFixed(2)}:1`} (krav ${x.grans}:1)`);
+  }
+  await page.waitForTimeout(350);
 }
 
-const browser = await chromium.launch();
+// Grafikkortet ritar filmerna fortare. Samma mätvärden som utan (prövat 2026-12-25).
+const browser = await chromium.launch({ args: ['--enable-gpu', '--use-angle=d3d11', '--ignore-gpu-blocklist'] });
 
-for (const [namn, vp, dev] of [['desktop', { width: 1440, height: 900 }, {}], ['mobil', { width: 390, height: 844 }, devices['iPhone 13']]]) {
-  console.log(`\n== ${route} ${namn} ==`);
+async function vy([namn, vp, dev]) {
+  skriv(`\n== ${route} ${namn} ==`);
   const ctx = await browser.newContext({ ...dev, viewport: vp });
-  const page = await ctx.newPage();
+  const page = await ctx.newPage(); page.setDefaultTimeout(20000);
   page.on('pageerror', (e) => fel.push(`pageerror ${namn}: ${e.message}`));
   page.on('console', (m) => { if (m.type() === 'error' && !/net::ERR_|instagram|fbcdn|Permissions policy|Content Security Policy/i.test(m.text())) fel.push(`console ${namn}: ${m.text()}`); });
   await page.goto(SIDA, { waitUntil: 'load' });
@@ -120,6 +146,9 @@ for (const [namn, vp, dev] of [['desktop', { width: 1440, height: 900 }, {}], ['
   const delad = await page.locator('section[id="top"] [class*="heroForeEfter"] img').count();
   if (delad) ok(vids === 0 && (await page.locator('section[id="top"] [class*="heroForeEfter"] img').first().isVisible()), `delad hero: egen före/efter-bild synlig, ingen film (${vids})`);
   else ok(vids === 1, `en synlig hero-film (${vids})`);
+  // Orten är satt bokstav för bokstav, så ett långt namn kan brytas mitt i ordet på mobilen
+  const brott = await page.evaluate(() => { const p = document.querySelector('p[class*="heroOrt"]'); if (!p) return ''; let f = null; for (const n of p.childNodes) { if (n.nodeType === 3) { if (/\s/.test(n.data)) f = null; continue; } if (f && Math.abs(n.offsetTop - f.offsetTop) > 4) return p.textContent; f = n; } return ''; });
+  ok(!brott, brott ? `orten "${brott}" bryts mitt i ordet: korta hero.ort` : 'orten bryts inte mitt i ordet');
   // Heron bär bara logotyp, ort, två tjänster och knapparna (Mathias 2026-09-19). Ingen ingress, ingen bevisrad.
   const hero = await page.locator('section[id="top"]').evaluate((e) => ({
     logo: !!e.querySelector('h1 img'), h1font: getComputedStyle(e.querySelector('h1')).fontFamily, h1bredd: Math.round((e.querySelector('h1 img') || e.querySelector('h1')).getBoundingClientRect().width), h1plats: innerWidth - 32, h1spill: e.querySelector('h1 img') ? 0 : e.querySelector('h1').scrollWidth - e.querySelector('h1').clientWidth,
@@ -132,11 +161,11 @@ for (const [namn, vp, dev] of [['desktop', { width: 1440, height: 900 }, {}], ['
   ok(hero.stycken <= 2 && hero.listor === 0 && hero.knappar === 2, `heron är ren: ${hero.stycken} textrader, ${hero.listor} listor, ${hero.knappar} knappar`);
   ok(hero.mitt <= 12, `heron centrerad (${Math.round(hero.mitt)} px från mitten${delad ? ' av textkolumnen' : ''})`);
   const tider = [0, 3, 6, 9, 12];
-  if (!hero.logo) await overFilm(page, 'h1', 'h1', namn, tider);
-  await overFilm(page, 'p[class*="heroOrt"]', 'ort', namn, tider);
-  await overFilm(page, 'p[class*="heroTjanster"]', 'tjänsterad', namn, tider);
-  await overFilm(page, namn === 'desktop' ? 'nav[class*="hdrPiller"] a:not([class*="hdrLogo"])' : 'a[class*="mobilNavKnapp"] span', 'header', namn, tider);
-  if (namn === 'desktop') await overFilm(page, 'a[class*="hdrTel"] span', 'headertelefon', namn, tider);
+  await overFilm(page, [
+    ...(hero.logo ? [] : [['h1', 'h1']]), ['p[class*="heroOrt"]', 'ort'], ['p[class*="heroTjanster"]', 'tjänsterad'],
+    [namn === 'desktop' ? 'nav[class*="hdrPiller"] a:not([class*="hdrLogo"])' : 'a[class*="mobilNavKnapp"] span', 'header'],
+    ...(namn === 'desktop' ? [['a[class*="hdrTel"] span', 'headertelefon']] : []),
+  ], tider);
   await page.evaluate(() => document.querySelectorAll('video').forEach((v) => { v.currentTime = 0; v.play().catch(() => {}); }));
   if (namn === 'mobil') {
     const b = await page.locator('section[id="top"] a[class*="btn"]').last().evaluate((el) => el.getBoundingClientRect().bottom);
@@ -166,8 +195,7 @@ for (const [namn, vp, dev] of [['desktop', { width: 1440, height: 900 }, {}], ['
     return [...new Set(ut)];
   }, st ? '#kontakt > div > div > div:first-child' : '#top, #kontakt > div > div > div:first-child, header'); // styrelse: heron och headern är ljusa ytor och mäts här
   ok(svaga.length === 0, `all text >= 4,5:1${svaga.length ? ' — ' + svaga.slice(0, 6).join(' | ') : ''}`);
-  await overFilm(page, '#kontakt h2', 'kontaktrubrik', namn, [0, 2, 4]);
-  await overFilm(page, '#kontakt p[class*="sekLead"]', 'kontaktingress', namn, [0, 2, 4]);
+  await overFilm(page, [['#kontakt h2', 'kontaktrubrik'], ['#kontakt p[class*="sekLead"]', 'kontaktingress']], [0, 2, 4]);
 
   // --- fokusringen: dubbel (mörk yttre + vit kärna) så den syns mot både film och vitt ---
   if (namn === 'desktop') {
@@ -251,13 +279,20 @@ for (const [namn, vp, dev] of [['desktop', { width: 1440, height: 900 }, {}], ['
   ok(lum(...tal(vf).slice(0, 3)) < 0.06, `Varför-sektionen är mörk (${vf})`);
   const film = page.locator('#varfor video');
   await film.scrollIntoViewIfNeeded();
-  const langd = await film.evaluate(async (v) => { if (!(v.duration > 0)) await new Promise((r) => v.addEventListener('loadedmetadata', r, { once: true })); return v.duration; });
+  const langd = await film.evaluate(async (v) => { if (!(v.duration > 0)) { v.preload = 'auto'; v.load(); await new Promise((r) => { v.addEventListener('loadedmetadata', r, { once: true }); setTimeout(r, 10000); }); } return v.duration || 0; });
   ok(langd >= 5, `Varför-filmen ${langd.toFixed(1)} s`);
   // Vänta på att bildrutan faktiskt är framme (seeked + data), inte en fast tid: utan hero-film laddas Varför-filmen kallt på mobil.
-  await film.evaluate((v) => new Promise((r) => { v.pause(); const klar = () => (v.readyState >= 2 ? r() : v.addEventListener('loadeddata', r, { once: true })); v.addEventListener('seeked', klar, { once: true }); v.currentTime = v.duration - 0.15; setTimeout(r, 8000); })); await page.waitForTimeout(500);
-  await film.screenshot({ path: `${UT}/${namn}-varfor-slutbild.png` }); // TITTA: logotypen ska synas här
-  // Logokortet är enfärgat: vitt för mörka logotyper, märkets mörka ton för ljusa. En bildruta ur själva filmen ligger mitt emellan.
-  const slutLum = lum(...medel(`${UT}/${namn}-varfor-slutbild.png`));
+  // Ligger ljusstyrkan mitt emellan är det en ruta ur själva filmen: då har bilden inte hunnit fram, försök igen.
+  let slutLum = 0;
+  for (let i = 0; i < 4; i++) {
+    await film.evaluate((v, bak) => new Promise((r) => { v.pause(); const klar = () => (v.readyState >= 2 ? r() : v.addEventListener('loadeddata', r, { once: true })); v.addEventListener('seeked', klar, { once: true }); v.currentTime = v.duration - bak; setTimeout(r, 8000); }), 0.15 + i * 0.05);
+    await page.waitForTimeout(500 + i * 500);
+    await film.screenshot({ path: `${UT}/${namn}-varfor-slutbild.png` }); // TITTA: logotypen ska synas här
+    // Logokortet är enfärgat: vitt för mörka logotyper, märkets mörka ton för ljusa.
+    slutLum = lum(...await medel(`${UT}/${namn}-varfor-slutbild.png`));
+    if (slutLum > 0.35 || slutLum < 0.08) break;
+  }
+  await film.evaluate((v) => { v.currentTime = 2; }); // så att sektionsbilden visar motivet och inte logokortet
   ok(slutLum > 0.35 || slutLum < 0.08, `filmen slutar på ett logokort (luminans ${slutLum.toFixed(2)}) — titta på bilden också`);
 
   // --- om oss och footer bär logotypen ---
@@ -281,7 +316,7 @@ for (const [namn, vp, dev] of [['desktop', { width: 1440, height: 900 }, {}], ['
   if (instagram === 'inbaddat') {
     const src = await page.locator('#instagram iframe').evaluateAll((els) => els.map((e) => e.src));
     ok(src.length >= 3 && src.every((u) => /^https:\/\/www\.instagram\.com\/(p|reel)\/[\w-]+\/embed/.test(u)), `Instagram: ${src.length} riktiga inlägg inbäddade`);
-    for (const u of src) { const r = await page.request.get(u); if (r.status() !== 200) fel.push(`instagram ${u} -> ${r.status()}`); }
+    await Promise.all(src.map(async (u) => { const r = await page.request.get(u); ok(r.status() === 200, `instagram svarar ${r.status()}: ${u.split('/')[4]}`); }));
   } else if (instagram === 'kort') {
     ok((await page.locator('#instagram a[class*="igInlagg"] img').count()) >= 3, 'Instagram: egna bilder i IG-ram');
     ok(!/\d+\s*(gilla|likes|kommentarer)/i.test(await page.locator('#instagram').innerText()), 'inga påhittade gilla-siffror');
@@ -312,7 +347,7 @@ for (const [namn, vp, dev] of [['desktop', { width: 1440, height: 900 }, {}], ['
   // --- media: allt laddar, och ingen bild används i två sektioner ---
   await page.evaluate(async () => { for (let y = 0; y < document.documentElement.scrollHeight; y += 700) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 120)); } scrollTo(0, 0); });
   const media = await page.evaluate(() => [...document.querySelectorAll('img, source, video')].flatMap((e) => [e.currentSrc || e.src || e.getAttribute('src'), e.poster]).filter(Boolean));
-  for (const u of new Set(media)) { const r = await page.request.get(u.startsWith('http') ? u : BAS + u); if (r.status() !== 200) fel.push(`media ${u} -> ${r.status()}`); }
+  await Promise.all([...new Set(media)].map(async (u) => { const r = await page.request.get(u.startsWith('http') ? u : BAS + u); if (r.status() !== 200) fel.push(`media ${u} -> ${r.status()}`); }));
   ok(true, `${new Set(media).size} mediafiler kontrollerade`);
   const dubbla = await page.evaluate(() => {
     const fil = (img) => decodeURIComponent((img.currentSrc || img.src).match(/url=([^&]+)/)?.[1] || img.src);
@@ -336,31 +371,50 @@ for (const [namn, vp, dev] of [['desktop', { width: 1440, height: 900 }, {}], ['
   for (const id of ['tjanster', 'priser', 'jobb', 'varfor', 'om', 'process', 'omdomen', 'instagram', 'fragor', 'boka', 'kontakt', 'samarbeten']) {
     if (!(await page.locator(`#${id}`).count())) continue;
     await page.locator(`#${id}`).evaluate((e) => window.scrollTo(0, e.offsetTop - 90)); await page.waitForTimeout(500);
+    if (id === 'varfor') await page.locator('#varfor video').evaluate((v) => { v.pause(); v.currentTime = 2; }).then(() => page.waitForTimeout(400)).catch(() => {});
+    if (id === 'instagram' && namn === 'mobil') { await instaMobil(vp); continue; }
     await page.screenshot({ path: `${UT}/${namn}-${id}.png` });
   }
   await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight)); await page.waitForTimeout(400);
   await page.screenshot({ path: `${UT}/${namn}-footer.png` });
   await ctx.close();
+  await ark(namn);
+}
+
+// Inbäddade inlägg ritas i fel storlek på skärmbilder med hög skärpa (felet finns inte på en riktig telefon): ta den bilden i vanlig skärpa.
+async function instaMobil(vp) {
+  const ctx = await browser.newContext({ viewport: vp }); const page = await ctx.newPage(); page.setDefaultTimeout(20000);
+  await page.goto(SIDA, { waitUntil: 'load' });
+  await page.locator('#instagram').evaluate((e) => window.scrollTo(0, e.offsetTop + 160)); await page.waitForTimeout(3000);
+  await page.screenshot({ path: `${UT}/mobil-instagram.png` }); await ctx.close();
+}
+
+// Alla sektioner på en enda bild, så att hela sidan går att granska på en gång.
+async function ark(namn) {
+  const filer = ['hero', 'tjanster', 'priser', 'jobb', 'varfor', 'varfor-slutbild', 'om', 'process', 'omdomen', 'instagram', 'fragor', 'boka', 'kontakt', 'samarbeten', 'footer'].map((x) => `${UT}/${namn}-${x}.png`).filter((f) => fs.existsSync(f));
+  const [B, H, kol] = namn === 'desktop' ? [800, 500, 3] : [330, 714, 6];
+  const bitar = await Promise.all(filer.map(async (f, i) => ({ input: await sharp(f).resize(B - 8, H - 8, { fit: 'contain', background: '#444' }).toBuffer(), left: (i % kol) * B + 4, top: Math.floor(i / kol) * H + 4 })));
+  await sharp({ create: { width: B * kol, height: H * Math.ceil(filer.length / kol), channels: 3, background: '#444' } }).composite(bitar).jpeg({ quality: 86 }).toFile(`${UT}/${namn}-ark.jpg`);
 }
 
 // --- mellanbredder: heron över filmen på surfplatta (768 gav 4,2:1 i design-loopen 2026-09-18) ---
-for (const [namn, vp] of [['768', { width: 768, height: 1024 }], ['1100', { width: 1100, height: 800 }]]) {
-  console.log(`
-== ${route} ${namn} (hero) ==`);
+async function mellan([namn, vp]) {
+  skriv(`\n== ${route} ${namn} (hero) ==`);
   const ctx = await browser.newContext({ viewport: vp });
-  const page = await ctx.newPage();
+  const page = await ctx.newPage(); page.setDefaultTimeout(20000);
   await page.goto(SIDA, { waitUntil: 'load' }); await page.waitForTimeout(1200);
   await page.addStyleTag({ content: '[class*="hero"] *{animation:none !important} aside[class*="popup"]{display:none !important}' });
   const tider = [0, 3, 6, 9, 12, 15];
-  for (const [sel, et] of [['p[class*="heroOrt"]', 'ort'], ['p[class*="heroTjanster"]', 'tjänsterad']]) await overFilm(page, sel, et, namn, tider);
+  await overFilm(page, [['p[class*="heroOrt"]', 'ort'], ['p[class*="heroTjanster"]', 'tjänsterad']], tider);
   ok((await page.evaluate(() => document.documentElement.scrollWidth)) <= vp.width, `${namn}: ingen sidledsskroll`);
   await ctx.close();
 }
 
 // --- minskad rörelse: banden står still och går att dra i sidled (styrelse: inga band, popupen får inte visas) ---
-if (st) {
+async function stilla() {
+ if (st) {
   const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' });
-  const page = await ctx.newPage();
+  const page = await ctx.newPage(); page.setDefaultTimeout(20000);
   await page.goto(SIDA, { waitUntil: 'load' });
   const pop = await page.locator('aside[class*="popup"]').evaluate((e) => getComputedStyle(e).display);
   const linje = await page.locator('#process ol').evaluate((e) => getComputedStyle(e, '::after').animationName);
@@ -368,23 +422,53 @@ if (st) {
   await ctx.close();
 } else {
   const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' });
-  const page = await ctx.newPage();
+  const page = await ctx.newPage(); page.setDefaultTimeout(20000);
   await page.goto(SIDA, { waitUntil: 'load' });
   const b = await page.locator('#jobb [class*="bandSpar"]').first().evaluate((e) => getComputedStyle(e).animationName);
   const kopia = await page.locator('#jobb [class*="bandKopia"]').first().evaluate((e) => getComputedStyle(e).display);
   ok(b === 'none' && kopia === 'none', `minskad rörelse: banden stilla, kopian dold (${b}, ${kopia})`);
   await ctx.close();
+ }
 }
 
 // --- resten av appen lever ---
-{
-  const ctx = await browser.newContext(); const page = await ctx.newPage();
+async function resten() {
+  const ctx = await browser.newContext(); const page = await ctx.newPage(); page.setDefaultTimeout(20000);
   for (const s of ['/', '/om-oss/', '/swedcro/']) { const r = await page.request.get(BAS + s); if (r.status() !== 200) fel.push(`sajt ${s} -> ${r.status()}`); }
   ok(true, 'marknadssajten och kanon-demon svarar 200');
   await ctx.close();
 }
 
+// --- mediamappen: inga dubbletter, inget oanvänt, inget som saknas ---
+async function mapp() {
+  const kund = route.split('/')[0], m = `public/${kund}/media`, app = `app/(demo)/${kund}`;
+  if (!fs.existsSync(m) || !fs.existsSync(app)) return;
+  const kod = fs.readdirSync(app, { recursive: true }).filter((f) => /\.jsx?$/.test(f)).map((f) => fs.readFileSync(`${app}/${f}`, 'utf8')).join('\n');
+  const filer = fs.readdirSync(m).filter((f) => fs.statSync(`${m}/${f}`).isFile());
+  const sett = {};
+  for (const f of filer) (sett[createHash('md5').update(fs.readFileSync(`${m}/${f}`)).digest('hex')] ||= []).push(f);
+  const lika = Object.values(sett).filter((x) => x.length > 1).map((x) => x.join(' = '));
+  ok(!lika.length, `${filer.length} mediafiler, alla olika${lika.length ? ': ' + lika.join(' | ') : ''}`);
+  const over = filer.filter((f) => !kod.includes(f));
+  ok(!over.length, `ingen oanvänd fil i mediamappen${over.length ? ': ' + over.join(', ') : ''}`);
+}
+
+// Högst tre webbläsarsidor samtidigt, så att datorn hinner rita filmerna.
+const jobb = [() => vy(['desktop', { width: 1440, height: 900 }, {}]), () => vy(['mobil', { width: 390, height: 844 }, devices['iPhone 13']]),
+  ...(st ? [] : [['768', { width: 768, height: 1024 }], ['1100', { width: 1100, height: 800 }]]).map((x) => () => mellan(x)), stilla, resten, mapp];
+const svar = jobb.map(() => []);
+let nasta = 0;
+await Promise.all([0, 1, 2].map(async () => {
+  while (nasta < jobb.length) {
+    const n = nasta++;
+    await del.run(svar[n], async () => { try { await jobb[n](); } catch (e) { ok(false, `avbröts: ${e.message.split('\n')[0]}`); } });
+  }
+}));
+clearTimeout(vakt);
 await browser.close();
-console.log('\n=====');
-if (fel.length) { fel.forEach((f) => console.log(' - ' + f)); process.exit(1); }
-console.log(`${route}: Allt grönt. Titta på bilderna i ${UT}/ — särskilt *-varfor-slutbild.png.`);
+// Bara felen och en summering skrivs ut. Alla rader ligger i rapport.txt.
+fs.writeFileSync(`${UT}/rapport.txt`, [...rader, ...svar.flat()].join('\n'));
+if (fel.length) { console.log(`${route}: ${fel.length} fel (${antalOk} OK)`); fel.forEach((f) => console.log(' - ' + f)); }
+else console.log(`${route}: allt grönt (${antalOk} kontroller)`);
+console.log(`Titta på ${path.resolve(UT)}/desktop-ark.jpg och mobil-ark.jpg. Varje sektion finns i full storlek bredvid.`);
+process.exit(fel.length ? 1 : 0);
