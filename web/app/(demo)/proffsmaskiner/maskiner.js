@@ -1,4 +1,4 @@
-/* PROFFSMASKINER SVERIGE AB: de fyra maskinsidorna (byggda 2026-12-28, INTE publicerade: Mathias bestämmer när).
+/* PROFFSMASKINER SVERIGE AB: de fyra maskinsidorna (byggda 2026-12-28, upplagda dolda: Peter ska godkänna texterna).
    Avtalet 2026-10-06 lovar "tydliga sidor för maskinkategorierna". En sida per maskintyp, bara på kunddomänen:
    proffsmaskiner.se/<slug>/ serveras från ./kund/<slug>/page.js via web/middleware.js (kundsidor).
 
@@ -13,6 +13,10 @@
    INTE med, eftersom Peter inte bekräftat det: modeller, märke på hyrmaskinerna, storlekar, priser,
    leveranstid, kortaste hyrestid, borrkronor. Ingen sida om Brokk-robotar.
    Bilden på sidorna är Proffsmaskiners eget foto av maskinhallen. Inga AI-bilder. */
+
+// false = sidorna öppnas med länk men har noindex och länkas inte från startsidan (väntar på Peters ja, 2026-12-28).
+// När Peter sagt ja: sätt true, lägg de fyra adresserna i sidor för proffsmaskiner.se i web/middleware.js och i llms.txt.
+export const MASKINSIDOR_SYNLIGA = false;
 
 export const MASKINSIDOR = [
   {

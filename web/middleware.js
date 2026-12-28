@@ -24,7 +24,7 @@ const KUNDER = {
     bas: '/proffsmaskiner',
     stangd: false,
     // integritet sedan 2026-12-14. lastmod = när startsidans innehåll senast ändrades: uppdatera vid varje ändring.
-    sidor: ['https://proffsmaskiner.se/', 'https://proffsmaskiner.se/hyra-golvsag/', 'https://proffsmaskiner.se/hyra-karnborr/', 'https://proffsmaskiner.se/hyra-bilningshammare/', 'https://proffsmaskiner.se/hyra-stoftavskiljare/', 'https://proffsmaskiner.se/integritet/'],
+    sidor: ['https://proffsmaskiner.se/', 'https://proffsmaskiner.se/integritet/'],
     lastmod: '2026-12-21',
     rotfiler: true,
     // Enkelsida: gamla WordPress-adresser (/om-oss/, /maskiner/, /kontakt/, /hyra-snoskoter/)

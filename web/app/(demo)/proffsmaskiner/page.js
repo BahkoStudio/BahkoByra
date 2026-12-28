@@ -3,7 +3,7 @@ import localFont from 'next/font/local';
 import styles from './proffsmaskiner.module.css';
 import DemoFormular from '../../komponenter/DemoFormular';
 import Matning from './Matning';
-import { MASKINSIDOR } from './maskiner';
+import { MASKINSIDOR, MASKINSIDOR_SYNLIGA } from './maskiner';
 
 /* ===========================================================================
    PROFFSMASKINER SVERIGE AB — hemsida för en betalande kund (avtal 2026-10-06,
@@ -351,7 +351,7 @@ export function ProffsmaskinerSida({ kund = false }) {
           <div className={styles.sekHuvud}><p className={styles.eyebrow}>Maskiner</p><h2 className={styles.h2}>Bygg, rivning, sanering <em>och håltagning</em></h2><p className={styles.sekLead}>Hyr eller köp. Alla maskiner är kontrollerade och servade innan varje uthyrning, och förbrukningsmaterialet finns på samma ställe.</p></div>
           <div className={styles.tjanster}>{TJANSTER.map((t) => (<article className={styles.tjanst} key={t.id}><svg className={styles.ritning} viewBox="0 0 200 120" aria-hidden="true">{RITNINGAR[t.ritning]}</svg><h3>{t.namn}</h3><p>{t.text}</p><ul>{t.punkter.map((p) => <li key={p}>{p}</li>)}</ul></article>))}</div>
           {/* Länkar till maskinsidorna (byggda 2026-12-28). Bara på kunddomänen: sidorna finns inte på bahkobyra.se. */}
-          {kund ? <p className={styles.msLankrad}><span>Läs mer:</span>{MASKINSIDOR.map((m) => <a href={`/${m.slug}/`} key={m.slug}>{m.lank}</a>)}</p> : null}
+          {kund && MASKINSIDOR_SYNLIGA ? <p className={styles.msLankrad}><span>Läs mer:</span>{MASKINSIDOR.map((m) => <a href={`/${m.slug}/`} key={m.slug}>{m.lank}</a>)}</p> : null}
         </div>
       </section>
 
@@ -476,7 +476,7 @@ export function ProffsmaskinerSida({ kund = false }) {
         <div className={styles.wrap}>
           <div className={styles.ftrGrid}>
             <div><span className={styles.brandTxt}><b>Proffsmaskiner Sverige AB</b><i>Maskinuthyrning</i></span><p className={styles.ftrText}>Uthyrning och försäljning för bygg, rivning, sanering och håltagning i Stockholm med omnejd. Återförsäljare av maskiner, handverktyg och förbrukningsmaterial. Leverans till arbetsplatsen.</p></div>
-            <div className={styles.ftrLankar}>{LANKAR.map((l) => <a href={l.href} key={l.href}>{l.txt}</a>)}<a href={TEL_HREF}>{TEL}</a><a href={`mailto:${EPOST}`}>{EPOST}</a><a href={IG} target="_blank" rel="noopener">@proffsmaskinerab</a><a href="#top">Till toppen</a>{kund ? <>{MASKINSIDOR.map((m) => <a href={`/${m.slug}/`} key={m.slug}>{m.lank}</a>)}<a href="/integritet/">Integritet</a><a href="#cookieval">Cookieinställningar</a></> : null}</div>
+            <div className={styles.ftrLankar}>{LANKAR.map((l) => <a href={l.href} key={l.href}>{l.txt}</a>)}<a href={TEL_HREF}>{TEL}</a><a href={`mailto:${EPOST}`}>{EPOST}</a><a href={IG} target="_blank" rel="noopener">@proffsmaskinerab</a><a href="#top">Till toppen</a>{kund && MASKINSIDOR_SYNLIGA ? <>{MASKINSIDOR.map((m) => <a href={`/${m.slug}/`} key={m.slug}>{m.lank}</a>)}<a href="/integritet/">Integritet</a><a href="#cookieval">Cookieinställningar</a></> : null}</div>
           </div>
           <div className={styles.ftrBar}><span>Proffsmaskiner Sverige AB · Org.nr 559154-6329 · {ADRESS}</span><span>Hemsida av <a href="https://www.bahkobyra.se" target="_blank" rel="noopener">Bahko Byrå</a></span></div>
         </div>

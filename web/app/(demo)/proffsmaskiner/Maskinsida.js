@@ -3,7 +3,7 @@ import localFont from 'next/font/local';
 import styles from './proffsmaskiner.module.css';
 import DemoFormular from '../../komponenter/DemoFormular';
 import Matning from './Matning';
-import { MASKINSIDOR, maskinsida } from './maskiner';
+import { MASKINSIDOR, maskinsida, MASKINSIDOR_SYNLIGA } from './maskiner';
 import { TEL, TEL_HREF, EPOST, ADRESS, IG, KUND_NYCKEL, ICONS, STEG } from './page';
 
 /* PROFFSMASKINER SVERIGE AB: mallen för maskinsidorna (2026-12-28). Texterna och källorna står i ./maskiner.js.
@@ -51,7 +51,7 @@ export function maskinMetadata(slug) {
     description: m.beskrivning,
     metadataBase: new URL(DOMAN),
     alternates: { canonical: url },
-    robots: { index: true, follow: true },
+    robots: { index: MASKINSIDOR_SYNLIGA, follow: true },
     icons: ICONS,
     openGraph: { title: m.title, description: m.beskrivning, url, siteName: 'Proffsmaskiner Sverige AB', locale: 'sv_SE', type: 'website', images: [OG_BILD] },
     twitter: { card: 'summary_large_image', title: m.title, description: m.beskrivning, images: [OG_BILD.url] },
