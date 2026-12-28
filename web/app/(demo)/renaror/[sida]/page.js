@@ -218,7 +218,7 @@ const ORTSIDOR = Object.fromEntries(ORTER.map(({ ort, slug }, i) => {
     rader: ['avloppsspolning', 'rorinspektion', 'avloppsjour'],
     fragor: [
       ort === 'Göteborg'
-        ? { q: 'Var i Göteborg jobbar ni?', a: `I hela Göteborg, till exempel Tuve, Eriksberg och Gårda. Och i ${lista}.` }
+        ? { q: 'Var i Göteborg jobbar ni?', ren: `I hela Göteborg, till exempel Tuve, Eriksberg och Gårda. Och i ${lista}.`, a: (<>I hela Göteborg, till exempel Tuve, Eriksberg och Gårda. Och i {lista}. Bilder från jobben finns på <a href={`${BAS}/`}>Rena Rörs startsida</a>.</>) }
         : { q: `Kommer ni till ${ort}?`, a: `Ja. Vi jobbar i ${ort} och i ${lista}.` },
       ort === 'Göteborg'
         ? { q: 'Vad ingår i spolningen?', a: 'Framkörning, en timmes arbete, hetvatten och kontroll av vattenlåset. 2 250 kr efter ROT.' }
@@ -263,9 +263,9 @@ const GUIDSIDOR = {
     fragor: [
       { q: 'Kan jag hälla kokande vatten i toaletten?', a: 'Nej. Porslinet kan spricka.' },
       { q: 'Hjälper propplösare?', a: 'Använd det försiktigt. Det är frätande, och är huset från 50-talet eller äldre kan rören vara av gjutjärn, som inte tål det. Ringer du oss efteråt: säg vad du hällt i. Det är för vår säkerhet.' },
-      { q: 'När ska jag ringa en firma?', a: 'När stoppet sitter kvar efter vaskrensare och rensorm, när det kommer tillbaka, eller när det är stopp på fler ställen i huset.' },
+      { q: 'När ska jag ringa en firma?', ren: 'När stoppet sitter kvar efter vaskrensare och rensorm, när det kommer tillbaka, eller när det är stopp på fler ställen i huset.', a: (<>När stoppet sitter kvar efter vaskrensare och rensorm, när det kommer tillbaka, eller när det är stopp på fler ställen i huset. Är det akut finns <a href={href('avloppsjour')}>avloppsjouren i Göteborg</a>.</>) },
       { q: 'Varför kommer stoppet tillbaka?', a: (<>Då sitter felet oftast längre in i ledningen. <a href={href('rorinspektion')}>Kameran visar var</a>.</>) },
-      { q: 'Vad kostar det att få hjälp?', a: (<>Spolning kostar 2 250 kr efter ROT i Göteborg med omnejd. Framkörning och en timmes arbete ingår. <a href={href('prislista')}>Hela prislistan</a>.</>) },
+      { q: 'Vad kostar det att få hjälp?', a: (<><a href={`${BAS}/`}>Avloppsspolning i Göteborg</a> med omnejd kostar 2 250 kr efter ROT. Framkörning och en timmes arbete ingår. <a href={href('prislista')}>Hela prislistan</a>.</>) },
       { q: 'Hur undviker jag stopp?', a: 'Spola bara ner kiss, bajs och toalettpapper. Spola två gånger om det är mycket papper.' },
     ],
   },
@@ -293,9 +293,9 @@ const GUIDSIDOR = {
     rader: ['avloppsspolning', 'rorinspektion', 'avloppsjour'],
     raderRubrik: { eyebrow: 'När det inte räcker', rubrik: ['Då kommer vi', 'med spolbilen'] },
     fragor: [
-      { q: 'Vad gör jag vid akut stopp?', a: `Sluta använda vattnet i huset, så att det inte rinner över. Ring sedan ${TEL}, dygnet runt.` },
+      { q: 'Vad gör jag vid akut stopp?', ren: `Sluta använda vattnet i huset, så att det inte rinner över. Ring sedan ${TEL}, dygnet runt.`, a: (<>Sluta använda vattnet i huset, så att det inte rinner över. Ring sedan {TEL}, dygnet runt. <a href={href('avloppsjour')}>Så går avloppsjouren till</a>.</>) },
       { q: 'Varför är det stopp i flera avlopp samtidigt?', a: 'Då sitter stoppet oftast i den gemensamma ledningen eller i brunnen på tomten. Det löser ingen vaskrensare. Det behöver spolas.' },
-      { q: 'Vad kostar det att få bort ett stopp?', a: (<>2 250 kr efter ROT i Göteborg med omnejd, inklusive framkörning och en timmes arbete. <a href={href('prislista')}>Hela prislistan</a>.</>) },
+      { q: 'Vad kostar det att få bort ett stopp?', a: (<>2 250 kr efter ROT, inklusive framkörning och en timmes arbete. Vi <a href={`${BAS}/`}>spolar avlopp i Göteborg</a> med omnejd. <a href={href('prislista')}>Hela prislistan</a>.</>) },
       { q: 'Använder ni kemikalier?', a: 'Nej. Bara hetvatten på 60 grader och roterande munstycken.' },
       { q: 'Är det toaletten som krånglar?', a: (<>Läs i stället <a href={href('stopp-i-toaletten')}>guiden om stopp i toaletten</a>.</>) },
     ],
@@ -356,7 +356,7 @@ const GUIDSIDOR = {
       { q: 'Vad kostar avloppsspolning?', a: '2 250 kr efter ROT, inklusive moms, i Göteborg med omnejd. Framkörning och en timmes arbete ingår.' },
       { q: 'Vad kostar en rörinspektion?', a: '3 500 kr efter ROT, inklusive moms. Då ingår spolningen, för kameran ser inget i ett smutsigt rör. Med dokumentation och filmfiler 4 750 kr.' },
       { q: 'Vad kostar stamspolning?', a: '995 kr per lägenhet exklusive moms vid 5–10 lägenheter. Större fastigheter får offert.' },
-      { q: 'Vad kostar jouren?', a: 'Kvällar och helger får du priset i telefon innan vi åker.' },
+      { q: 'Vad kostar jouren?', ren: 'Kvällar och helger får du priset i telefon innan vi åker.', a: (<>Kvällar och helger får du priset i telefon innan vi åker. <a href={href('avloppsjour')}>Mer om avloppsjouren</a>.</>) },
       { q: 'Vad kostar det att byta avlopp?', a: (<>Det beror på hur mycket som ska bytas. Vi filmar först och lämnar offert innan något grävs. <a href={href('byta-avlopp')}>Så går ett avloppsbyte till</a>.</>) },
       { q: 'Hur fungerar ROT-avdraget?', a: 'Priserna för privatpersoner är redan efter ROT. Ha fastighetsbeteckningen till hands när du bokar, så sköter vi resten.' },
     ],
@@ -372,7 +372,7 @@ const schemaFor = (slug, p) => {
   const namn = TJANSTER.find((t) => t.slug === slug)?.namn || (p.ort ? `Avloppsspolning i ${p.ort}` : slug === 'brf' ? 'Avlopp för bostadsrättsföreningar' : p.hero.h1[0].replace(/\.$/, ''));
   const ut = [
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Startsida', item: `${DOMAN}/` }, { '@type': 'ListItem', position: 2, name: namn, item: `${DOMAN}/${slug}/` }] },
-    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.fragor.filter((f) => typeof f.a === 'string').map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.fragor.filter((f) => typeof (f.ren || f.a) === 'string').map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.ren || f.a } })) },
   ];
   if (!GUIDSIDOR[slug]) ut.push({ '@context': 'https://schema.org', '@type': 'Service', name: namn, serviceType: namn, description: p.besk, url: `${DOMAN}/${slug}/`, areaServed: (p.ort ? [p.ort] : ORTNAMN).map((o) => ({ '@type': 'City', name: o })), provider: { '@type': 'Plumber', name: 'Rena Rör i Väst', url: `${DOMAN}/`, telephone: '+46704139700', address: { '@type': 'PostalAddress', streetAddress: 'Bååthsgatan 5', postalCode: '417 20', addressLocality: 'Göteborg', addressCountry: 'SE' } } });
   return ut;
@@ -528,7 +528,7 @@ export default async function RenaRorSida({ params }) {
     varfor: { ...sida().varfor, ...(p.varforRubrik || { rubrik: slug === 'brf' ? ['Det här kan', 'styrelsen räkna med'] : ['Det här kan', 'du räkna med'] }), lead: '', punkter: (p.varfor || varforFor(slug, p)).map(([rubrik, text]) => ({ rubrik, text })) },
     nav: {
       vanster: [{ href: `${BAS}/`, txt: 'Startsida' }, { href: '#process', txt: p.stegRubrik ? p.stegRubrik.eyebrow : 'Så går det till' }],
-      hoger: [{ href: '#omdomen', txt: 'Omdömen' }, slug === 'brf' ? { href: '#kontakt', txt: 'Begär pris' } : { href: `${BAS}/#priser`, txt: 'Priser' }],
+      hoger: [{ href: '#omdomen', txt: 'Omdömen' }, slug === 'brf' ? { href: '#kontakt', txt: 'Begär pris' } : slug === 'prislista' ? { href: '#tjanster', txt: 'Tjänster' } : { href: `${BAS}/#priser`, txt: 'Priser' }],
       extra: [...(slug === 'brf' ? [] : [{ href: href('brf'), txt: 'För BRF' }]), { href: TELHREF, txt: `Ring ${TEL}` }],
     },
     fragor: {
