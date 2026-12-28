@@ -3,7 +3,7 @@ import { bas, M, SKV_BRF } from '../_br';
 
 /* BRF (/bromma/tradgardsskotsel-brf/), samma slug som nuvarande sajt. Text ur nuvarande
    brommatradgardsservice.se/tradgardsskotsel-brf/ (2026-11-08): gräs, häck, rabatter, löv, snöröjning och
-   halkbekämpning i samma avtal, BRF Körsbärsdalen i Bromma som tidigare uppdrag, fast månadsavgift,
+   halkbekämpning i samma avtal, en bostadsrättsförening i Bromma som tidigare uppdrag, fast månadsavgift,
    tolv månaders avtal med tre månaders uppsägning, ingen rut för förening (Skatteverket, länk). */
 export const metadata = {
   title: 'Skötselavtal för BRF med snöröjning | Bromma Trädgårdsservice',
@@ -16,7 +16,7 @@ const fragor = [
   { q: 'Vad ingår i ett skötselavtal?', a: 'Gräsytor, häckar och buskar, rabatter och ogräs, löv och höststädning, snöröjning och halkbekämpning, och bortforsling i egen regi. Styrelsen väljer vilka delar som ska ingå.' },
   { q: 'Får föreningen rutavdrag?', a: <>Nej. En bostadsrättsförening är en juridisk person, och skötsel av föreningens mark ger inget rutavdrag. Vi räknar därför alltid på bruttopris mot föreningar. Källa: <a href={SKV_BRF} target="_blank" rel="noopener">Skatteverket</a>.</> },
   { q: 'Hur ser avtalet ut?', a: 'Fast månadsavgift, tolv månaders avtal och tre månaders uppsägning.' },
-  { q: 'Har ni gjort uppdrag åt föreningar tidigare?', a: 'Ja, bland annat åt BRF Körsbärsdalen i Bromma, med löpande trädgårdsskötsel, upprustning och underhåll. Referenser lämnas på förfrågan.' },
+  { q: 'Har ni gjort uppdrag åt föreningar tidigare?', a: 'Ja, bland annat åt en bostadsrättsförening i Bromma, med löpande trädgårdsskötsel, upprustning och underhåll. Referenser lämnas på förfrågan.' },
 ];
 
 export default function Sida() {

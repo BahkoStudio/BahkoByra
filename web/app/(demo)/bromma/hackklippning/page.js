@@ -26,7 +26,7 @@ export default function Sida() {
       kort: [
         { id: 'klipp', namn: 'Häckklippning', bild: `${M}/nyplanterad-hack-raka-linjer.webp`, alt: 'Häck i raka linjer', text: 'I form uppåt och på sidorna, så att den tätnar nedtill.', punkter: ['Formklippning', 'Bortforsling', 'Rutavdrag'] },
         { id: 'plantera', namn: 'Häckplantering', bild: `${M}/anlagd-tradgard-planteringar.webp`, alt: 'Nyanlagd trädgård med planteringar', text: 'Rätt djup, rätt jord, täckmaterial. Vi beställer plantorna.', punkter: ['Tuja och liguster', 'Jord och täckmaterial', 'Leverans tas emot'] },
-        { id: 'bort', namn: 'Ta bort gammal häck', bild: `${M}/fore-igenvuxen-tradgard.webp`, alt: 'Igenvuxen trädgård före arbetet', text: 'Med rothalsen, inte bara det som syns, så att den inte skjuter igen.', punkter: ['Rothalsen med', 'Bortforsling', 'Rutavdrag på borttagningen'] },
+        { id: 'bort', namn: 'Ta bort gammal häck', bild: `${M}/fore-igenvuxen-tradgard.webp`, alt: 'Igenvuxen trädgård med högt gräs och vildvuxen häck', text: 'Med rothalsen, inte bara det som syns, så att den inte skjuter igen.', punkter: ['Rothalsen med', 'Bortforsling', 'Rutavdrag på borttagningen'] },
       ] },
     omdomen: { ...bas.omdomen, rubrik: ['Kunder om', 'sina häckar'], googleLista: [bas.omdomen.googleLista[0], ...bas.omdomen.googleLista.slice(2)], lista: [bas.omdomen.lista[0]] },
     // Design-loop struktur 2026-11-09: egna rubriker och texter i Varför, Om och Kontakt, inga sektioner som kopierar startsidan.
