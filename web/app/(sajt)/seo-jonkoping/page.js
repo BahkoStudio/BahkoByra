@@ -303,7 +303,7 @@ export default function SeoJonkoping() {
               <div className="kort">
                 <h3>Smålands Måleri AB i Jönköping: plats 3</h3>
                 <p>
-                  Smålands Måleri AB ligger nu på plats 3 när man söker "måleri jönköping" på Google. Två månader tidigare
+                  Den 2 november 2026 låg Smålands Måleri AB på plats 3 när man sökte "måleri jönköping" på Google. Två månader tidigare
                   hade företaget ingen placering alls där.
                 </p>
               </div>
@@ -332,7 +332,8 @@ export default function SeoJonkoping() {
                 <p>
                   Det är Mathias som gör jobbet. Du träffar honom på kontoret i Huskvarna, strax öster om
                   centrala Jönköping, eller tar allt digitalt om det passar dig bättre. Ta med telefonen,
-                  så tittar vi på hur du syns i dag.
+                  så tittar vi på hur du syns i dag. Mer om Mathias och byrån står på sidan{' '}
+                  <Link href="/om-oss/">Om Bahko Byrå</Link>.
                 </p>
               </div>
               <div className={styles.besok}>
