@@ -30,8 +30,8 @@ const KUNDER = {
     // Enkelsida: gamla WordPress-adresser (/om-oss/, /maskiner/, /kontakt/, /hyra-snoskoter/)
     // och allt annat utan filändelse går med 301 till startsidan.
     enkelsida: true,
-    // Integritetssidan (2026-12-14) är enda undersidan: den matchas före enkelsida-regeln nedan.
-    kundsidor: ['/integritet'],
+    // Undersidorna (integritet 2026-12-14, fyra maskinsidor 2026-12-28) matchas före enkelsida-regeln nedan.
+    kundsidor: ['/integritet', '/hyra-golvsag', '/hyra-karnborr', '/hyra-bilningshammare', '/hyra-stoftavskiljare'],
   },
 };
 
