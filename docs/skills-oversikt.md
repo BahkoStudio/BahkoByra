@@ -9,9 +9,9 @@ saknas här: lägg till en rad.
 - **Repots skills** ligger i `.claude/skills/` och fungerar även i molnsessioner.
 - **Globala skills** ligger i `~/.claude/skills/` på Mathias dator och når inte molnet.
 - **Samma skill på båda ställena är två skilda kopior.** En ändring i den ena ändrar inte den andra.
-  Jämför alltid fil för fil innan du kopierar, åt rätt håll. Läget 2026-12-25: `hemsidor` är
-  samma på båda ställena, medan `optimering-general`, `optimering-local`, `optimering-ai` och `bahko-reel`
-  är nyast globalt. `ig-karusell` finns bara i repot, globalt ingår den i `kallaway-karusell`.
+  Jämför alltid fil för fil innan du kopierar, åt rätt håll. `bahko-reel` är samma på båda ställena
+  sedan 2027-01-02. Läget 2026-12-25: `hemsidor` är samma på båda ställena, medan `optimering-general`,
+  `optimering-local` och `optimering-ai` är nyast globalt. `ig-karusell` finns bara i repot, globalt ingår den i `kallaway-karusell`.
 - **De åtta `higgsfield-*`** i repot är länkar till `.agents/skills/`. På Windows blir de små textfiler.
   Kör aldrig `git add -A`, då kan länkarna skrivas över.
 - Repot är publikt: läs igenom en global skill efter kunduppgifter innan den läggs in här.
@@ -31,7 +31,7 @@ De flesta finns också globalt. Bara i repot: `instagram-engine`, `ig-karusell`,
 | `optimering-local` | Google Företagsprofil, heatmap, kartan, citeringar, Cowork-uppdrag |
 | `optimering-ai` | Synas i ChatGPT, AI Mode, Perplexity |
 | `rapport` | Konkurrensanalys, kundrapport, lead-profil |
-| `bahko-reel` | Göra en färdig reel av Mathias råfilm |
+| `bahko-reel` | Göra en färdig reel av Mathias råfilm. Kallaway-stil är standard sedan 2027-01-02, ramstilen är det enklare valet. Skripten kräver Mathias dator (råfilm, ljudbank, ffmpeg, HyperFrames). 💰 cirka 25 krediter för 45 sekunder i Kallaway-stil |
 | `ig-karusell` | Instagram-karusell i Bahkos stil |
 | `instagram-engine` | Den gamla veckomotorn för Instagram. `REGLER.md` vinner (se `CLAUDE.md`) |
 | `famous-reel-editor` | Reel i grön glasstil med delad ram |

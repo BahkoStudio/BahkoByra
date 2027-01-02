@@ -1,0 +1,4 @@
+Båda typsnitten är fria enligt SIL Open Font License 1.1, https://scripts.sil.org/OFL
+
+InterTight.ttf: Copyright 2022 The Inter Project Authors (https://github.com/rsms/inter-tight)
+InstrumentSerif-Italic.ttf: Copyright 2022 The Instrument Serif Project Authors (https://github.com/Instrument/instrument-serif)

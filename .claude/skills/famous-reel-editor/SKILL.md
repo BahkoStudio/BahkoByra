@@ -15,7 +15,7 @@ Turn ONE raw vertical talking-head clip into a finished 9:16 reel: the speaker i
 - `ffmpeg` for composition + music. **Local ffmpeg usually has no libass** → subtitles are baked with PIL (captions.py), NOT with `subtitles=`.
 - Caption font: Montserrat (bundled at `assets/fonts/Montserrat-VariableFont_wght.ttf`, weight 900). captions.py finds it automatically.
 - Bundled assets: `assets/logos/` (whatsapp, claude, openai, github), `assets/bg-music.m4a` (default background track — swap it for your own with `MUSIC=/path/to/track.m4a`).
-- **Bahko-reels** har egen skill: `.claude/skills/bahko-reel/` (full video i hela ramen, grafik som alfa-lager, maskot, SFX). Den här skillen är originalet med delad talking-head/kortband-layout.
+- **Bahko-reels** har egen skill: `.claude/skills/bahko-reel/` (Kallaway-stil eller ramstil, från råfilm till färdig reel). Den här skillen är originalet med delad talking-head/kortband-layout.
 - **Higgsfield MCP** for AI-generated B-roll (Seedance 2.0, image-to-video / text-to-video). Deferred tools — load via ToolSearch before calling (search "higgsfield generate_video media_upload jobs_wait", or `select:` the `mcp__…__generate_video`, `media_upload`, `media_confirm`, `jobs_wait`, `job_display`, `balance` tools of the Higgsfield server; the server-name prefix varies per session).
 
 ## Pipeline (run in order, inside one project folder, e.g. `~/reels/<name>/`)
