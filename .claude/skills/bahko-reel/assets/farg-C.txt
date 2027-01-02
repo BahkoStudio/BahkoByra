@@ -1,0 +1,1 @@
+colorchannelmixer=rr=1.03:gg=0.962:bb=1.02,colorlevels=rimin=0.13:gimin=0.13:bimin=0.13:rimax=0.90:gimax=0.90:bimax=0.90,vibrance=intensity=0.5,eq=saturation=1.22:contrast=1.06:gamma=0.95,colorbalance=rm=0.04:gm=-0.01:bm=-0.03,unsharp=5:5:0.6
